@@ -28,7 +28,7 @@ export function TopicExperience({
       ) : mode === "listen" ? (
         <ListenExperience topic={topic} available={available} />
       ) : (
-        <WatchExperience topic={topic} available={available} />
+        <WatchExperience topic={topic} />
       )}
       {mode === "read" && <FloatingShare title={topic.title} films={topic.films} poster={topic.poster} />}
     </div>

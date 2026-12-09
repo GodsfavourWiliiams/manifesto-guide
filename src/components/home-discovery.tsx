@@ -56,7 +56,7 @@ export function HomeDiscovery({
   return (
     <div ref={root}>
       <header className="masthead sticky top-0 z-[40] text-white bg-deep-forest [border-bottom:1px_solid_#b9d9ae33]">
-        <div className="page-shell w-full max-w-320 mx-auto px-8 max-md:px-6 home-nav [&.home-nav]:flex [&.home-nav]:items-center [&.home-nav]:justify-between [&.home-nav]:gap-4 [&.home-nav]:py-2 [&.home-nav]:min-h-13.5 max-md:[&.home-nav]:flex-nowrap max-md:[&.home-nav]:gap-2 max-md:[&.home-nav]:py-3 max-md:[&.home-nav]:px-4.5 max-md:[&.home-nav_.nav-actions]:w-auto max-md:[&.home-nav_.nav-actions]:justify-between max-md:[&.home-nav_.nav-actions]:gap-1 max-md:[&.home-nav_.brand]:text-[22px] max-md:[&.home-nav_.brand]:whitespace-nowrap max-md:[&.home-nav_.brand-group]:gap-1.5 max-md:[&.home-nav_.nav-actions_.pill]:w-10 max-md:[&.home-nav_.nav-actions_.pill]:h-11 max-md:[&.home-nav_.nav-actions_.pill]:p-0 max-md:[&.home-nav_.nav-actions_.pill]:justify-center max-md:[&.home-nav_.nav-actions_.pill_>_span:not(.icon)]:hidden">
+        <div className="page-shell w-full max-w-320 mx-auto px-8 max-md:px-4 home-nav [&.home-nav]:flex [&.home-nav]:items-center [&.home-nav]:justify-between [&.home-nav]:gap-4 [&.home-nav]:py-2 [&.home-nav]:min-h-13.5 max-md:[&.home-nav]:flex-nowrap max-md:[&.home-nav]:gap-2 max-md:[&.home-nav]:py-3 max-md:[&.home-nav]:px-4.5 max-md:[&.home-nav_.nav-actions]:w-auto max-md:[&.home-nav_.nav-actions]:justify-between max-md:[&.home-nav_.nav-actions]:gap-1 max-md:[&.home-nav_.brand]:text-[22px] max-md:[&.home-nav_.brand]:whitespace-nowrap max-md:[&.home-nav_.brand-group]:gap-1.5 max-md:[&.home-nav_.nav-actions_.pill]:w-10 max-md:[&.home-nav_.nav-actions_.pill]:h-11 max-md:[&.home-nav_.nav-actions_.pill]:p-0 max-md:[&.home-nav_.nav-actions_.pill]:justify-center max-md:[&.home-nav_.nav-actions_.pill_>_span:not(.icon)]:hidden">
           <div className="brand-group flex items-center gap-2">
             <span className="brand-dot w-2.5 h-2.5 bg-warm-gold rounded-full shrink-0" />
             <Link href="/" className="brand font-display font-medium text-[28px] leading-[34px] tracking-[-0.2px] whitespace-nowrap max-md:text-[26px]">
@@ -90,8 +90,8 @@ export function HomeDiscovery({
       </header>
       <main id="main">
         <section className="home-hero text-white bg-deep-forest [border-bottom:1px_solid_#b9d9ae33]">
-          <div className="page-shell w-full max-w-320 mx-auto px-8 max-md:px-6 hero-grid grid [grid-template-columns:7fr_5fr] gap-8 py-8 items-center max-lg:grid-cols-1 max-md:[padding-block:32px_28px] max-md:gap-6">
-            <div className="hero-copy flex flex-col items-start gap-4 [&_h1]:max-w-170 [&_h1]:text-[64px] [&_h1]:leading-[68px] [&_h1]:tracking-[-1.2px] [&_h1]:font-semibold [&_h1]:text-balance [&_>_p]:max-w-144 [&_>_p]:text-soft-sage [&_>_p]:text-[18px] [&_>_p]:leading-[28px] [&_>_p]:text-pretty max-lg:[&_h1]:text-[32px] max-lg:[&_h1]:leading-[36px] max-lg:[&_h1]:tracking-[-0.5px] max-lg:[&_h1]:max-w-120 max-md:[&_>_p]:text-[16px] max-md:[&_>_p]:leading-[26px] max-md:[&_h1]:text-[38px] max-md:[&_h1]:leading-[42px] max-md:[&_h1]:max-w-85">
+          <div className="page-shell w-full max-w-320 mx-auto px-8 max-md:px-4 hero-grid grid [grid-template-columns:7fr_5fr] gap-8 py-8 items-center max-lg:grid-cols-1 max-md:py-5 max-md:gap-4">
+            <div className="hero-copy flex flex-col items-start gap-4 [&_h1]:max-w-170 [&_h1]:text-[64px] [&_h1]:leading-[68px] [&_h1]:tracking-[-1.2px] [&_h1]:font-semibold [&_h1]:text-balance [&_>_p]:max-w-144 [&_>_p]:text-soft-sage [&_>_p]:text-[18px] [&_>_p]:leading-[28px] [&_>_p]:text-pretty max-lg:[&_h1]:text-[32px] max-lg:[&_h1]:leading-[36px] max-lg:[&_h1]:tracking-[-0.5px] max-lg:[&_h1]:max-w-120 max-md:gap-3 max-md:[&_>_p]:text-[14px] max-md:[&_>_p]:leading-[22px] max-md:[&_h1]:text-[30px] max-md:[&_h1]:leading-[34px] max-md:[&_h1]:max-w-85">
               <div className="hero-label inline-flex items-center gap-1 [padding:4px_16px] rounded-full border border-soft-sage/25 bg-deep-ink text-soft-sage text-[12px] leading-[16px] [&_>_span:first-child]:text-warm-gold max-md:px-3 max-md:text-[11px]">
                 <span>Read · Listen · Watch</span>
                 <span className="label-dot opacity-40">•</span>
@@ -150,7 +150,7 @@ export function HomeDiscovery({
             )}
           </div>
         </section>
-        <div className="page-shell w-full max-w-320 mx-auto px-8 max-md:px-6 discovery-content py-8 max-md:py-6">
+        <div className="page-shell w-full max-w-320 mx-auto px-8 max-md:px-4 discovery-content py-8 max-md:py-4">
           {query && (
             <div className="search-status flex justify-between pb-4">
               <span role="status">
