@@ -10,5 +10,6 @@ Validated locally on 9 December 2026 with Node.js 24.9.0.
 - Chrome shows the setup homepage and Electricity topic source-review state. These are temporary screens; no Stitch screenshot comparison was possible because the designs have not yet been supplied.
 - The media-upload dry run verifies all 95 staged files against their recorded SHA-256 hashes. No media was uploaded.
 - The dependency audit reports zero known vulnerabilities after the targeted Terser patch. See SECURITY.md for the lint-tooling version constraint.
+- The initial GitHub Actions job could not start: GitHub reported that the owner's account was locked due to a billing issue. This is an account restriction, not a failed application check. The workflow is committed; hosted CI has not been validated. See [the initial run](https://github.com/GodsfavourWiliiams/manifesto-guide/actions/runs/48288764878).
 
 These checks do not validate missing translations, the future players/scrollytelling/sharing interfaces, the original source document, remote R2 delivery, or a production deployment. No claim of completion is made for those pending features.
