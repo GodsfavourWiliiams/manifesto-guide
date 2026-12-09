@@ -5,34 +5,8 @@ import { useState } from "react";
 import { locales } from "@/lib/locales";
 import type { Film, Picture } from "@/lib/experience";
 import type { Locale } from "@/lib/content/schema";
-import { usePreferences } from "./animation-provider";
 import { Artwork, Icon } from "./ui";
 
-export function ReadingSettings() {
-  const { settings, update } = usePreferences();
-  return (
-    <div className="settings-list">
-      {(
-        [
-          ["largeText", "Large reading text"],
-          ["highContrast", "High-contrast paper"],
-          ["reducedMotion", "Reduced motion"],
-          ["lowData", "Low-data mode"],
-        ] as const
-      ).map(([key, label]) => (
-        <label className="setting" key={key}>
-          <span>{label}</span>
-          <input
-            type="checkbox"
-            checked={settings[key]}
-            onChange={(event) => update(key, event.target.checked)}
-          />
-        </label>
-      ))}
-
-    </div>
-  );
-}
 export function LanguageOptions({
   locale,
   onSelect,
@@ -42,18 +16,18 @@ export function LanguageOptions({
 }) {
   return (
     <div className="language-menu">
-      <span className="menu-eyebrow">Language</span>
+      <span className="menu-eyebrow block [padding:10px_12px_8px] text-soft-sage font-mono font-medium text-[10px] leading-[16px] uppercase tracking-[1.4px] opacity-75">Language</span>
       <div role="group" aria-label="Choose language">
         {locales.map((item) => (
           <button
             type="button"
             key={item.code}
-            className={`language-choice ${locale === item.code ? "is-selected" : ""}`}
+            className={`language-choice flex items-center justify-between w-full min-h-11 px-3 py-2.5 [border:0] rounded-[10px] bg-transparent text-[#e7eee7] text-left font-body font-normal text-[13px] leading-[20px] [transition:background_0.18s,_color_0.18s] [&:hover]:bg-[#b9d9ae12] [&:hover]:text-white [&.is-selected]:bg-[#b9d9ae16] [&.is-selected]:text-warm-gold ${locale === item.code ? "is-selected" : ""}`}
             aria-pressed={locale === item.code}
             onClick={() => onSelect(item.code)}
           >
             <span>{item.label}</span>
-            <span className="language-check">
+            <span className="language-check flex w-5 justify-center [&_.icon]:text-[16px]">
               {locale === item.code && <Icon name="check" />}
             </span>
           </button>
@@ -64,15 +38,15 @@ export function LanguageOptions({
 }
 export function SourcePanel() {
   return (
-    <div className="panel-stack">
-      <h2 className="panel-title">Original manifesto</h2>
-      <span className="status-chip">Source review pending</span>
+    <div className="panel-stack flex flex-col gap-3 [&_p]:text-[13px] [&_p]:leading-[21px]">
+      <h2 className="panel-title font-display font-semibold text-[20px] leading-[28px]">Original manifesto</h2>
+      <span className="status-chip self-start font-mono font-medium text-[11px] leading-[16px] px-2 py-[3px] rounded-full bg-deep-forest text-warm-gold">Source review pending</span>
       <p>
         Read the original manifesto on Google Drive. This illustrated guide is
         independent; its summaries and page references are still being reviewed.
       </p>
       <a
-        className="text-link"
+        className="text-link [&:hover]:underline [&:hover]:[text-underline-offset:3px] [color:inherit] text-[12px] font-medium inline-flex items-center gap-1"
         href={site.manifestoUrl}
         target="_blank"
         rel="noopener noreferrer"
@@ -90,8 +64,8 @@ export function AskPanel({
   const [question, setQuestion] = useState(initialQuestion);
   const [message, setMessage] = useState("");
   return (
-    <div className="panel-stack">
-      <h2 className="panel-title">Ask the Manifesto</h2>
+    <div className="panel-stack flex flex-col gap-3 [&_p]:text-[13px] [&_p]:leading-[21px]">
+      <h2 className="panel-title font-display font-semibold text-[20px] leading-[28px]">Ask the Manifesto</h2>
       <p>
         An AI assistant will help explain the manifesto and cite the original
         document. This is a preview; AI answers and voice input are coming
@@ -104,26 +78,26 @@ export function AskPanel({
             "Answers are not available yet. Your question has not been sent or stored.",
           );
         }}
-        className="ask-form"
+        className="ask-form flex items-center gap-2"
       >
         <label className="sr-only" htmlFor="policy-question">
           Your question
         </label>
         <input
           id="policy-question"
-          className="text-input"
+          className="text-input block w-full min-w-0 [border:1px_solid_var(--line)] rounded-full bg-[var(--surface-low)] text-deep-ink [padding:8px_16px] font-body font-normal text-[15px] leading-[24px]"
           value={question}
           onChange={(event) => setQuestion(event.target.value)}
           placeholder="Ask about this topic…"
           maxLength={500}
         />
-        <button className="pill pill-gold" type="submit">
+        <button className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white pill-gold [&.pill-gold]:text-deep-ink [&.pill-gold]:bg-warm-gold [&.pill-gold]:border-transparent [&.pill-gold:hover:not(:disabled)]:text-deep-ink [&.pill-gold:hover:not(:disabled)]:bg-soft-sage" type="submit">
           Ask
         </button>
       </form>
       {message && <p role="status">{message}</p>}
       <a
-        className="text-link"
+        className="text-link [&:hover]:underline [&:hover]:[text-underline-offset:3px] [color:inherit] text-[12px] font-medium inline-flex items-center gap-1"
         href={site.manifestoUrl}
         target="_blank"
         rel="noopener noreferrer"
@@ -159,6 +133,11 @@ export function SharePanel({
     } catch {
       setStatus(`Copy this link: ${location.href}`);
     }
+  }
+  async function sharePage() {
+    if (!navigator.share) { await copyLink(); return; }
+    try { await navigator.share({ title, url: location.href }); }
+    catch (error) { if (!(error instanceof DOMException && error.name === "AbortError")) setStatus("Sharing is unavailable. You can copy the link instead."); }
   }
   async function prepare() {
     if (!selected) return;
@@ -197,11 +176,20 @@ export function SharePanel({
       );
     }
   }
+  if (!films.length) return <div className="panel-stack flex flex-col gap-3 [&_p]:text-[13px] [&_p]:leading-[21px] share-page-panel">
+    <h2 className="panel-title font-display font-semibold text-[20px] leading-[28px]">Pass it on</h2>
+    <p>{title}</p>
+    <div className="page-share-actions flex gap-2 flex-wrap">
+      <button className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white pill-gold [&.pill-gold]:text-deep-ink [&.pill-gold]:bg-warm-gold [&.pill-gold]:border-transparent [&.pill-gold:hover:not(:disabled)]:text-deep-ink [&.pill-gold:hover:not(:disabled)]:bg-soft-sage" onClick={sharePage}><Icon name="ios_share" /> Share link</button>
+      <button className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white" onClick={copyLink}>Copy link</button>
+    </div>
+    {status && <p role="status" className="panel-note text-[13px] leading-[21px] text-[var(--muted)]">{status}</p>}
+  </div>;
   return (
-    <div className="panel-stack share-panel">
-      <div className="panel-heading">
-        <h2 className="panel-title">Share explainer</h2>
-        <div className="ratio-options">
+    <div className="panel-stack flex flex-col gap-3 [&_p]:text-[13px] [&_p]:leading-[21px] share-panel">
+      <div className="panel-heading flex items-center justify-between gap-2">
+        <h2 className="panel-title font-display font-semibold text-[20px] leading-[28px]">Share explainer</h2>
+        <div className="ratio-options flex gap-1 flex-wrap [&_button]:px-2 py-[3px] [&_button]:rounded-full [&_button]:font-body [&_button]:font-medium [&_button]:text-[11px] [&_button]:leading-[16px] [&_button]:border border-soft-sage/25 [&_button[aria-pressed=true]]:text-deep-ink [&_button[aria-pressed=true]]:bg-warm-gold">
           {(
             [
               ["portrait", "9:16"],
@@ -229,12 +217,12 @@ export function SharePanel({
           ))}
         </div>
       </div>
-      <div className="share-preview">
+      <div className="share-preview relative h-32 overflow-hidden rounded-[12px] border border-soft-sage/25 [&:after]:[content:] [&:after]:absolute [&:after]:inset-0 [&:after]:[background:linear-gradient(transparent,_#19221ecc)] [&_>_.status-chip]:absolute [&_>_.status-chip]:top-2 [&_>_.status-chip]:left-2 [&_>_.status-chip]:z-[1] [&_>_p]:absolute [&_>_p]:bottom-2 [&_>_p]:inset-x-2 [&_>_p]:z-[1] [&_>_p]:text-center [&_>_p]:text-white">
         <Artwork picture={poster} />
-        <span className="status-chip">Illustrative</span>
+        <span className="status-chip self-start font-mono font-medium text-[11px] leading-[16px] px-2 py-[3px] rounded-full bg-deep-forest text-warm-gold">Illustrative</span>
         <p>{title}</p>
       </div>
-      <div className="language-chips">
+      <div className="language-chips flex gap-1 flex-wrap [&_button]:px-2 py-[3px] [&_button]:rounded-full [&_button]:font-body [&_button]:font-medium [&_button]:text-[11px] [&_button]:leading-[16px] [&_button]:border border-soft-sage/25 [&_button[aria-pressed=true]]:text-deep-ink [&_button[aria-pressed=true]]:bg-warm-gold">
         {locales.map((item) => (
           <button
             key={item.code}
@@ -255,18 +243,18 @@ export function SharePanel({
           </button>
         ))}
       </div>
-      <p className="panel-note">
+      <p className="panel-note text-[13px] leading-[21px] text-[var(--muted)]">
         {selected
           ? `${(selected.bytes / 1024 / 1024).toFixed(1)} MB · Share the video file through your device’s share sheet.`
           : "No reviewed video is available to download or share in this format yet."}
       </p>
-      <div className="panel-actions">
-        <button className="pill" onClick={copyLink}>
+      <div className="panel-actions flex flex-wrap gap-2 pt-2 [border-top:1px_solid_#b9d9ae33]">
+        <button className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white" onClick={copyLink}>
           Copy page link
         </button>
         {selected && (
           <a
-            className="pill"
+            className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white"
             href={`${selected.url}?download=1`}
             download={selected.filename}
           >
@@ -274,7 +262,7 @@ export function SharePanel({
           </a>
         )}
         <button
-          className="pill pill-gold"
+          className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white pill-gold [&.pill-gold]:text-deep-ink [&.pill-gold]:bg-warm-gold [&.pill-gold]:border-transparent [&.pill-gold:hover:not(:disabled)]:text-deep-ink [&.pill-gold:hover:not(:disabled)]:bg-soft-sage"
           disabled={!selected || busy}
           onClick={file ? share : prepare}
         >
@@ -282,7 +270,7 @@ export function SharePanel({
         </button>
       </div>
       {status && (
-        <p role="status" className="panel-note">
+        <p role="status" className="panel-note text-[13px] leading-[21px] text-[var(--muted)]">
           {status}
         </p>
       )}

@@ -3,6 +3,7 @@
 - Standalone Next.js App Router application. Never import the sibling Remotion project or its dependencies at runtime or build time.
 - The supplied homepage, Read, Listen and Watch HTML exports and design system are the visual source of truth. Ten downloaded illustrations are mapped in `content/design-assets.json`. Do not invent replacement artwork, policy claims or media availability. Separate topic scene exports and screenshot files are still missing.
 - Use exactly the nine topics in `content/topics.json`. Do not promote manifesto pillars into additional main topics.
+- Style components with Tailwind utilities in TSX. Keep `globals.css` limited to theme tokens, fonts, base styles and global accessibility rules; do not rebuild a separate component stylesheet.
 - Do not preserve backward compatibility. Remove obsolete paths instead of adding fallbacks or migrations.
 - Keep English editorial drafts in locale content; translations remain explicitly unavailable until supplied. Never silently show English as another language.
 - Never mark a policy claim verified without checking the original manifesto PDF and recording its evidence. Missing media must remain unavailable. Do not invent URLs or completed videos.
