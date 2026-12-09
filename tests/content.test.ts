@@ -7,14 +7,16 @@ import { parseLocale } from "../src/lib/locales";
 
 test("unverified briefs cannot become publishable by flipping approval alone", () => {
   const topic = structuredClone(localeContent.en.topics[0]);
-  assert.equal(canPublishTopic(topic, sources), false);
+  for (const scene of topic.scenes) { scene.verification = "unverified"; for (const ref of scene.sourceReferences) { ref.verification = "unverified"; ref.pdfPages = []; } }
+  const missingSources = sources.map((source) => ({ ...source, status: "missing" as const, assetId: null, sha256: null, pageCount: null }));
+  assert.equal(canPublishTopic(topic, missingSources), false);
   topic.editorialStatus = "approved";
-  assert.equal(canPublishTopic(topic, sources), false);
+  assert.equal(canPublishTopic(topic, missingSources), false);
   for (const scene of topic.scenes) {
     scene.verification = "verified";
     for (const reference of scene.sourceReferences) { reference.verification = "verified"; reference.pdfPages = [1]; }
   }
-  assert.equal(canPublishTopic(topic, sources), false);
+  assert.equal(canPublishTopic(topic, missingSources), false);
   const evidence = [{ ...sources[0], status: "reviewed" as const, assetId: "manifesto-pdf", sha256: "a".repeat(64), pageCount: 80 }];
   assert.equal(canPublishTopic(topic, evidence), true);
   topic.scenes[0].sourceReferences[0].pdfPages = [81];

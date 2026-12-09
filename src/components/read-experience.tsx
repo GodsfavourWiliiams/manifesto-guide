@@ -2,23 +2,33 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import type { Experience } from "@/lib/experience";
+import type { ScenePosition } from "@/lib/scene-navigation";
+import type { Experience, Mode } from "@/lib/experience";
 import { usePreferences } from "./animation-provider";
 import { Artwork, Icon, Modal } from "./ui";
 
 export function ReadExperience({
   topic,
   onProgress,
+  initialScene,
+  onPosition,
+  modeHref,
 }: {
   topic: Experience;
   onProgress: (progress: number) => void;
+  initialScene: string;
+  onPosition: (position: ScenePosition) => void;
+  modeHref: (mode: Mode) => string;
 }) {
-  const [active, setActive] = useState(0);
+  const [active, setActive] = useState(Math.max(0, topic.scenes.findIndex((scene) => scene.id === initialScene)));
   const [hotspot, setHotspot] = useState<string | null>(null);
   const [altOpen, setAltOpen] = useState(false);
   const story = useRef<HTMLDivElement>(null);
   const { reducedMotion } = usePreferences();
   const scene = topic.scenes[active];
+  useEffect(() => {
+    if (initialScene) document.getElementById(initialScene)?.scrollIntoView({ behavior: "instant", block: "start" });
+  }, [initialScene]);
   useEffect(() => {
     const sections = Array.from(
       story.current?.querySelectorAll<HTMLElement>("[data-scene]") ?? [],
@@ -35,6 +45,7 @@ export function ReadExperience({
         0,
       );
       setActive(index);
+      onPosition({ sceneId: topic.scenes[index].id, offset: 0 });
       const root = document.documentElement;
       onProgress(
         Math.max(
@@ -59,10 +70,11 @@ export function ReadExperience({
       window.removeEventListener("scroll", schedule);
       window.removeEventListener("resize", schedule);
     };
-  }, [topic.scenes, onProgress]);
+  }, [topic.scenes, onProgress, onPosition]);
   const selectedHotspot = scene.hotspots.find((item) => item.id === hotspot);
   function jump(index: number) {
     setActive(index);
+    onPosition({ sceneId: topic.scenes[index].id, offset: 0 });
     setHotspot(null);
     document.getElementById(topic.scenes[index].id)?.scrollIntoView({
       behavior: reducedMotion ? "instant" : "smooth",
@@ -148,7 +160,7 @@ export function ReadExperience({
               </button>
             </div>
           </div>
-          <div className="scene-navigation flex items-center justify-between gap-2 text-[12px] leading-[16px] text-[var(--muted)] [&_nav]:flex [&_nav]:gap-1.5 [&_nav]:[overflow-x:auto] [&_nav]:p-1 [&_button]:[padding:4px_10px] [&_button]:rounded-full [&_button]:bg-[var(--surface)] [&_button]:whitespace-nowrap [&_button]:font-mono [&_button]:font-medium [&_button]:text-[11px] [&_button]:leading-[16px] [&_button[aria-current]]:bg-deep-forest [&_button[aria-current]]:text-white max-[1200px]:flex-wrap max-md:[&_>_span]:w-full">
+          <div className="scene-navigation flex flex-wrap items-center justify-between gap-2 text-[12px] leading-[16px] text-[var(--muted)] [&_nav]:flex [&_nav]:gap-1.5 [&_nav]:max-w-full [&_nav]:flex-wrap [&_nav]:p-1 [&_button]:[padding:4px_10px] [&_button]:rounded-full [&_button]:bg-[var(--surface)] [&_button]:whitespace-nowrap [&_button]:font-mono [&_button]:font-medium [&_button]:text-[11px] [&_button]:leading-[16px] [&_button[aria-current]]:bg-deep-forest [&_button[aria-current]]:text-white max-[1200px]:flex-wrap max-md:[&_>_span]:w-full">
             <span>Scroll the story or inspect a scene</span>
             <nav aria-label="Story scenes">
               {topic.scenes.map((item, index) => (
@@ -182,6 +194,7 @@ export function ReadExperience({
                 <button
                   onClick={() => {
                     setActive(index);
+                    onPosition({ sceneId: item.id, offset: 0 });
                     setHotspot(null);
                   }}
                   className="text-link [&:hover]:underline [&:hover]:[text-underline-offset:3px] [color:inherit] text-[12px] font-medium inline-flex items-center gap-1"
@@ -238,13 +251,13 @@ export function ReadExperience({
                   <div>
                     <Link
                       className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white pill-gold [&.pill-gold]:text-deep-ink [&.pill-gold]:bg-warm-gold [&.pill-gold]:border-transparent [&.pill-gold:hover:not(:disabled)]:text-deep-ink [&.pill-gold:hover:not(:disabled)]:bg-soft-sage"
-                      href={`/topics/${topic.slug}?mode=watch&lang=${topic.locale}`}
+                      href={modeHref("watch")}
                     >
                       Watch
                     </Link>
                     <Link
                       className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white"
-                      href={`/topics/${topic.slug}?mode=listen&lang=${topic.locale}`}
+                      href={modeHref("listen")}
                     >
                       Listen
                     </Link>

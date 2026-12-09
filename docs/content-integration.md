@@ -1,6 +1,6 @@
 # First-four-topic content integration
 
-Prepared 9 December 2026. This is the implementation handoff; the application has not yet imported or published the new Jobs media. It retains the current publication gates and independent Remotion/Next.js projects.
+Updated 9 December 2026. The first four topics are imported for local review with 31 shared scenes and measured Read/Listen/Watch navigation. Content and media remain unpublished; the two projects are independent. No remote upload or deployment has been performed.
 
 ## Content owns the experience
 
@@ -19,11 +19,11 @@ For each topic/locale, hand over:
 - The approved scene IDs, order and narration text, plus their content revision/source document hash.
 - The original illustrations and source animations, with exact per-scene associations.
 - Clean per-scene narration audio and existing scene-relative caption JSON. Compress delivery audio to MP3 if needed; retain WAV masters and verify encoded durations/timing.
-- A full landscape MP4. For the web player, render without burned-in captions (`subtitles: false`) and supply a full-film WebVTT track. Burned-in captions can be a separate share/download version later.
+- A full landscape MP4. For the web player, render without burned-in captions (`subtitles: false`) and supply full-film timed caption JSON. Burned-in captions can be a separate share/download version later.
 - A chapter map built from Remotion's existing `buildTimeline()` and measured recordings: `sceneId`, visual start/end, voice start/end and narration duration, all in seconds. Preserve intro, transition overlap and tail offsets. Do not estimate these from word count or divide the film into equal lengths.
 - Actual file size, dimensions, duration, MIME type and SHA-256 for each asset. Register independent copies under `.media-source/`; upload approved delivery files to R2, then publish their allowlisted manifest entries.
 
-The video repository now provides `npm run handoff:export`. It generates draft English scene maps, asset hashes and full-film WebVTT for all four active topics in `out/guide-handoff/`, directly from measured recordings and existing cue data. These packages have not yet been imported into the application. SRT exports remain available for editor/review use; browser `<track>` captions use the generated WebVTT. [WebVTT documentation](https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API).
+The video repository provides `npm run handoff:export` for scene maps, asset hashes, full-film JSON captions and an editor-facing WebVTT copy. The app imports the JSON and uses it for both the visible caption overlay and clickable transcript. It does not add a native browser subtitle track. Use `npm run render:web` and import from `out/web` to avoid burned-in captions; see [media controls](media-controls.md).
 
 The supplied illustrations and narration can serve all three modes without extracting a lower-quality, music-mixed audio track from the MP4. Portrait and square videos are separate renders/layout reviews, not merely a player aspect-ratio setting. Advertise only delivered formats.
 
@@ -37,7 +37,7 @@ Keep `topicId`, `sceneId`, `locale`, and mode as shared navigation state in `Top
 4. Read → Listen starts that scene. Read → Watch seeks to that scene's voice start. Listen → Watch seeks to `voiceStartSeconds + audio.currentTime`. Watch → Listen clamps `video.currentTime - voiceStartSeconds` between zero and that scene's measured narration duration. Watch/Listen → Read scrolls to the active scene.
 5. Pause the outgoing media before changing modes or languages. Wait for the destination's metadata before seeking. Never leave hidden audio playing or force autoplay after a language switch.
 
-The current components do not yet share this scene state: Listen owns a local index, Watch has no chapter timing map, and header links omit scene/time. These are required application changes, not existing completed functionality.
+The components now exchange scene IDs and scene-relative offsets through mode links. The imported chapter maps convert between narration offsets and film time. Local review is explicitly development-only; query parameters cannot enable it in production.
 
 ## Languages
 

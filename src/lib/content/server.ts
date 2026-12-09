@@ -1,5 +1,6 @@
 import "server-only";
 import { localeContent, media, sources, topics } from "./data";
+import { isEditorialReview } from "./review";
 import { canPublishTopic } from "./publication";
 import type { Locale } from "./schema";
 
@@ -34,4 +35,17 @@ export function searchPublishedScenes(query: string, locale: Locale) {
     return state.content.scenes.filter((scene) => words.every((word) => `${scene.title} ${scene.readingText}`.toLocaleLowerCase().includes(word)))
       .map((scene) => ({ id: scene.id, topicId: topic.id, title: scene.title, excerpt: scene.readingText.slice(0, 180), href: `/topics/${topic.slug}?lang=${locale}#${scene.id}`, references: scene.sourceReferences }));
   }).slice(0, 30);
+}
+
+// Local editorial review is never used by search or future Q&A.
+export function getExperienceState(slug: string, locale: Locale) {
+  const state = getTopicState(slug, locale);
+  if (!isEditorialReview() || state.status !== "source-review-pending") return state;
+  const content = localeContent[locale].topics.find((entry) => entry.topicId === state.topic.id);
+  if (!content?.videos.some((video) => video.chapters.length)) return state;
+  return { status: "available" as const, topic: state.topic, content };
+}
+export function getExperienceMedia(id: string) {
+  if (!isEditorialReview()) return getPublishedMedia(id);
+  return media.find((asset) => asset.id === id);
 }

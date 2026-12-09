@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import type { Experience, Mode } from "@/lib/experience";
+import { topicHref, type ScenePosition } from "@/lib/scene-navigation";
 import { locales } from "@/lib/locales";
 import { Icon, Popover } from "./ui";
 import {
@@ -14,10 +15,12 @@ export function TopicHeader({
   topic,
   mode,
   progress = 0,
+  position,
 }: {
   topic: Experience;
   mode: Mode;
   progress?: number;
+  position: ScenePosition;
 }) {
   const router = useRouter();
   return (
@@ -42,7 +45,8 @@ export function TopicHeader({
           ).map(([value, label, icon]) => (
             <Link
               key={value}
-              href={`/topics/${topic.slug}?mode=${value}&lang=${topic.locale}`}
+              href={topicHref(topic.slug, value, topic.locale, position)}
+              onClick={() => document.querySelectorAll<HTMLMediaElement>("audio,video").forEach((media) => media.pause())}
               className={mode === value ? "is-active" : ""}
               aria-current={mode === value ? "page" : undefined}
             >
@@ -67,7 +71,8 @@ export function TopicHeader({
                 document
                   .querySelectorAll<HTMLElement>("[popover]:popover-open")
                   .forEach((element) => element.hidePopover());
-                router.push(`/topics/${topic.slug}?mode=${mode}&lang=${code}`, {
+                document.querySelectorAll<HTMLMediaElement>("audio,video").forEach((media) => media.pause());
+                router.push(topicHref(topic.slug, mode, code, { ...position, offset: 0 }), {
                   scroll: false,
                 });
               }}

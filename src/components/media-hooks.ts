@@ -4,6 +4,7 @@ import { clampTime, type Caption } from "@/lib/experience";
 
 export function usePlayback<T extends HTMLMediaElement>(
   ref: RefObject<T | null>,
+  source?: string,
 ) {
   const [playing, setPlaying] = useState(false);
   const [time, setTime] = useState(0);
@@ -11,6 +12,10 @@ export function usePlayback<T extends HTMLMediaElement>(
   const [speed, setSpeed] = useState(1);
   const [muted, setMuted] = useState(false);
   const [error, setError] = useState("");
+  useEffect(() => {
+    const media = ref.current;
+    return () => { media?.pause(); };
+  }, [ref, source]);
   async function toggle() {
     const media = ref.current;
     if (!media) return;

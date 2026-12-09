@@ -2,37 +2,44 @@
 import { useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
-  activeCaption,
   formatTime,
   type Availability,
   type Experience,
 } from "@/lib/experience";
+import { topicHref, type ScenePosition } from "@/lib/scene-navigation";
 import { locales } from "@/lib/locales";
 import { usePreferences } from "./animation-provider";
 import { Artwork, Icon } from "./ui";
 import { FloatingShare } from "./floating-share";
+import { SyncedLyrics } from "./synced-lyrics";
 import { MediaTimeline } from "./media-timeline";
 import { useCaptions, usePlayback } from "./media-hooks";
 
 export function ListenExperience({
   topic,
   available,
+  initialPosition,
+  onPosition,
 }: {
   topic: Experience;
   available: Availability[];
+  initialPosition: ScenePosition;
+  onPosition: (position: ScenePosition) => void;
 }) {
   const speeds = [0.75, 1, 1.25, 1.5, 2];
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(() => Math.max(0, topic.scenes.findIndex((scene) => scene.id === initialPosition.sceneId)));
+  const pendingOffset = useRef(initialPosition.offset);
+  const continuePlaying = useRef(false);
   const [voice, setVoice] = useState(topic.scenes[0].tracks[0]?.voice ?? "");
   const scene = topic.scenes[index];
   const track =
     scene.tracks.find((track) => track.voice === voice) ?? scene.tracks[0];
   const audioRef = useRef<HTMLAudioElement>(null);
-  const player = usePlayback(audioRef);
+  const player = usePlayback(audioRef, track?.url);
   const { settings } = usePreferences();
   const router = useRouter();
   const captions = useCaptions(track?.captionsUrl ?? null);
-  const current = activeCaption(captions.captions, player.time);
+  const current = captions.captions.findLastIndex((cue) => cue.startMs <= player.time * 1000);
   const captionText = current >= 0
     ? captions.captions[current].text
     : track
@@ -44,7 +51,10 @@ export function ListenExperience({
     (sum, item) => sum + (item.tracks[0]?.duration ?? 0),
     0,
   );
-  function changeScene(next: number) {
+  function changeScene(next: number, autoplay = player.playing) {
+    continuePlaying.current = autoplay;
+    pendingOffset.current = 0;
+    onPosition({ sceneId: topic.scenes[next].id, offset: 0 });
     player.reset();
     setIndex(next);
     setVoice(topic.scenes[next].tracks[0]?.voice ?? "");
@@ -56,13 +66,28 @@ export function ListenExperience({
     <>
       {track && (
         <audio
+          key={track.url}
           ref={audioRef}
           src={track.url}
           preload={settings.lowData ? "none" : "metadata"}
           {...player.events}
+          onLoadedMetadata={() => {
+            player.events.onLoadedMetadata();
+            const audio = audioRef.current;
+            if (!audio) return;
+            audio.currentTime = Math.min(pendingOffset.current, audio.duration || 0);
+            pendingOffset.current = 0;
+            player.events.onTimeUpdate();
+            onPosition({ sceneId: scene.id, offset: audio.currentTime });
+            if (continuePlaying.current) { continuePlaying.current = false; void player.toggle(); }
+          }}
+          onTimeUpdate={() => {
+            player.events.onTimeUpdate();
+            onPosition({ sceneId: scene.id, offset: audioRef.current?.currentTime ?? 0 });
+          }}
           onEnded={() => {
-            player.reset();
-            if (nextPlayable >= 0) changeScene(nextPlayable);
+            player.events.onEnded();
+            if (nextPlayable >= 0) changeScene(nextPlayable, true);
           }}
         />
       )}
@@ -87,11 +112,12 @@ export function ListenExperience({
               <select
                 aria-label="Narration language"
                 value={topic.locale}
-                onChange={(event) =>
+                onChange={(event) => {
+                  audioRef.current?.pause();
                   router.push(
-                    `/topics/${topic.slug}?mode=listen&lang=${event.target.value}`,
-                  )
-                }
+                    topicHref(topic.slug, "listen", event.target.value as typeof topic.locale, { sceneId: scene.id, offset: 0 }),
+                  );
+                }}
               >
                 {locales.map((locale) => (
                   <option key={locale.code} value={locale.code}>
@@ -107,6 +133,8 @@ export function ListenExperience({
                 value={track?.voice ?? ""}
                 disabled={!track}
                 onChange={(event) => {
+                  pendingOffset.current = 0;
+                  continuePlaying.current = false;
                   player.reset();
                   setVoice(event.target.value);
                 }}
@@ -139,23 +167,7 @@ export function ListenExperience({
                   : "Not available"}
               </span>
             </div>
-            <p className="adjacent-caption font-display font-semibold text-[20px] leading-[32px] text-[#b9d9aecc]">
-              {current > 0
-                ? captions.captions[current - 1].text
-                : "An illustrated story, at your own pace."}
-            </p>
-            <div className="current-caption [border-left:2px_solid_var(--gold)] [padding:4px_0_4px_24px] [&_p]:font-display [&_p]:font-semibold [&_p]:text-[36px] [&_p]:leading-[45px] [&_p]:text-pretty">
-              <p>
-                {captionText}
-              </p>
-            </div>
-            <p className="adjacent-caption font-display font-semibold text-[20px] leading-[32px] text-[#b9d9aecc]">
-              {current >= 0 && captions.captions[current + 1]
-                ? captions.captions[current + 1].text
-                : captions.failed
-                  ? "Captions could not be loaded."
-                  : "Audio controls become available when a reviewed track is ready."}
-            </p>
+            <SyncedLyrics captions={captions.captions} current={current} placeholder={captions.failed ? "Captions could not be loaded." : captionText} />
           </section>
           <section className="chapter-rail [&_>_.eyebrow]:text-soft-sage [&_>_.eyebrow]:mb-3 [&_button]:flex [&_button]:w-full [&_button]:gap-4 [&_button]:items-center [&_button]:py-3.5 [&_button]:[border-top:1px_solid_#b9d9ae26] [&_button]:text-soft-sage [&_button]:text-left [&_button]:font-display [&_button]:font-semibold [&_button]:text-[20px] [&_button]:leading-[28px] [&_button:last-child]:[border-bottom:1px_solid_#b9d9ae26] [&_button.is-current]:text-warm-gold max-md:[&_button]:gap-3 max-md:[&_button]:text-[18px]" aria-label="Audio scenes">
             <span className="eyebrow block font-mono font-medium text-[11px] leading-[16px] tracking-[0.8px] uppercase text-warm-gold">
@@ -254,10 +266,10 @@ export function ListenExperience({
                 <FloatingShare inline title={scene.title} download={{ url: track?.url ?? null, label: "Save audio" }} />
               </div>
             </div>
-            <MediaTimeline label="Audio progress" time={player.time} duration={player.duration} disabled={!track || !player.duration} onSeek={player.seek} />
+            <MediaTimeline mediaRef={audioRef} label="Audio progress" time={player.time} duration={player.duration} disabled={!track || !player.duration} onSeek={player.seek} />
           </div>
-          <div className="mobile-dock-caption px-3 text-center text-soft-sage/85 md:hidden [&_p]:max-h-18 [&_p]:overflow-y-auto [&_p]:font-display [&_p]:text-[17px] [&_p]:leading-[23px] [&_p]:text-pretty" aria-label="Current narration caption">
-            <p>{captionText}</p>
+          <div className="mobile-dock-caption px-3 text-center text-soft-sage/85 md:hidden" aria-label="Current narration caption">
+            <SyncedLyrics captions={captions.captions} current={current} placeholder={captionText} compact />
           </div>
           {player.error && (
             <p className="media-error [grid-column:1/-1] text-[13px] text-warm-gold" role="alert">

@@ -1,10 +1,10 @@
 [
   {
     "id": "original-manifesto",
-    "title": "Original manifesto",
-    "status": "missing",
-    "assetId": null,
-    "sha256": null,
-    "pageCount": null
+    "title": "The Obi–Kwankwaso plan for government, 2027–2031",
+    "status": "reviewed",
+    "assetId": "original-manifesto-pdf",
+    "sha256": "f4726ed2e03392a1e9885d6c331ac57a259b3ef6acf70b43b32c0447ee4888e7",
+    "pageCount": 80
   }
 ]

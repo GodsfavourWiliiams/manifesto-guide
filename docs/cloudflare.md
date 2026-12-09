@@ -6,11 +6,11 @@ The project targets Cloudflare Workers using `@opennextjs/cloudflare`. It has no
 
 `wrangler.jsonc` declares the Worker entry `.open-next/worker.js`, static assets, a `WORKER_SELF_REFERENCE` service binding, the `MEDIA` R2 bucket binding and the `IMAGES` binding used by OpenNext image optimization. The configured bucket name is `manifesto-guide-media`. The bucket has not been created. `workers_dev` and preview URLs are disabled so publishing requires an intentional domain/route configuration.
 
-`open-next.config.ts` uses the adapter defaults. Pages render per request for unique CSP nonces; there is no application ISR/cache storage dependency. Media uses its own bounded cache headers. No content database is required.
+`npm run build` runs OpenNext, whose explicit `buildCommand` runs `npm run build:next`. This produces both the Next.js application and `.open-next/worker.js`, assets and compiled config without recursion. Pages render per request for unique CSP nonces; there is no application ISR/cache storage dependency.
 
 ```sh
 npm run cf:typegen
-npm run build:worker
+npm run build
 npm run preview
 ```
 
@@ -25,7 +25,17 @@ Production builds explicitly use Next.js Webpack. Turbopack production compilati
 3. Supply approved media under `.media-source/`, verify checksums with `npm run media:upload`, and upload intentionally with `npm run media:upload -- --remote`.
 4. Configure a domain/route, set `SITE_URL` to its HTTPS origin, and rerun `npm run cf:typegen` after binding changes. `SITE_URL` must be available to both the build environment and Worker runtime when metadata is built/rendered.
 5. Complete source review, Stitch implementation and runtime QA. Enable search indexing only as part of launch, updating both metadata and robots together.
-6. Run `npm ci`, `npm run check`, `npm run build:worker`, then `npm run deploy` when deployment is authorized.
+6. Run `npm ci`, `npm run check`, `npm run build`, then `npm run deploy` when deployment is authorized.
+
+## Cloudflare Git build settings
+
+- Build command: `npm run build`
+- Deploy command: `npm run deploy` (or the existing `npx wrangler deploy`, which detects OpenNext)
+- Root directory: the repository directory containing `package.json` and `wrangler.jsonc`.
+
+The 9 December failure occurred because the old `build` script ran only `next build`, leaving no compiled OpenNext config for deployment. The default build now includes that missing adapter step. Do not use `npm run build:next` as the Cloudflare build command. The dependency deprecation/install-script warnings in that log were not the failing step.
+
+Building is local and does not deploy. `deploy` uploads an already-built Worker and must only be run after explicit approval. Removing visible video draft labels does not change content/media publication flags, populate remote R2 or configure a public domain.
 
 GitHub Actions only validates and builds. It does not deploy or require Cloudflare secrets.
 

@@ -8,7 +8,7 @@ import type { Locale } from "@/lib/content/schema";
 import type { DiscoveryTopic, Picture } from "@/lib/experience";
 import { locales } from "@/lib/locales";
 import { Artwork, Icon, Popover } from "./ui";
-import { AskPanel, LanguageOptions } from "./utility-panels";
+import { LanguageOptions } from "./utility-panels";
 import { FloatingShare } from "./floating-share";
 import { usePreferences } from "./animation-provider";
 
@@ -46,8 +46,14 @@ export function HomeDiscovery({
   const root = useRef<HTMLDivElement>(null);
   useEntrance(root, "home");
   const [query, setQuery] = useState("");
+  const [asked, setAsked] = useState(false);
+  const questionInput = useRef<HTMLInputElement>(null);
   const router = useRouter();
-  const { settings } = usePreferences();
+  const { settings, reducedMotion } = usePreferences();
+  function focusQuestion() {
+    questionInput.current?.focus({ preventScroll: true });
+    questionInput.current?.scrollIntoView({ behavior: reducedMotion ? "instant" : "smooth", block: "center" });
+  }
   const filtered = topics.filter((topic) =>
     `${topic.title} ${keywords[topic.order - 1]}`
       .toLowerCase()
@@ -82,9 +88,9 @@ export function HomeDiscovery({
                 }}
               />
             </Popover>
-            <Popover id="home-ask" label="Ask Manifesto" icon="mic" gold>
-              <AskPanel key={query} initialQuestion={query} />
-            </Popover>
+            <button type="button" onClick={focusQuestion} aria-label="Ask Manifesto" className="pill inline-flex min-h-9 items-center justify-center gap-1 rounded-full bg-warm-gold px-4 text-xs font-medium text-deep-ink transition-colors hover:bg-soft-sage">
+              <Icon name="mic" /><span>Ask Manifesto</span>
+            </button>
           </div>
         </div>
       </header>
@@ -113,8 +119,8 @@ export function HomeDiscovery({
                 className="hero-search flex items-center gap-1 w-full max-w-128 border border-soft-sage/30 rounded-full [padding:4px_4px_4px_24px] bg-deep-ink text-warm-gold [&:focus-within]:border-warm-gold [&_input]:w-full [&_input]:min-w-0 [&_input]:flex-1 [&_input]:bg-transparent [&_input]:text-white [&_input]:[border:0] [&_input]:[outline:0] [&_input]:[padding:6px_8px] [&_input]:text-[15px] [&_input::placeholder]:text-[#b9d9aeb3] [&_.pill]:min-h-7 [&_.pill]:py-1 max-md:pl-3 max-md:[&_input]:text-[12px]"
                 onSubmit={(event) => {
                   event.preventDefault();
-                  document.getElementById("home-ask")?.showPopover();
-                  document.getElementById("policy-question")?.focus();
+                  setAsked(true);
+                  focusQuestion();
                 }}
               >
                 <Icon name="search" />
@@ -123,15 +129,18 @@ export function HomeDiscovery({
                 </label>
                 <input
                   id="topic-search"
+                  ref={questionInput}
+                  aria-describedby={asked ? "ask-preview-note" : undefined}
                   placeholder="Ask a question about power, food, jobs…"
                   value={query}
-                  onChange={(event) => setQuery(event.target.value)}
+                  onChange={(event) => { setQuery(event.target.value); setAsked(false); }}
                   maxLength={120}
                 />
                 <button type="submit" className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white pill-gold [&.pill-gold]:text-deep-ink [&.pill-gold]:bg-warm-gold [&.pill-gold]:border-transparent [&.pill-gold:hover:not(:disabled)]:text-deep-ink [&.pill-gold:hover:not(:disabled)]:bg-soft-sage">
                   Ask
                 </button>
               </form>
+              {asked && <div id="ask-preview-note" role="status" className="max-w-lg text-sm leading-6 text-soft-sage">AI answers are coming soon. <a href={site.manifestoUrl} target="_blank" rel="noopener noreferrer" className="text-warm-gold underline underline-offset-4">Read the original manifesto</a>.</div>}
             </div>
             {!settings.lowData && (
               <figure className="hero-art rounded-[28px] overflow-hidden border border-soft-sage/25 [box-shadow:0_25px_50px_-12px_#0004] bg-deep-ink [&_figcaption]:[padding:16px_24px] [&_figcaption]:[border-top:1px_solid_#b9d9ae33] [&_figcaption]:flex [&_figcaption]:justify-between [&_figcaption]:gap-2 [&_figcaption]:items-center [&_figcaption_em]:text-warm-gold [&_figcaption_em]:italic [&_figcaption_em]:font-display [&_figcaption_em]:font-semibold [&_figcaption_em]:text-[16px] [&_figcaption_em]:leading-[24px] [&_figcaption_>_span]:text-[12px] [&_figcaption_>_span]:text-soft-sage max-lg:max-w-full max-md:hidden">

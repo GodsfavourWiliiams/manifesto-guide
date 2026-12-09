@@ -1,6 +1,6 @@
 import "server-only";
 import designAssets from "../../../content/design-assets.json";
-import presentation from "../../../content/presentation.json";
+import { site } from "../site";
 import { locales } from "../locales";
 import type { Locale } from "./schema";
 import type {
@@ -10,10 +10,10 @@ import type {
   Picture,
   StoryScene,
 } from "../experience";
-import { getPublishedMedia, getTopicState, sources, topics } from "./server";
+import { getExperienceMedia, getExperienceState, topics } from "./server";
 
 export function picture(id: string | null, alt?: string): Picture | null {
-  const asset = id && getPublishedMedia(id);
+  const asset = id && getExperienceMedia(id);
   if (!asset) return null;
   return {
     url: `/media/${asset.id}`,
@@ -24,29 +24,28 @@ export function picture(id: string | null, alt?: string): Picture | null {
 export function discoveryTopics() {
   return topics.map((topic) => ({
     ...topic,
-    picture: picture(`design-${topic.id}`),
+    picture: experience(topic.slug, "en")?.poster ?? picture(`design-${topic.id}`),
   }));
 }
 export function experience(slug: string, locale: Locale): Experience | null {
-  const state = getTopicState(slug, locale);
+  const state = getExperienceState(slug, locale);
   if (state.status === "not-found") return null;
-  const design = slug === "electricity-energy" ? presentation[slug] : null;
+
   const result: Experience = {
     slug,
     title: state.topic.title,
     order: state.topic.order,
     locale,
     status: state.status,
-    headline: design?.headline ?? state.topic.title,
+    headline: state.topic.title,
     description:
-      design?.description ??
       "Explore this illustrated topic. The original manifesto and reviewed content will be added as they become available.",
-    poster: picture(design?.poster ?? `design-${slug}`),
+    poster: picture(`design-${slug}`),
     scenes: [],
     films: [],
   };
   if (state.status !== "available") {
-    const previews = design?.scenes ?? [
+    const previews = [
       {
         id: "overview",
         title: state.topic.title,
@@ -81,16 +80,11 @@ export function experience(slug: string, locale: Locale): Experience | null {
     picture: picture(scene.illustrationId, scene.accessibleDescription),
     hotspots: scene.hotspots,
     references: scene.sourceReferences.map((ref) => {
-      const source = sources.find((item) => item.id === ref.documentId);
-      const asset = source?.assetId && getPublishedMedia(source.assetId);
-      return {
-        label: ref.label,
-        href: asset ? `/media/${asset.id}#page=${ref.pdfPages[0]}` : null,
-      };
+      return { label: ref.label, href: site.manifestoUrl };
     }),
     tracks: scene.audioTracks.flatMap((track) => {
-      const asset = getPublishedMedia(track.audioId);
-      const captions = track.captionsId ? getPublishedMedia(track.captionsId) : null;
+      const asset = getExperienceMedia(track.audioId);
+      const captions = track.captionsId ? getExperienceMedia(track.captionsId) : null;
       if (!asset) return [];
       return [
         {
@@ -106,18 +100,20 @@ export function experience(slug: string, locale: Locale): Experience | null {
       ];
     }),
   }));
+  result.poster = result.scenes[0]?.picture ?? null;
   result.films = state.content.videos.flatMap((video): Film[] => {
-    const asset = getPublishedMedia(video.videoId);
-    const captions = video.captionsId ? getPublishedMedia(video.captionsId) : null;
+    const asset = getExperienceMedia(video.videoId);
+    const captions = video.captionsId ? getExperienceMedia(video.captionsId) : null;
     if (!asset) return [];
     return [
       {
+        chapters: video.chapters,
         url: `/media/${asset.id}`,
         filename: asset.filename,
         format: video.format,
         locale: video.locale,
         captionsUrl:
-          captions?.mimeType === "text/vtt" ? `/media/${captions.id}` : null,
+          captions?.mimeType === "application/json" ? `/media/${captions.id}` : null,
         duration: asset.durationSeconds,
         bytes: asset.bytes,
         width: asset.width,

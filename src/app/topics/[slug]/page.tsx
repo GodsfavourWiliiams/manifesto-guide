@@ -3,11 +3,12 @@ import { notFound } from "next/navigation";
 import { topics } from "@/lib/content/server";
 import { experience, availability } from "@/lib/content/experience-server";
 import { parseLocale } from "@/lib/locales";
+import { parseOffset } from "@/lib/scene-navigation";
 import { TopicExperience } from "@/components/topic-experience";
 
 type Props = {
   params: Promise<{ slug: string }>;
-  searchParams: Promise<{ lang?: string; mode?: string }>;
+  searchParams: Promise<{ lang?: string; mode?: string; scene?: string; offset?: string }>;
 };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
@@ -28,7 +29,8 @@ export default async function TopicPage({ params, searchParams }: Props) {
   if (!topic) notFound();
   return (
     <TopicExperience
-      key={`${slug}-${locale}-${mode}`}
+      key={`${slug}-${locale}-${mode}-${query.scene ?? ""}-${query.offset ?? ""}`}
+      initialPosition={{ sceneId: query.scene ?? "", offset: parseOffset(query.offset) }}
       topic={topic}
       mode={mode}
       available={availability(slug)}

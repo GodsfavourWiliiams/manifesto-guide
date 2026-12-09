@@ -10,7 +10,7 @@
 - Public readers, search, and future Q&A must use publication-gated content only. The 85-record brief is editorial input, not verified source evidence.
 - Cloudflare Workers via OpenNext; R2 for media. No Vercel infrastructure, database, admin dashboard, authentication, or AI service is configured.
 - Keep credentials, `.media-source`, local state, and generated outputs out of Git. Do not publish the scaffold or provision paid resources without an applicable user instruction.
-- Validate content, run `npm run check`, `npm run build`, and `npm run build:worker` after structural changes. Compare major interfaces with Stitch screenshots once supplied.
+- Validate content, run `npm run check` and `npm run build` (Next.js plus the OpenNext Worker) after structural changes. Compare major interfaces with Stitch screenshots once supplied.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

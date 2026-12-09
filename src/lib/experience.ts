@@ -1,4 +1,6 @@
 import type { Locale } from "./content/schema";
+import type { z } from "zod";
+import type { chapterSchema } from "./content/schema";
 
 export type Mode = "read" | "listen" | "watch";
 export type Picture = { url: string; alt: string };
@@ -27,6 +29,7 @@ export type StoryScene = {
   }[];
 };
 export type Film = {
+  chapters: z.infer<typeof chapterSchema>[];
   url: string;
   filename: string;
   format: "landscape" | "portrait" | "square";

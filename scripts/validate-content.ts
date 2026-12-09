@@ -41,6 +41,19 @@ for (const [locale, data] of Object.entries(localeContent)) {
     for (const video of topic.videos) {
       assert.equal(video.locale, locale);
       expectAsset(video.videoId, "video"); expectAsset(video.captionsId, "captions");
+      assert.deepEqual(video.chapters.map((chapter) => chapter.sceneId), topic.scenes.map((scene) => scene.id));
+      const duration = assets.get(video.videoId)?.durationSeconds;
+      assert.ok(duration);
+      let previousVoiceEnd = 0;
+      for (const chapter of video.chapters) {
+        assert.ok(chapter.visualStartSeconds <= chapter.voiceStartSeconds);
+        assert.ok(chapter.voiceStartSeconds >= previousVoiceEnd);
+        assert.ok(chapter.voiceEndSeconds > chapter.voiceStartSeconds);
+        assert.ok(chapter.voiceEndSeconds <= chapter.visualEndSeconds);
+        assert.ok(chapter.visualEndSeconds <= duration + 0.1);
+        previousVoiceEnd = chapter.voiceEndSeconds;
+      }
+      if (video.captionsId) assert.equal(assets.get(video.captionsId)?.mimeType, "application/json");
     }
   }
 }
