@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { connection } from "next/server";
 import { site, siteUrl } from "@/lib/site";
+import { AnimationProvider } from "@/components/animation-provider";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -17,6 +18,6 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   await connection();
   return <html lang="en"><body>
     <a className="skip-link" href="#main">Skip to content</a>
-    {children}
+    <AnimationProvider>{children}</AnimationProvider>
   </body></html>;
 }

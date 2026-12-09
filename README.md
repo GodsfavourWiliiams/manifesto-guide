@@ -27,6 +27,7 @@ The Worker preview uses port 3201. Wrangler needs permission to write its normal
 ## Included foundation
 
 - Next.js App Router, TypeScript, Tailwind CSS, OpenNext and Wrangler.
+- Motion, GSAP/ScrollTrigger, GSAP React integration, Lenis and Lottie React; a site-wide Motion reduced-motion policy. See the [animation toolkit](docs/animation.md).
 - Homepage and reusable `/topics/[slug]` route for exactly nine topics.
 - Five explicit locale files: English, Nigerian Pidgin, Hausa, Yoruba and Igbo. Only English has supplied drafts; translations remain unavailable.
 - The supplied 85-record production brief: 73 topic scenes and 12 supporting illustrations. Content is independent of components.
