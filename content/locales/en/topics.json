@@ -323,7 +323,7 @@
           "format": "landscape",
           "locale": "en",
           "videoId": "electricity-energy-en-landscape",
-          "captionsId": "electricity-energy-en-vtt",
+          "captionsId": "electricity-energy-en-captions",
           "chapters": [
             {
               "sceneId": "01-energy-cover",
@@ -660,7 +660,7 @@
           "format": "landscape",
           "locale": "en",
           "videoId": "food-cost-of-living-en-landscape",
-          "captionsId": "food-cost-of-living-en-vtt",
+          "captionsId": "food-cost-of-living-en-captions",
           "chapters": [
             {
               "sceneId": "02-food-cover",
@@ -1029,7 +1029,7 @@
           "format": "landscape",
           "locale": "en",
           "videoId": "security-safety-en-landscape",
-          "captionsId": "security-safety-en-vtt",
+          "captionsId": "security-safety-en-captions",
           "chapters": [
             {
               "sceneId": "03-security-cover",
@@ -1405,7 +1405,7 @@
           "format": "landscape",
           "locale": "en",
           "videoId": "jobs-business-en-landscape",
-          "captionsId": "jobs-business-en-vtt",
+          "captionsId": "jobs-business-en-captions",
           "chapters": [
             {
               "sceneId": "04-jobs-cover",
