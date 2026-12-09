@@ -37,6 +37,10 @@ The 9 December failure occurred because the old `build` script ran only `next bu
 
 If the build succeeds but deployment reports a missing `previews` block, check the dashboard's Deploy command. `npx wrangler preview` invokes the separate beta Worker Previews service; it is not the production deployment command. Replace it with `npm run deploy`. Do not add preview resource bindings to solve this deployment-command error. The project's `npm run preview` is a local OpenNext runtime preview and also does not deploy the site.
 
+The subsequent `previews.r2_buckets[0].bucket_name="<REPLACE_ME>"` error came from copying the beta preview template into `wrangler.jsonc`. That entire unused block has been removed. The normal `MEDIA` binding still requires a real `manifesto-guide-media` bucket at deployment time; creating an empty bucket and uploading media are separate steps. Local build success does not verify that remote bucket or a public route exists.
+
+Moment Lark uses exported static pages in `out` and a custom `server/index.ts` Worker. This application uses the OpenNext-generated `.open-next/worker.js` and `.open-next/assets` instead. Keep its OpenNext runtime bindings; copying Moment Lark's entry point or asset directory would break this application's deployment.
+
 Building is local and does not deploy. `deploy` uploads an already-built Worker and must only be run after explicit approval. Removing visible video draft labels does not change content/media publication flags, populate remote R2 or configure a public domain.
 
 GitHub Actions only validates and builds. It does not deploy or require Cloudflare secrets.

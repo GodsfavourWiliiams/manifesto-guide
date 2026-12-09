@@ -15,15 +15,4 @@
   "observability": { "enabled": true },
   "workers_dev": false,
   "preview_urls": false,
-  "previews": {
-    "r2_buckets": [
-      {
-        "binding": "MEDIA",
-        "bucket_name": "<REPLACE_ME>",
-      },
-    ],
-    "images": {
-      "binding": "IMAGES",
-    },
-  },
 }
