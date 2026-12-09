@@ -1,0 +1,30 @@
+[
+  {
+    "text": "Clear command and clear roles prevent confusion in a crisis.",
+    "startMs": 275,
+    "endMs": 4338,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The NDC proposes weekly operational meetings chaired by the President,",
+    "startMs": 4338,
+    "endMs": 9300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "merit-based appointments, armed forces focused on external defence,",
+    "startMs": 9300,
+    "endMs": 14112,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "borders, and active insurgencies, and police leading internal security.",
+    "startMs": 14112,
+    "endMs": 19175,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

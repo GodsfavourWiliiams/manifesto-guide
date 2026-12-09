@@ -8,9 +8,11 @@ if (process.env.NODE_ENV === "development") {
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
+  // Media is packaged as static assets, never inside the Worker JavaScript.
+  outputFileTracingExcludes: { "/*": ["./media/**/*", "./.media-source/**/*"] },
   images: {
     qualities: [35, 85],
-    // Only this app's allowlisted R2 media route; no arbitrary remote fetches.
+    // Only this app's allowlisted media route; no arbitrary remote fetches.
     remotePatterns: [],
     localPatterns: [{ pathname: "/media/**", search: "" }],
     dangerouslyAllowSVG: false,

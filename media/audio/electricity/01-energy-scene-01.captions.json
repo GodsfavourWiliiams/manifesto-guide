@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Nigeria has installed power capacity that is not reaching citizens.",
+    "startMs": 325,
+    "endMs": 5138,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The NDC proposes resolving gas-payment bottlenecks,",
+    "startMs": 5138,
+    "endMs": 8988,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "expanding solar and mini-grids, advancing hydro projects including",
+    "startMs": 8988,
+    "endMs": 13325,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Mambilla, and manufacturing meters, transformers,",
+    "startMs": 13325,
+    "endMs": 17025,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "and solar equipment locally.",
+    "startMs": 17025,
+    "endMs": 19050,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

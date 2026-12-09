@@ -9,7 +9,7 @@ assert.deepEqual(topics.map((topic) => topic.id), expected);
 assert.equal(production.assets.length, 85);
 assert.equal(new Set(production.assets.map((asset) => asset.id)).size, 85);
 assert.equal(new Set(media.map((asset) => asset.id)).size, media.length);
-assert.equal(new Set(media.map((asset) => asset.r2Key)).size, media.length);
+assert.equal(new Set(media.map((asset) => asset.localPath)).size, media.length);
 assert.equal(production.assets.filter((asset) => asset.illustrationId).length, production.localIllustrationRecords);
 const assets = new Map(media.map((asset) => [asset.id, asset]));
 const documentIds = new Set(sources.map((source) => source.id));

@@ -16,35 +16,33 @@ export function parseByteRange(value: string | null, size: number): ByteRange | 
   return { offset: start, length: Math.min(end, size - 1) - start + 1 };
 }
 
-export async function serveMedia(request: Request, asset: MediaAsset, bucket: R2Bucket): Promise<Response> {
-  const metadata = await bucket.head(asset.r2Key);
-  if (!metadata) return new Response("Media not available", { status: 404 });
+export async function serveMedia(request: Request, asset: MediaAsset, readBody: (range: ByteRange | null) => Promise<BodyInit | null>): Promise<Response> {
+  const etag = `"${asset.sha256}"`;
   const headers = new Headers({
     "Content-Type": asset.mimeType,
     "X-Content-Type-Options": "nosniff",
     "X-Frame-Options": "SAMEORIGIN",
     "Content-Security-Policy": "frame-ancestors 'self'",
     "Accept-Ranges": "bytes",
-    "ETag": metadata.httpEtag,
-    "Last-Modified": metadata.uploaded.toUTCString(),
+    "ETag": etag,
     "Cache-Control": "public, max-age=3600",
     "Content-Disposition": `${new URL(request.url).searchParams.get("download") === "1" ? "attachment" : "inline"}; filename="${asset.filename}"`,
   });
-  if (request.headers.get("if-none-match")?.split(",").map((tag) => tag.trim()).some((tag) => tag === metadata.httpEtag || tag === "*")) {
+  if (request.headers.get("if-none-match")?.split(",").map((tag) => tag.trim()).some((tag) => tag === etag || tag === "*")) {
     return new Response(null, { status: 304, headers });
   }
   // RFC 9110: Range is evaluated only for GET, and ignored if If-Range changed.
   const ifRange = request.headers.get("if-range");
-  const mayUseRange = !ifRange || ifRange === metadata.httpEtag || ifRange === metadata.uploaded.toUTCString();
-  const range = parseByteRange(request.method === "GET" && mayUseRange ? request.headers.get("range") : null, metadata.size);
+  const mayUseRange = !ifRange || ifRange === etag;
+  const range = parseByteRange(request.method === "GET" && mayUseRange ? request.headers.get("range") : null, asset.bytes);
   if (range === "invalid") {
-    headers.set("Content-Range", `bytes */${metadata.size}`);
+    headers.set("Content-Range", `bytes */${asset.bytes}`);
     return new Response(null, { status: 416, headers });
   }
-  headers.set("Content-Length", String(range?.length ?? metadata.size));
-  if (range) headers.set("Content-Range", `bytes ${range.offset}-${range.offset + range.length - 1}/${metadata.size}`);
+  headers.set("Content-Length", String(range?.length ?? asset.bytes));
+  if (range) headers.set("Content-Range", `bytes ${range.offset}-${range.offset + range.length - 1}/${asset.bytes}`);
   if (request.method === "HEAD") return new Response(null, { headers });
-  const object = await bucket.get(asset.r2Key, range ? { range } : undefined);
-  if (!object) return new Response("Media not available", { status: 404 });
-  return new Response(object.body, { status: range ? 206 : 200, headers });
+  const body = await readBody(range);
+  if (!body) return new Response("Media not available", { status: 404 });
+  return new Response(body, { status: range ? 206 : 200, headers });
 }

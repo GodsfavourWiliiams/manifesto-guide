@@ -1,9 +1,10 @@
 import { createHash } from "node:crypto";
-import { readFile, writeFile, mkdir, copyFile } from "node:fs/promises";
-import { resolve, dirname, basename, extname, relative } from "node:path";
+import { readFile, writeFile } from "node:fs/promises";
+import { resolve, basename, extname, relative } from "node:path";
 import { execFileSync } from "node:child_process";
 import { z } from "zod";
 import { chapterSchema, idSchema, localeContentSchema, mediaSchema } from "../src/lib/content/schema";
+import { copyDeliveryFile } from "./delivery-file";
 
 // Explicit one-time file import. Neither project is a runtime/build dependency.
 const [handoffDirectory, sourceDirectory, videoDirectory] = process.argv.slice(2);
@@ -43,11 +44,11 @@ for (const topic of content.topics.slice(0, 4)) {
     const extension = extname(path);
     const mime = ({ '.jpeg': 'image/jpeg', '.jpg': 'image/jpeg', '.mp4': 'video/mp4', '.wav': 'audio/wav', '.json': 'application/json', '.vtt': 'text/vtt' } as const)[extension as '.jpeg'];
     if (!mime) throw new Error(`Unsupported asset: ${path}`);
-    const probe = extension === '.json' || extension === '.vtt' ? null : JSON.parse(execFileSync('ffprobe', ['-v','error','-show_entries','format=duration:stream=width,height','-of','json',source], { encoding: 'utf8' }));
-    const destination = resolve('.media-source', localPath);
-    await mkdir(dirname(destination), { recursive: true });
-    await copyFile(source, destination);
-    additions.push(mediaSchema.parse({ id, kind, topicId: topic.topicId, locale: ['audio','video','captions'].includes(kind) ? 'en' : null, r2Key: `v1/${localPath}`, localPath, mimeType: mime, filename: basename(path), bytes: bytes.length, sha256: hash, publication: 'unpublished', width: probe?.streams?.[0]?.width ?? null, height: probe?.streams?.[0]?.height ?? null, durationSeconds: ['audio','video','animation'].includes(kind) ? Number(probe.format.duration) : null }));
+    const destination = resolve('media', localPath);
+    await copyDeliveryFile(source, destination);
+    const delivery = await readFile(destination);
+    const probe = extension === '.json' || extension === '.vtt' ? null : JSON.parse(execFileSync('ffprobe', ['-v','error','-show_entries','format=duration:stream=width,height','-of','json',destination], { encoding: 'utf8' }));
+    additions.push(mediaSchema.parse({ id, kind, topicId: topic.topicId, locale: ['audio','video','captions'].includes(kind) ? 'en' : null, localPath, mimeType: mime, filename: basename(path), bytes: delivery.length, sha256: createHash('sha256').update(delivery).digest('hex'), publication: 'unpublished', width: probe?.streams?.[0]?.width ?? null, height: probe?.streams?.[0]?.height ?? null, durationSeconds: ['audio','video','animation'].includes(kind) ? Number(probe.format.duration) : null }));
   }
   for (const [index, scene] of topic.scenes.entries()) {
     const supplied = handoff.scenes[index];

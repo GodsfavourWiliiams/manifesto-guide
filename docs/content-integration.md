@@ -1,6 +1,6 @@
 # First-four-topic content integration
 
-Updated 9 December 2026. The first four topics are imported for local review with 31 shared scenes and measured Read/Listen/Watch navigation. Content and media remain unpublished; the two projects are independent. No remote upload or deployment has been performed.
+Updated 9 December 2026. The first four topics are imported for local review with 31 shared scenes and measured Read/Listen/Watch navigation. Content and media remain unpublished; the two projects are independent. No remote upload or deployment was performed by this local change.
 
 ## Content owns the experience
 
@@ -21,7 +21,7 @@ For each topic/locale, hand over:
 - Clean per-scene narration audio and existing scene-relative caption JSON. Compress delivery audio to MP3 if needed; retain WAV masters and verify encoded durations/timing.
 - A full landscape MP4. For the web player, render without burned-in captions (`subtitles: false`) and supply full-film timed caption JSON. Burned-in captions can be a separate share/download version later.
 - A chapter map built from Remotion's existing `buildTimeline()` and measured recordings: `sceneId`, visual start/end, voice start/end and narration duration, all in seconds. Preserve intro, transition overlap and tail offsets. Do not estimate these from word count or divide the film into equal lengths.
-- Actual file size, dimensions, duration, MIME type and SHA-256 for each asset. Register independent copies under `.media-source/`; upload approved delivery files to R2, then publish their allowlisted manifest entries.
+- Actual file size, dimensions, duration, MIME type and SHA-256 for each asset. Register independent delivery copies under `media/`, respecting the 25 MiB per-file limit; approved manifest entries are packaged with the site.
 
 The video repository provides `npm run handoff:export` for scene maps, asset hashes, full-film JSON captions and an editor-facing WebVTT copy. The app imports the JSON and uses it for both the visible caption overlay and clickable transcript. It does not add a native browser subtitle track. Use `npm run render:web` and import from `out/web` to avoid burned-in captions; see [media controls](media-controls.md).
 
@@ -47,16 +47,16 @@ Changing the header language loads that locale for the current topic and keeps t
 
 The installed Kokoro `af_heart` voice is American English. Kokoro's official voice list does not list Nigerian Pidgin, Hausa, Yoruba or Igbo as supported languages. Switching its language label is not a production translation solution. Use reviewed native-speaker recordings or select and test a speech service that explicitly supports each required language. Compare pronunciation and meaning with a fluent reviewer before producing the whole library. [Kokoro official voices](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md).
 
-A practical release order is four complete English topics first, then one reviewed Pidgin topic across all three modes, followed by the remaining languages. This is a proposed release order, not permission to invent translations. Subtitles over English narration may ship separately only when clearly labelled as subtitles rather than a dub.
+The current recommendation is pre-generated, reviewed AI narration rather than visitor-triggered TTS. No provider has been selected or integrated. Audition one reviewed scene per language before bulk production, then release reviewed topic packs after the first four English topics are ready. The exporter/importer is currently English-only and still needs explicit locale support. See [the multilingual production plan](languages.md). Subtitles over English narration must be labelled as subtitles rather than a dub.
 
 ## What remains before the first four are production-ready
 
 - Reconcile every reading paragraph and narration against the original user-linked PDF, record exact physical pages, and approve the final wording. The Jobs source review is in the video repository; it does not approve the entire first-four library.
 - Review all complete films by watching and listening, especially acronym pronunciation and repeated movement from four-second source clips. Approve or replace artwork whose subject differs from its draft description.
-- All four full-resolution review MP4s and draft web caption tracks/chapter maps now exist. After editorial changes, regenerate their timing packages and render clean approved web-delivery MP4s without burned-in captions or draft labels. Review video/audio loudness and decoding, seeking, captions, mobile layouts and interrupted playback with actual media.
-- Import final scene illustrations and media for all four topics, replace temporary presentation artwork, write accurate alt text and place accessible hotspots on the real images.
-- Add shared scene navigation and locale-aware mode switching described above. Register the source evidence without reintroducing the removed local PDF viewer; the user-facing Source link stays on Google Drive.
-- Upload media to configured R2, verify ranges/MIME/cache/download responses, and then apply the existing content/source/media publication gates. Uploading bytes alone must not approve claims.
-- Test the four published topics in the Cloudflare Worker preview and deployed environment. Remote hosting and R2 configuration are still release work.
+- Four clean web MP4s without burned-in captions or visible draft labels, timed JSON captions and chapter maps have been rendered and imported locally. Re-export and re-import after editorial/timing changes. Complete loudness, listening, Safari playback, mobile layout and interrupted-playback review remains pending.
+- The first-four-topic illustrations and media are imported. Review their actual subjects, alt text and hotspot placement; approve or replace mismatched artwork. Temporary design artwork remains elsewhere in the UI.
+- Shared scene navigation and measured within-language offsets are implemented. Test all mode transitions with real media and extend language-switch handling when reviewed translations exist. The user-facing Source link stays on Google Drive.
+- Verify static-media byte ranges, MIME types, cache and download responses, and apply the existing content/source/media publication gates only after approval. Delivery files belong in the repository; no separate storage upload is needed.
+- Test the four published topics in the Cloudflare Worker preview and deployed environment. Remote deployment remains subject to explicit approval.
 
-Only after those checks can Ask Manifesto, the finished Share workflow, additional language releases and the other five topics be treated as the next workstream. Ask must eventually retrieve reviewed source passages and cite them; it must not invent answers from captions or placeholder UI. Share should later use actual available files and formats; it must not simulate exports. Neither feature is implemented by this handoff.
+Ask Manifesto, the finished Share workflow, additional language releases and the other five topics remain subsequent work. Ask must retrieve reviewed source passages and cite them; no AI backend is connected. Video-file sharing/download code already exists, but real-phone compatibility, native audio sharing and captioned social formats remain incomplete. Offer only files that actually exist; never simulate an export. See [the current handoff](continuation.md) for validation limits and transfer instructions.

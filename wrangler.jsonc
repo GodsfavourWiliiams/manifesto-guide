@@ -5,15 +5,11 @@
   "compatibility_date": "2026-12-09",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
-  "r2_buckets": [
-    { "binding": "MEDIA", "bucket_name": "manifesto-guide-media" },
-  ],
   "images": { "binding": "IMAGES" },
   "observability": { "enabled": true },
   "workers_dev": false,
   "preview_urls": false,
-  // Branch Previews use their own bindings, not the production R2 bucket.
-  // MEDIA is intentionally omitted until preview media storage is connected.
+  // Media ships with ASSETS. No separate storage service is required.
   "previews": {
     "images": { "binding": "IMAGES" },
   },

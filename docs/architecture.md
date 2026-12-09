@@ -6,7 +6,7 @@
 
 The application renders server components and uses local JSON, with no database, authentication or admin dashboard. `src/lib/grounding.ts` reserves a contract for future questions grounded in verified sources. It does not call an AI service.
 
-R2 serves bytes through `/media/[id]`, restricted to manifest IDs. UI components should use this route for illustration, animation, narration, caption and video URLs. There is no arbitrary URL proxy or browser upload endpoint. A media record is a stable reference with an R2 key and checksum; it is not proof that an object is currently uploaded or published.
+Media is served through `/media/[id]`, restricted to publishable manifest IDs. Development reads repository files under `media/`; production streams the corresponding bundled file through `env.ASSETS.fetch()`. Build-time packaging and the route share the same publication predicate, so unpublished files are omitted from static assets. Byte ranges, downloads and conditional requests are supported without loading entire videos into memory. See [media delivery](media.md).
 
 ## Route status
 
@@ -27,4 +27,4 @@ No alternate legacy route or language fallback exists. Unsupported language code
 
 GSAP and ScrollTrigger handle entrances; Motion handles scene crossfades. Header panels use the native nonmodal Popover API and are positioned beneath the trigger with viewport bounds. Language selection is a compact list without search or availability cards. Reading/data preferences persist locally. The user has explicitly prioritized UI work over additional application logic.
 
-The AI question UI is a preview only. No answer is fabricated. Media-dependent functionality and offline reading remain future integration work. Source links now open Google Drive rather than an embedded local PDF.
+The AI question UI is a preview only. No answer is fabricated. The first four topics have locally integrated Read/Listen/Watch media and shared scene navigation; public content approval remains pending. Offline reading is not implemented. Source links open Google Drive rather than an embedded local PDF. See [the continuation handoff](continuation.md) for current checks and [the language plan](languages.md) for proposed multilingual production.

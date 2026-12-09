@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Nobody should face estimated bills when they lack a meter.",
+    "startMs": 350,
+    "endMs": 4037,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The NDC proposes metering every customer to end estimated billing,",
+    "startMs": 4037,
+    "endMs": 8838,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "cutting losses and power theft,",
+    "startMs": 8838,
+    "endMs": 11150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "protecting low-income homes with a lifeline tariff,",
+    "startMs": 11150,
+    "endMs": 14400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "and auditing past power funds.",
+    "startMs": 14400,
+    "endMs": 16700,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

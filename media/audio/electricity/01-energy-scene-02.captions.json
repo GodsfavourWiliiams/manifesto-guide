@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Weak transmission lines leave the grid vulnerable to collapses.",
+    "startMs": 300,
+    "endMs": 4438,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The NDC proposes performance-based contracts for system and transmission",
+    "startMs": 4438,
+    "endMs": 9125,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "operators, real-time fault monitoring, grid upgrades,",
+    "startMs": 9125,
+    "endMs": 13488,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "and support for state electricity grids so one line failure does",
+    "startMs": 13488,
+    "endMs": 17400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "not darken the whole country.",
+    "startMs": 17400,
+    "endMs": 19375,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "text": "When food prices outpace earnings,",
+    "startMs": 275,
+    "endMs": 2612,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "families feel it at every meal.",
+    "startMs": 2612,
+    "endMs": 5088,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The NDC proposes launching a food-production emergency in month one",
+    "startMs": 5088,
+    "endMs": 9650,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "and publishing a basic food basket monthly from day one hundred so",
+    "startMs": 9650,
+    "endMs": 14050,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "affordability is tracked against minimum wage.",
+    "startMs": 14050,
+    "endMs": 17100,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

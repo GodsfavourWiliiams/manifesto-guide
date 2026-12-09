@@ -1,0 +1,30 @@
+[
+  {
+    "text": "Food prices shape whether families can eat well without falling behind.",
+    "startMs": 325,
+    "endMs": 4838,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The NDC proposes tackling food costs by boosting local harvests,",
+    "startMs": 4838,
+    "endMs": 9738,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "cutting post-harvest losses, lowering transport costs,",
+    "startMs": 9738,
+    "endMs": 13800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "and tracking a basic food basket monthly against minimum wage.",
+    "startMs": 13800,
+    "endMs": 17950,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

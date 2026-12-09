@@ -9,20 +9,21 @@
   },
   "scripts": {
     "dev": "next dev --port 3200",
-    "build": "opennextjs-cloudflare build",
+    "build": "opennextjs-cloudflare build && npm run media:bundle",
     "build:next": "next build --webpack",
     "start": "next start --port 3200",
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "node --import tsx --test tests/*.test.ts",
     "content:validate": "node --import tsx scripts/validate-content.ts",
-    "check": "npm run lint && npm run typecheck && npm run content:validate && npm test",
+    "check": "npm run lint && npm run typecheck && npm run content:validate && npm test && npm run media:validate",
     "preview": "opennextjs-cloudflare preview --port 3201",
     "deploy": "opennextjs-cloudflare deploy",
     "cf:typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
-    "media:upload": "node --import tsx scripts/upload-media.ts",
     "dev:review": "MANIFESTO_REVIEW=1 next dev --hostname 127.0.0.1 --port 3200",
-    "media:import": "node --import tsx scripts/import-media.ts"
+    "media:import": "node --import tsx scripts/import-media.ts",
+    "media:validate": "node --import tsx scripts/prepare-static-media.ts",
+    "media:bundle": "node --import tsx scripts/prepare-static-media.ts --bundle"
   },
   "dependencies": {
     "@fontsource-variable/crimson-pro": "5.3.1",

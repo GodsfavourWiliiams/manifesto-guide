@@ -1,0 +1,37 @@
+[
+  {
+    "text": "High fuel costs raise transport,",
+    "startMs": 300,
+    "endMs": 2750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "food, and business expenses.",
+    "startMs": 2750,
+    "endMs": 5112,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The NDC proposes cutting heavy pump-price levies,",
+    "startMs": 5112,
+    "endMs": 8625,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "preventing leakages with targeted relief and strategic reserves,",
+    "startMs": 8625,
+    "endMs": 12775,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "and expanding cleaner gas vehicles using CNG and LPG.",
+    "startMs": 12775,
+    "endMs": 17575,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

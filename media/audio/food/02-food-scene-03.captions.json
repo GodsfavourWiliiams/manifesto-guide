@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Much of Nigeria's harvest is lost before reaching families,",
+    "startMs": 325,
+    "endMs": 4075,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "and prices swing sharply between harvest and lean months.",
+    "startMs": 4075,
+    "endMs": 7938,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The NDC proposes local storage hubs,",
+    "startMs": 7938,
+    "endMs": 10912,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "cluster processing, rule-based strategic food reserves,",
+    "startMs": 10912,
+    "endMs": 14688,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "and credit and storage support for traders.",
+    "startMs": 14688,
+    "endMs": 17525,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

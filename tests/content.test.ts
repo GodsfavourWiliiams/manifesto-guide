@@ -34,7 +34,7 @@ test("unsupported and unavailable languages never become English translations", 
 
 test("media manifest rejects path traversal, remote URLs and header injection", () => {
   for (const path of ["../secret", "/etc/passwd", "https://example.com/file", "video/../../secret", "video\\secret"]) {
-    assert.equal(mediaSchema.safeParse({ ...media[0], r2Key: path }).success, false);
+    assert.equal(mediaSchema.safeParse({ ...media[0], localPath: path }).success, false);
   }
   assert.equal(mediaSchema.safeParse({ ...media[0], filename: 'movie.mp4"\r\nX-Test: injected' }).success, false);
 });

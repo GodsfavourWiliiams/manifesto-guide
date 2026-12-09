@@ -1,0 +1,44 @@
+[
+  {
+    "text": "Nigeria holds major oil and gas reserves,",
+    "startMs": 325,
+    "endMs": 3400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "yet refining and openness have fallen short.",
+    "startMs": 3400,
+    "endMs": 6588,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The NDC proposes output-linked concessions for state refineries,",
+    "startMs": 6588,
+    "endMs": 11038,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "metering every barrel against theft,",
+    "startMs": 11038,
+    "endMs": 13438,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "ending routine gas flaring, advancing Kolmani,",
+    "startMs": 13438,
+    "endMs": 17062,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "and running NNPC transparently.",
+    "startMs": 17062,
+    "endMs": 19925,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

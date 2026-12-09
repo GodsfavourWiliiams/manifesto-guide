@@ -69,7 +69,7 @@ export const mediaSchema = z.strictObject({
   id: idSchema,
   kind: z.enum(["illustration", "animation", "audio", "video", "captions", "document"]),
   topicId: idSchema.nullable(), locale: localeSchema.nullable(),
-  r2Key: relativePath, localPath: relativePath,
+  localPath: relativePath,
   mimeType: z.enum(["image/jpeg", "image/png", "image/webp", "audio/wav", "audio/mpeg", "video/mp4", "text/vtt", "application/json", "application/x-subrip", "application/pdf"]),
   filename: z.string().regex(/^[a-zA-Z0-9_.-]+$/),
   bytes: z.number().int().positive(), sha256: z.string().regex(/^[a-f0-9]{64}$/),

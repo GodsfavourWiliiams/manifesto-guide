@@ -1,0 +1,30 @@
+[
+  {
+    "text": "Ratifying state police is only the start;",
+    "startMs": 350,
+    "endMs": 3225,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "making it safe and fair is the real test.",
+    "startMs": 3225,
+    "endMs": 6338,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The NDC proposes national training standards,",
+    "startMs": 6338,
+    "endMs": 9662,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "fair state funding, and strict safeguards against political misuse.",
+    "startMs": 9662,
+    "endMs": 14125,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

@@ -2,6 +2,7 @@ import "server-only";
 import { localeContent, media, sources, topics } from "./data";
 import { isEditorialReview } from "./review";
 import { canPublishTopic } from "./publication";
+import { canDeliverMedia } from "./media-delivery";
 import type { Locale } from "./schema";
 
 export { topics, sources };
@@ -18,13 +19,7 @@ export function getTopicState(slug: string, locale: Locale) {
 }
 
 export function getPublishedMedia(id: string) {
-  const asset = media.find((entry) => entry.id === id && entry.publication === "published");
-  if (!asset) return undefined;
-  if (asset.topicId) {
-    const topic = topics.find((entry) => entry.id === asset.topicId);
-    if (!topic || getTopicState(topic.slug, asset.locale ?? "en").status !== "available") return undefined;
-  }
-  return asset;
+  return media.find((entry) => entry.id === id && canDeliverMedia(entry));
 }
 
 export function searchPublishedScenes(query: string, locale: Locale) {

@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Informal road levies and high fuel costs add up on every truckload",
+    "startMs": 325,
+    "endMs": 4512,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "of food.",
+    "startMs": 4512,
+    "endMs": 5662,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The NDC proposes ending illegal highway levies,",
+    "startMs": 5662,
+    "endMs": 9312,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "reopening safe routes, shifting bulk food to rail and river transport,",
+    "startMs": 9312,
+    "endMs": 14050,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "and converting food trucks to compressed natural gas.",
+    "startMs": 14050,
+    "endMs": 17450,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

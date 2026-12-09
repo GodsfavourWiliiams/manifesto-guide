@@ -18,11 +18,9 @@ Earlier browser checks covered the homepage on desktop and a 393 × 852 mobile v
 
 ## Assets
 
-Ten supplied downloads were inspected and copied unchanged into ignored `.media-source/design/`: `unnamed.jpg` is the homepage artwork; `unnamed (1).jpg` through `(9).jpg` match the nine topics in order. Their names and original design URLs are recorded in `content/design-assets.json`; checksums and R2 keys are in `content/media.json`. They have been seeded into local R2 only.
+Ten supplied downloads were inspected: `unnamed.jpg` is the homepage artwork; `(1)` through `(9)` match the nine topics. Their independent delivery copies now live in `media/design/`, with hashes and paths in `content/media.json`. They are published design assets and are automatically included in the website build. No separate storage setup is needed.
 
-The fourteen original Google image URLs redirected to sign-in. The separate grid, solar, metering and film artwork was not found in Downloads. Those four slots remain unavailable, rather than introducing replacement artwork. Component HTML sticker sheets and original full-page screenshots were not found. Browser layouts were assessed against the pasted HTML geometry; an exact screenshot comparison is still pending.
-
-To restore the ten local illustrations on another checkout, copy the mapped downloads to each manifest record’s `localPath` inside `.media-source`, then use Wrangler `r2 object put manifesto-guide-media/<r2Key> --file <staged-path> --content-type image/jpeg --local`. The existing all-media upload script verifies all staged files and supports dry runs; do not use `--remote` as part of local UI setup.
+The original Google image URLs redirected to sign-in. Four separate design slots were unavailable; actual first-four-topic production illustrations have since been imported. Component sticker sheets and original full-page screenshots were not found; the supplied HTML and subsequent user screenshots guide visual checks. See [the continuation handoff](continuation.md) for the latest state.
 
 ## Boundaries
 
