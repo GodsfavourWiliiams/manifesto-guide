@@ -1,0 +1,26 @@
+[
+  {
+    "topicId": "electricity-energy",
+    "episodeSha256": "a2ca4795ecc9063ab9751651f9ad6106ad7313f26223074e64f37162a7ecbaa2",
+    "videoSha256": "a42d08d490c520030bbabe4e2cf099e1345ce023cb826eca9ee6d233eda29ba7",
+    "editorialStatus": "draft"
+  },
+  {
+    "topicId": "food-cost-of-living",
+    "episodeSha256": "8c7f569df81317d922ab74ceb0a0e83b93188c5ff254fa17f723ddf10562833d",
+    "videoSha256": "b2aec7153039a3156d030da6bfabbcaae43718cdcbd234cd37902018a002b9be",
+    "editorialStatus": "draft"
+  },
+  {
+    "topicId": "security-safety",
+    "episodeSha256": "afdbb646ea1d72e3b1c36f57175255b5d811c2c451989a3083e8576ef97374c5",
+    "videoSha256": "aade53b0892df13d5669ead31455825014491585680c8334b05348a32a46511a",
+    "editorialStatus": "draft"
+  },
+  {
+    "topicId": "jobs-business",
+    "episodeSha256": "c18098f880a66cba330967df88cb1434a4ec26301b84745063f37aeceb5d31ca",
+    "videoSha256": "3ab64f45e328488fc83330c1d4789f9238da701596adca3f4fae901f2ed80f8d",
+    "editorialStatus": "draft"
+  }
+]

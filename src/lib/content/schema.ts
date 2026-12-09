@@ -8,6 +8,13 @@ const relativePath = z.string().min(1).refine(
   "Expected a safe relative path",
 );
 export const verificationSchema = z.enum(["unverified", "verified"]);
+export const chapterSchema = z.strictObject({
+  sceneId: idSchema,
+  visualStartSeconds: z.number().nonnegative(),
+  visualEndSeconds: z.number().positive(),
+  voiceStartSeconds: z.number().nonnegative(),
+  voiceEndSeconds: z.number().positive(),
+});
 export const referenceSchema = z.strictObject({
   documentId: idSchema,
   label: z.string().min(1),
@@ -46,6 +53,7 @@ export const topicContentSchema = z.strictObject({
   videos: z.array(z.strictObject({
     format: z.enum(["landscape", "portrait", "square"]), locale: localeSchema,
     videoId: idSchema, captionsId: idSchema.nullable(),
+    chapters: z.array(chapterSchema),
   })),
 });
 export const localeContentSchema = z.strictObject({

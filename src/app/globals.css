@@ -1,12 +1,190 @@
 @import "tailwindcss";
+@import "@fontsource-variable/crimson-pro";
+@import "@fontsource-variable/crimson-pro/wght-italic.css";
+@import "@fontsource-variable/recursive";
+@import "@fontsource-variable/spline-sans-mono";
 
-/* Temporary setup screen only. Replace with inspected Stitch tokens/components. */
-:root { color-scheme: light; }
-body { margin: 0; font-family: system-ui, sans-serif; color: #171717; background: #fff; }
-a { text-decoration: underline; text-underline-offset: 0.2em; }
-:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
-.skip-link { position: absolute; left: 1rem; top: -5rem; padding: 0.75rem; background: white; z-index: 10; }
-.skip-link:focus { top: 1rem; }
+@font-face {
+  font-family: "Material Symbols Outlined";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("/fonts/material-symbols.woff2") format("woff2");
+}
+@theme {
+  --color-deep-forest: #143d30;
+  --color-soft-sage: #b9d9ae;
+  --color-warm-ivory: #f8f7f2;
+  --color-deep-ink: #19221e;
+  --color-warm-gold: #d4a853;
+  --color-terracotta: #b85332;
+  --color-ochre: #b97d1e;
+  --color-sky-blue: #3a7a96;
+  --color-olive-green: #566b3a;
+  --font-display: "Crimson Pro Variable", Georgia, serif;
+  --font-body: "Recursive Variable", sans-serif;
+  --font-symbols: "Material Symbols Outlined";
+  --font-mono: "Spline Sans Mono Variable", monospace;
+  --radius-sm: 2px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+}
+@layer base {
+:root {
+  color-scheme: light;
+  --forest: #143d30;
+  --sage: #b9d9ae;
+  --paper: #f8f7f2;
+  --ink: #19221e;
+  --gold: #d4a853;
+  --muted: #414845;
+  --line: #c9c6bc;
+  --surface-low: #f1efe8;
+  --surface: #eae7df;
+  --display: "Crimson Pro Variable", Georgia, serif;
+  --body: "Recursive Variable", sans-serif;
+  --mono: "Spline Sans Mono Variable", monospace;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+body {
+  margin: 0;
+  font-family: var(--body);
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  font-weight: 500;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button,
+summary,
+a,
+select,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+button,
+summary,
+select {
+  cursor: pointer;
+}
+button:disabled,
+select:disabled,
+input:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+a {
+  text-decoration: none;
+}
+button {
+  border: 0;
+  background: none;
+}
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+::selection {
+  color: var(--ink);
+  background: var(--gold);
+}
+summary {
+  list-style: none;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+select {
+  border: 1px solid #b9d9ae40;
+  border-radius: 999px;
+  padding: 7px 12px;
+  background: var(--ink);
+  color: white;
+  font: 500 12px/18px var(--body);
+  max-width: 100%;
+}
+input[type="range"] {
+  accent-color: var(--gold);
+  cursor: pointer;
+  height: 16px;
+}
+[data-large-text="true"] .reading-text,
+[data-large-text="true"] .panel-stack p,
+[data-large-text="true"] .hero-copy > p {
+  font-size: 19px;
+  line-height: 30px;
+}
+[data-high-contrast="true"] {
+  --paper: #fff;
+  --ink: #000;
+  --muted: #000;
+  --line: #000;
+  --surface-low: #fff;
+  --surface: #eee;
+}
+[data-high-contrast="true"] .reading-layout {
+  color: #000;
+}
+[data-high-contrast="true"] .artwork {
+  filter: contrast(1.1);
+}
+[data-reduced-motion="true"] *,
+[data-reduced-motion="true"] *::before,
+[data-reduced-motion="true"] *::after {
+  scroll-behavior: auto !important;
+  animation: none !important;
+  transition: none !important;
+}
+[data-reduced-motion="true"] .topic-card:hover {
+  translate: none;
+}
+[data-reduced-motion="true"] .topic-card:hover img {
+  transform: none;
+}
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  .topic-card:hover {
+    translate: none;
+  }
+  .topic-card:hover img {
+    transform: none;
+  }
+}
+
 }

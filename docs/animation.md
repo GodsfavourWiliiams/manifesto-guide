@@ -1,6 +1,6 @@
 # Animation toolkit
 
-The main application has its own animation dependencies. The Remotion project remains independent. Visual choreography will follow the supplied Stitch designs; this setup does not add speculative animations to the temporary screens.
+The main application has its own animation dependencies. The Remotion project remains independent. The UI now uses GSAP timelines for headline word reveals, artwork wipes, staggered header and topic entrances, ScrollTrigger card reveals, and anchored popover reveals. Motion handles reading scene crossfades. Both system reduced motion and the reading settings switch bypass these effects.
 
 | Package | Responsibility |
 | --- | --- |

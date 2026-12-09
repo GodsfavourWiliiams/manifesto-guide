@@ -1,7 +1,7 @@
 {
   "plannedIllustrations": 85,
   "reportedGenerated": 48,
-  "localIllustrationRecords": 24,
+  "localIllustrationRecords": 32,
   "assets": [
     {
       "id": "01-energy-cover",
@@ -169,56 +169,56 @@
       "topicId": "jobs-business",
       "plannedFilename": "04-jobs-cover.png",
       "sequence": "Cover — Nigerian Manufacturing and Commercial Environment",
-      "illustrationId": null
+      "illustrationId": "04-jobs-cover-illustration"
     },
     {
       "id": "04-jobs-scene-01",
       "topicId": "jobs-business",
       "plannedFilename": "04-jobs-scene-01.png",
       "sequence": "Scene 01 — Industrial Clusters, Special Agro-Industrial Zones and Regional Strengths",
-      "illustrationId": null
+      "illustrationId": "04-jobs-scene-01-illustration"
     },
     {
       "id": "04-jobs-scene-02",
       "topicId": "jobs-business",
       "plannedFilename": "04-jobs-scene-02.png",
       "sequence": "Scene 02 — Small Businesses, Affordable Credit and Youth Venture Finance",
-      "illustrationId": null
+      "illustrationId": "04-jobs-scene-02-illustration"
     },
     {
       "id": "04-jobs-scene-03",
       "topicId": "jobs-business",
       "plannedFilename": "04-jobs-scene-03.png",
       "sequence": "Scene 03 — \"Nigeria First\" Procurement, Local Content and Value Addition",
-      "illustrationId": null
+      "illustrationId": "04-jobs-scene-03-illustration"
     },
     {
       "id": "04-jobs-scene-04",
       "topicId": "jobs-business",
       "plannedFilename": "04-jobs-scene-04.png",
       "sequence": "Scene 04 — Artisanal Mining Formalisation and Domestic Mineral Processing",
-      "illustrationId": null
+      "illustrationId": "04-jobs-scene-04-illustration"
     },
     {
       "id": "04-jobs-scene-05",
       "topicId": "jobs-business",
       "plannedFilename": "04-jobs-scene-05.png",
       "sequence": "Scene 05 — Skills Qualifications, Vocational Colleges and the Green Army",
-      "illustrationId": null
+      "illustrationId": "04-jobs-scene-05-illustration"
     },
     {
       "id": "04-jobs-scene-06",
       "topicId": "jobs-business",
       "plannedFilename": "04-jobs-scene-06.png",
       "sequence": "Scene 06 — Non-Oil Exports, AfCFTA Markets and Formal Job Growth",
-      "illustrationId": null
+      "illustrationId": "04-jobs-scene-06-illustration"
     },
     {
       "id": "04-jobs-scene-07",
       "topicId": "jobs-business",
       "plannedFilename": "04-jobs-scene-07.png",
       "sequence": "Scene 07 — Fair Taxation for Enterprises, Minimum Wage and Salary Protections",
-      "illustrationId": null
+      "illustrationId": "04-jobs-scene-07-illustration"
     },
     {
       "id": "05-education-cover",

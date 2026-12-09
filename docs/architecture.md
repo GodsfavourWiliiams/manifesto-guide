@@ -12,22 +12,19 @@ R2 serves bytes through `/media/[id]`, restricted to manifest IDs. UI components
 
 | Route | Current behaviour |
 | --- | --- |
-| `/` | Setup screen linking exactly nine topics |
-| `/topics/[slug]?lang=en` | Reusable setup screen and explicit source/translation status |
-| `/sources` | Missing-document state; PDF embed/download branch when a reviewed document is published |
+| `/` | Illustrated bento homepage with exactly nine topics |
+| `/topics/[slug]?lang=en` | Reusable Read / Listen / Watch UI; `mode` query selects the view |
+| `/sources` | Editorial source landing page linking to the supplied Google Drive document |
 | `/api/search?q=energy&lang=en` | Validated, publication-gated scene search; empty while content is unverified |
 | `/media/[id]` | Published assets only; GET, HEAD, seeking and download attachment support |
 | `/robots.txt` | Disallows indexing during setup |
 
 No alternate legacy route or language fallback exists. Unsupported language codes produce a 404. An unavailable supported locale does not silently display English.
 
-## Implementation sequence after designs arrive
+## UI preview
 
-1. Inventory every supplied Stitch export, desktop/mobile screenshot and asset. Record fonts, colours, spacing, radii, decorative shapes and interaction states before coding.
-2. Implement the homepage against those references. Compare browser screenshots at the supplied dimensions and correct differences.
-3. Build reusable Electricity & Energy Read, Listen and Watch components. Use actual media and explicit unavailable states. Obtain reviewed manifesto references before displaying policy text.
-4. Add keyboard and reduced-motion interactions, reading progress, synchronized captions, playback speed, scene navigation, format selection, file downloads and feature-detected native file sharing. Native file sharing requires fetching the actual video as a File and checking `navigator.canShare({files})`; a copied URL is not equivalent.
-5. Reuse components for the other eight topics, then implement search discovery, the approved sharing interface and practical offline reading. Keep media out of an automatic offline cache; large video downloads must remain user initiated.
-6. Add canonical/social URLs once the real domain is configured, verified source metadata and design assets exist. The scaffold is intentionally noindex.
+`experience-server.ts` builds serializable view data without exposing unverified draft policy text. `presentation.json` supplies neutral preview scene labels; `design-assets.json` maps the supplied temporary artwork. The three topic experiences and shared header are reusable across all nine topics.
 
-The first full topic must not be labelled complete until the supplied design has been compared with its rendered result and all available modes have been exercised. No design comparison has been possible during foundation setup.
+GSAP and ScrollTrigger handle entrances; Motion handles scene crossfades. Header panels use the native nonmodal Popover API and are positioned beneath the trigger with viewport bounds. Language selection is a compact list without search or availability cards. Reading/data preferences persist locally. The user has explicitly prioritized UI work over additional application logic.
+
+The AI question UI is a preview only. No answer is fabricated. Media-dependent functionality and offline reading remain future integration work. Source links now open Google Drive rather than an embedded local PDF.

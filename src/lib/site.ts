@@ -1,5 +1,6 @@
 export const site = {
   name: "Manifesto Guide",
+  manifestoUrl: "https://drive.google.com/file/d/12zOisdafrl36cpg2_5LMX-9f7Jmy-Tg6/view",
   description: "An independent illustrated guide to manifesto proposals, with original-source references.",
 };
 
