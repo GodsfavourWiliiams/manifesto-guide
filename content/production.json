@@ -1,0 +1,602 @@
+{
+  "plannedIllustrations": 85,
+  "reportedGenerated": 48,
+  "localIllustrationRecords": 24,
+  "assets": [
+    {
+      "id": "01-energy-cover",
+      "topicId": "electricity-energy",
+      "plannedFilename": "01-energy-cover.png",
+      "sequence": "Cover — Nigerian Neighbourhood with Electricity Infrastructure",
+      "illustrationId": "01-energy-cover-illustration"
+    },
+    {
+      "id": "01-energy-scene-01",
+      "topicId": "electricity-energy",
+      "plannedFilename": "01-energy-scene-01.png",
+      "sequence": "Scene 01 — Power Generation Mix: Thermal Gas, Solar, Mini-Grids and Hydro",
+      "illustrationId": "01-energy-scene-01-illustration"
+    },
+    {
+      "id": "01-energy-scene-02",
+      "topicId": "electricity-energy",
+      "plannedFilename": "01-energy-scene-02.png",
+      "sequence": "Scene 02 — National Transmission Networks, Substations and State Grids",
+      "illustrationId": "01-energy-scene-02-illustration"
+    },
+    {
+      "id": "01-energy-scene-03",
+      "topicId": "electricity-energy",
+      "plannedFilename": "01-energy-scene-03.png",
+      "sequence": "Scene 03 — Local Electricity Distribution and Mini-Grids",
+      "illustrationId": "01-energy-scene-03-illustration"
+    },
+    {
+      "id": "01-energy-scene-04",
+      "topicId": "electricity-energy",
+      "plannedFilename": "01-energy-scene-04.png",
+      "sequence": "Scene 04 — Electricity Meters, Billing and Lifeline Tariff",
+      "illustrationId": "01-energy-scene-04-illustration"
+    },
+    {
+      "id": "01-energy-scene-05",
+      "topicId": "electricity-energy",
+      "plannedFilename": "01-energy-scene-05.png",
+      "sequence": "Scene 05 — Crude Oil Production, Refining, Gas Processing and Transparency",
+      "illustrationId": "01-energy-scene-05-illustration"
+    },
+    {
+      "id": "01-energy-scene-06",
+      "topicId": "electricity-energy",
+      "plannedFilename": "01-energy-scene-06.png",
+      "sequence": "Scene 06 — Fuel Pricing, Subsidies, Reserves and Autogas (CNG/LPG)",
+      "illustrationId": "01-energy-scene-06-illustration"
+    },
+    {
+      "id": "01-energy-scene-07",
+      "topicId": "electricity-energy",
+      "plannedFilename": "01-energy-scene-07.png",
+      "sequence": "Scene 07 — Host Communities, Environmental Cleanup and Energy Transition Balance",
+      "illustrationId": "01-energy-scene-07-illustration"
+    },
+    {
+      "id": "02-food-cover",
+      "topicId": "food-cost-of-living",
+      "plannedFilename": "02-food-cover.png",
+      "sequence": "Cover — Nigerian Open-Air Food Market",
+      "illustrationId": "02-food-cover-illustration"
+    },
+    {
+      "id": "02-food-scene-01",
+      "topicId": "food-cost-of-living",
+      "plannedFilename": "02-food-scene-01.png",
+      "sequence": "Scene 01 — Household Food Expenditure and Monthly Food-Basket Tracking",
+      "illustrationId": "02-food-scene-01-illustration"
+    },
+    {
+      "id": "02-food-scene-02",
+      "topicId": "food-cost-of-living",
+      "plannedFilename": "02-food-scene-02.png",
+      "sequence": "Scene 02 — National Food Delivery Unit and State-Local Incentives",
+      "illustrationId": "02-food-scene-02-illustration"
+    },
+    {
+      "id": "02-food-scene-03",
+      "topicId": "food-cost-of-living",
+      "plannedFilename": "02-food-scene-03.png",
+      "sequence": "Scene 03 — Post-Harvest Storage, Processing Hubs and Strategic Reserves",
+      "illustrationId": "02-food-scene-03-illustration"
+    },
+    {
+      "id": "02-food-scene-04",
+      "topicId": "food-cost-of-living",
+      "plannedFilename": "02-food-scene-04.png",
+      "sequence": "Scene 04 — Cutting Transport Costs: Ending Illegal Levies and Greener Freight",
+      "illustrationId": "02-food-scene-04-illustration"
+    },
+    {
+      "id": "02-food-scene-05",
+      "topicId": "food-cost-of-living",
+      "plannedFilename": "02-food-scene-05.png",
+      "sequence": "Scene 05 — Protecting Poor Households with Audited Digital Food Support",
+      "illustrationId": "02-food-scene-05-illustration"
+    },
+    {
+      "id": "02-food-scene-06",
+      "topicId": "food-cost-of-living",
+      "plannedFilename": "02-food-scene-06.png",
+      "sequence": "Scene 06 — Food Affordability Benchmarks and Lean-Season Hunger Targets",
+      "illustrationId": "02-food-scene-06-illustration"
+    },
+    {
+      "id": "03-security-cover",
+      "topicId": "security-safety",
+      "plannedFilename": "03-security-cover.png",
+      "sequence": "Cover — Nigerian Community Environment",
+      "illustrationId": "03-security-cover-illustration"
+    },
+    {
+      "id": "03-security-scene-01",
+      "topicId": "security-safety",
+      "plannedFilename": "03-security-scene-01.png",
+      "sequence": "Scene 01 — National Security Coordination and Force Roles",
+      "illustrationId": "03-security-scene-01-illustration"
+    },
+    {
+      "id": "03-security-scene-02",
+      "topicId": "security-safety",
+      "plannedFilename": "03-security-scene-02.png",
+      "sequence": "Scene 02 — State Policing, Safeguards and Local Communities",
+      "illustrationId": "03-security-scene-02-illustration"
+    },
+    {
+      "id": "03-security-scene-03",
+      "topicId": "security-safety",
+      "plannedFilename": "03-security-scene-03.png",
+      "sequence": "Scene 03 — Police Recruitment, Welfare and Ending VIP Escort Duty",
+      "illustrationId": "03-security-scene-03-illustration"
+    },
+    {
+      "id": "03-security-scene-04",
+      "topicId": "security-safety",
+      "plannedFilename": "03-security-scene-04.png",
+      "sequence": "Scene 04 — Reclaiming Forests, Priority Farm/Road Corridors and Rapid Response",
+      "illustrationId": "03-security-scene-04-illustration"
+    },
+    {
+      "id": "03-security-scene-05",
+      "topicId": "security-safety",
+      "plannedFilename": "03-security-scene-05.png",
+      "sequence": "Scene 05 — Protection of Schools and Safe Learning Spaces",
+      "illustrationId": "03-security-scene-05-illustration"
+    },
+    {
+      "id": "03-security-scene-06",
+      "topicId": "security-safety",
+      "plannedFilename": "03-security-scene-06.png",
+      "sequence": "Scene 06 — Prosecuting Financiers, Specialised Courts and Operational Accountability",
+      "illustrationId": "03-security-scene-06-illustration"
+    },
+    {
+      "id": "03-security-scene-07",
+      "topicId": "security-safety",
+      "plannedFilename": "03-security-scene-07.png",
+      "sequence": "Scene 07 — Resettling Displaced Families, Victim Support and Community Peace",
+      "illustrationId": "03-security-scene-07-illustration"
+    },
+    {
+      "id": "04-jobs-cover",
+      "topicId": "jobs-business",
+      "plannedFilename": "04-jobs-cover.png",
+      "sequence": "Cover — Nigerian Manufacturing and Commercial Environment",
+      "illustrationId": null
+    },
+    {
+      "id": "04-jobs-scene-01",
+      "topicId": "jobs-business",
+      "plannedFilename": "04-jobs-scene-01.png",
+      "sequence": "Scene 01 — Industrial Clusters, Special Agro-Industrial Zones and Regional Strengths",
+      "illustrationId": null
+    },
+    {
+      "id": "04-jobs-scene-02",
+      "topicId": "jobs-business",
+      "plannedFilename": "04-jobs-scene-02.png",
+      "sequence": "Scene 02 — Small Businesses, Affordable Credit and Youth Venture Finance",
+      "illustrationId": null
+    },
+    {
+      "id": "04-jobs-scene-03",
+      "topicId": "jobs-business",
+      "plannedFilename": "04-jobs-scene-03.png",
+      "sequence": "Scene 03 — \"Nigeria First\" Procurement, Local Content and Value Addition",
+      "illustrationId": null
+    },
+    {
+      "id": "04-jobs-scene-04",
+      "topicId": "jobs-business",
+      "plannedFilename": "04-jobs-scene-04.png",
+      "sequence": "Scene 04 — Artisanal Mining Formalisation and Domestic Mineral Processing",
+      "illustrationId": null
+    },
+    {
+      "id": "04-jobs-scene-05",
+      "topicId": "jobs-business",
+      "plannedFilename": "04-jobs-scene-05.png",
+      "sequence": "Scene 05 — Skills Qualifications, Vocational Colleges and the Green Army",
+      "illustrationId": null
+    },
+    {
+      "id": "04-jobs-scene-06",
+      "topicId": "jobs-business",
+      "plannedFilename": "04-jobs-scene-06.png",
+      "sequence": "Scene 06 — Non-Oil Exports, AfCFTA Markets and Formal Job Growth",
+      "illustrationId": null
+    },
+    {
+      "id": "04-jobs-scene-07",
+      "topicId": "jobs-business",
+      "plannedFilename": "04-jobs-scene-07.png",
+      "sequence": "Scene 07 — Fair Taxation for Enterprises, Minimum Wage and Salary Protections",
+      "illustrationId": null
+    },
+    {
+      "id": "05-education-cover",
+      "topicId": "education",
+      "plannedFilename": "05-education-cover.png",
+      "sequence": "Cover — Nigerian School Environment",
+      "illustrationId": null
+    },
+    {
+      "id": "05-education-scene-01",
+      "topicId": "education",
+      "plannedFilename": "05-education-scene-01.png",
+      "sequence": "Scene 01 — Free Compulsory Basic Education, Almajiri Integration and School Meals",
+      "illustrationId": null
+    },
+    {
+      "id": "05-education-scene-02",
+      "topicId": "education",
+      "plannedFilename": "05-education-scene-02.png",
+      "sequence": "Scene 02 — Out-of-School Children and Dedicated Northern Education Focus",
+      "illustrationId": null
+    },
+    {
+      "id": "05-education-scene-03",
+      "topicId": "education",
+      "plannedFilename": "05-education-scene-03.png",
+      "sequence": "Scene 03 — Classrooms, Teachers, Rural Incentives and Free Public Exam Fees",
+      "illustrationId": null
+    },
+    {
+      "id": "05-education-scene-04",
+      "topicId": "education",
+      "plannedFilename": "05-education-scene-04.png",
+      "sequence": "Scene 04 — Curriculum Reform, Unity Schools and Equal Vocational Standing",
+      "illustrationId": null
+    },
+    {
+      "id": "05-education-scene-05",
+      "topicId": "education",
+      "plannedFilename": "05-education-scene-05.png",
+      "sequence": "Scene 05 — Universities, Research Hubs, Ending Strikes and Student Loans",
+      "illustrationId": null
+    },
+    {
+      "id": "05-education-scene-06",
+      "topicId": "education",
+      "plannedFilename": "05-education-scene-06.png",
+      "sequence": "Scene 06 — Learning Outcomes, Community Monitoring and Funding Benchmarks",
+      "illustrationId": null
+    },
+    {
+      "id": "06-health-cover",
+      "topicId": "healthcare",
+      "plannedFilename": "06-health-cover.png",
+      "sequence": "Cover — Nigerian Community Healthcare Environment",
+      "illustrationId": null
+    },
+    {
+      "id": "06-health-scene-01",
+      "topicId": "healthcare",
+      "plannedFilename": "06-health-scene-01.png",
+      "sequence": "Scene 01 — Primary Healthcare Centres in Every Ward and BHCPF Accountability",
+      "illustrationId": null
+    },
+    {
+      "id": "06-health-scene-02",
+      "topicId": "healthcare",
+      "plannedFilename": "06-health-scene-02.png",
+      "sequence": "Scene 02 — Health Insurance Expansion, Vulnerable Groups, Trauma Care and Health Bank",
+      "illustrationId": null
+    },
+    {
+      "id": "06-health-scene-03",
+      "topicId": "healthcare",
+      "plannedFilename": "06-health-scene-03.png",
+      "sequence": "Scene 03 — Maternal, Newborn and Child Health, Immunisation and Nutrition",
+      "illustrationId": null
+    },
+    {
+      "id": "06-health-scene-04",
+      "topicId": "healthcare",
+      "plannedFilename": "06-health-scene-04.png",
+      "sequence": "Scene 04 — Integrated HIV Response and Double Burden of Disease",
+      "illustrationId": null
+    },
+    {
+      "id": "06-health-scene-05",
+      "topicId": "healthcare",
+      "plannedFilename": "06-health-scene-05.png",
+      "sequence": "Scene 05 — Training and Retaining Health Workers",
+      "illustrationId": null
+    },
+    {
+      "id": "06-health-scene-06",
+      "topicId": "healthcare",
+      "plannedFilename": "06-health-scene-06.png",
+      "sequence": "Scene 06 — Hospitals, Diagnostics, Medicine Supply and Health Data Systems",
+      "illustrationId": null
+    },
+    {
+      "id": "07-agri-cover",
+      "topicId": "agriculture",
+      "plannedFilename": "07-agri-cover.png",
+      "sequence": "Cover — Productive Nigerian Farmland and Agro-Value Chain",
+      "illustrationId": null
+    },
+    {
+      "id": "07-agri-scene-01",
+      "topicId": "agriculture",
+      "plannedFilename": "07-agri-scene-01.png",
+      "sequence": "Scene 01 — Securing Farmland, Digital Land Titling and Verified Farmer Register",
+      "illustrationId": null
+    },
+    {
+      "id": "07-agri-scene-02",
+      "topicId": "agriculture",
+      "plannedFilename": "07-agri-scene-02.png",
+      "sequence": "Scene 02 — Soil Testing, Certified Seeds, Extension Services and Fertiliser Standards",
+      "illustrationId": null
+    },
+    {
+      "id": "07-agri-scene-03",
+      "topicId": "agriculture",
+      "plannedFilename": "07-agri-scene-03.png",
+      "sequence": "Scene 03 — Irrigation to 1 Million Hectares, Dams and Mambilla Water Use",
+      "illustrationId": null
+    },
+    {
+      "id": "07-agri-scene-04",
+      "topicId": "agriculture",
+      "plannedFilename": "07-agri-scene-04.png",
+      "sequence": "Scene 04 — Mechanisation, Tractor Hiring Units and Bank of Agriculture Credit",
+      "illustrationId": null
+    },
+    {
+      "id": "07-agri-scene-05",
+      "topicId": "agriculture",
+      "plannedFilename": "07-agri-scene-05.png",
+      "sequence": "Scene 05 — Commercial Farms Co-Located with Processing and Export Standards",
+      "illustrationId": null
+    },
+    {
+      "id": "07-agri-scene-06",
+      "topicId": "agriculture",
+      "plannedFilename": "07-agri-scene-06.png",
+      "sequence": "Scene 06 — Modern Livestock Systems, Ranches and Dairy",
+      "illustrationId": null
+    },
+    {
+      "id": "07-agri-scene-07",
+      "topicId": "agriculture",
+      "plannedFilename": "07-agri-scene-07.png",
+      "sequence": "Scene 07 — Economic Tree Planting, Desertification and Erosion Control",
+      "illustrationId": null
+    },
+    {
+      "id": "08-infra-cover",
+      "topicId": "roads-infrastructure",
+      "plannedFilename": "08-infra-cover.png",
+      "sequence": "Cover — Integrated Nigerian Transport and Urban Infrastructure",
+      "illustrationId": null
+    },
+    {
+      "id": "08-infra-scene-01",
+      "topicId": "roads-infrastructure",
+      "plannedFilename": "08-infra-scene-01.png",
+      "sequence": "Scene 01 — Rehabilitating Existing Federal Roads and Highway Concessions",
+      "illustrationId": null
+    },
+    {
+      "id": "08-infra-scene-02",
+      "topicId": "roads-infrastructure",
+      "plannedFilename": "08-infra-scene-02.png",
+      "sequence": "Scene 02 — Value-for-Money Audits and Open Competitive Contracting",
+      "illustrationId": null
+    },
+    {
+      "id": "08-infra-scene-03",
+      "topicId": "roads-infrastructure",
+      "plannedFilename": "08-infra-scene-03.png",
+      "sequence": "Scene 03 — National and Regional Railway Corridors",
+      "illustrationId": null
+    },
+    {
+      "id": "08-infra-scene-04",
+      "topicId": "roads-infrastructure",
+      "plannedFilename": "08-infra-scene-04.png",
+      "sequence": "Scene 04 — Port Decongestion and 72-Hour Cargo Clearance",
+      "illustrationId": null
+    },
+    {
+      "id": "08-infra-scene-05",
+      "topicId": "roads-infrastructure",
+      "plannedFilename": "08-infra-scene-05.png",
+      "sequence": "Scene 05 — River Ports, Niger Dredging and Inland Waterways",
+      "illustrationId": null
+    },
+    {
+      "id": "08-infra-scene-06",
+      "topicId": "roads-infrastructure",
+      "plannedFilename": "08-infra-scene-06.png",
+      "sequence": "Scene 06 — Aviation Regulation, Air Cargo Gateways and Transport Oversight",
+      "illustrationId": null
+    },
+    {
+      "id": "08-infra-scene-07",
+      "topicId": "roads-infrastructure",
+      "plannedFilename": "08-infra-scene-07.png",
+      "sequence": "Scene 07 — Clean Water, Sanitation and Flood/Environmental Protection",
+      "illustrationId": null
+    },
+    {
+      "id": "08-infra-scene-08",
+      "topicId": "roads-infrastructure",
+      "plannedFilename": "08-infra-scene-08.png",
+      "sequence": "Scene 08 — Affordable Housing, Mortgage Access and Model Towns",
+      "illustrationId": null
+    },
+    {
+      "id": "08-infra-scene-09",
+      "topicId": "roads-infrastructure",
+      "plannedFilename": "08-infra-scene-09.png",
+      "sequence": "Scene 09 — Digital Land Titling for Household and Business Collateral",
+      "illustrationId": null
+    },
+    {
+      "id": "09-govtech-cover",
+      "topicId": "governance-technology",
+      "plannedFilename": "09-govtech-cover.png",
+      "sequence": "Cover — Transparent Civic Institutions and Digital Public Access",
+      "illustrationId": null
+    },
+    {
+      "id": "09-govtech-scene-01",
+      "topicId": "governance-technology",
+      "plannedFilename": "09-govtech-scene-01.png",
+      "sequence": "Scene 01 — Cutting Cost of Governance and Rebuilding Merit Civil Service",
+      "illustrationId": null
+    },
+    {
+      "id": "09-govtech-scene-02",
+      "topicId": "governance-technology",
+      "plannedFilename": "09-govtech-scene-02.png",
+      "sequence": "Scene 02 — Independent Auditing, Special Counsel, Whistleblowers and Asset Recovery",
+      "illustrationId": null
+    },
+    {
+      "id": "09-govtech-scene-03",
+      "topicId": "governance-technology",
+      "plannedFilename": "09-govtech-scene-03.png",
+      "sequence": "Scene 03 — Local Council Autonomy, Federalism and Ward Committees",
+      "illustrationId": null
+    },
+    {
+      "id": "09-govtech-scene-04",
+      "topicId": "governance-technology",
+      "plannedFilename": "09-govtech-scene-04.png",
+      "sequence": "Scene 04 — Credible Elections, Mandatory Electronic Transmission and Diaspora Voting",
+      "illustrationId": null
+    },
+    {
+      "id": "09-govtech-scene-05",
+      "topicId": "governance-technology",
+      "plannedFilename": "09-govtech-scene-05.png",
+      "sequence": "Scene 05 — Open Data, NOCOPO E-Procurement and Press/Speech Freedoms",
+      "illustrationId": null
+    },
+    {
+      "id": "09-govtech-scene-06",
+      "topicId": "governance-technology",
+      "plannedFilename": "09-govtech-scene-06.png",
+      "sequence": "Scene 06 — Project BRIDGE Broadband and Affordable Data Access",
+      "illustrationId": null
+    },
+    {
+      "id": "09-govtech-scene-07",
+      "topicId": "governance-technology",
+      "plannedFilename": "09-govtech-scene-07.png",
+      "sequence": "Scene 07 — 50 Digital Public Services, Local Cloud Hosting and Data Protection",
+      "illustrationId": null
+    },
+    {
+      "id": "09-govtech-scene-08",
+      "topicId": "governance-technology",
+      "plannedFilename": "09-govtech-scene-08.png",
+      "sequence": "Scene 08 — Tech Entrepreneurship, Startup Act Portal and Digital Skills",
+      "illustrationId": null
+    },
+    {
+      "id": "09-govtech-scene-09",
+      "topicId": "governance-technology",
+      "plannedFilename": "09-govtech-scene-09.png",
+      "sequence": "Scene 09 — Nigerian AI Capability, Science Council and Creative Industries",
+      "illustrationId": null
+    },
+    {
+      "id": "00-homepage-hero",
+      "topicId": null,
+      "plannedFilename": "00-homepage-hero.png",
+      "sequence": "Hero — Panoramic Everyday Nigerian Life",
+      "illustrationId": "00-homepage-hero-illustration"
+    },
+    {
+      "id": "99-support-01",
+      "topicId": null,
+      "plannedFilename": "99-support-01.png",
+      "sequence": "Supporting 01 — Introduction to the Manifesto",
+      "illustrationId": null
+    },
+    {
+      "id": "99-support-02",
+      "topicId": null,
+      "plannedFilename": "99-support-02.png",
+      "sequence": "Supporting 02 — State of the Nation",
+      "illustrationId": null
+    },
+    {
+      "id": "99-support-03",
+      "topicId": null,
+      "plannedFilename": "99-support-03.png",
+      "sequence": "Supporting 03 — Principles and Policy Priorities",
+      "illustrationId": null
+    },
+    {
+      "id": "99-support-04",
+      "topicId": null,
+      "plannedFilename": "99-support-04.png",
+      "sequence": "Supporting 04 — Sources of Government Revenue",
+      "illustrationId": null
+    },
+    {
+      "id": "99-support-05",
+      "topicId": null,
+      "plannedFilename": "99-support-05.png",
+      "sequence": "Supporting 05 — Proposed Allocation of Public Expenditure",
+      "illustrationId": null
+    },
+    {
+      "id": "99-support-06",
+      "topicId": null,
+      "plannedFilename": "99-support-06.png",
+      "sequence": "Supporting 06 — Funding Assumptions and Economic Risks",
+      "illustrationId": null
+    },
+    {
+      "id": "99-support-07",
+      "topicId": null,
+      "plannedFilename": "99-support-07.png",
+      "sequence": "Supporting 07 — First 100 Days",
+      "illustrationId": null
+    },
+    {
+      "id": "99-support-08",
+      "topicId": null,
+      "plannedFilename": "99-support-08.png",
+      "sequence": "Supporting 08 — Four-Year Implementation Timeline",
+      "illustrationId": null
+    },
+    {
+      "id": "99-support-09",
+      "topicId": null,
+      "plannedFilename": "99-support-09.png",
+      "sequence": "Supporting 09 — The 2031 Scorecard",
+      "illustrationId": null
+    },
+    {
+      "id": "99-support-10",
+      "topicId": null,
+      "plannedFilename": "99-support-10.png",
+      "sequence": "Supporting 10 — Historical Governance Records",
+      "illustrationId": null
+    },
+    {
+      "id": "99-support-11",
+      "topicId": null,
+      "plannedFilename": "99-support-11.png",
+      "sequence": "Supporting 11 — Public Commitments and Accountability",
+      "illustrationId": null
+    }
+  ]
+}

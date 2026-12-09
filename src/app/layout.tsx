@@ -1,0 +1,22 @@
+import type { Metadata } from "next";
+import { connection } from "next/server";
+import { site, siteUrl } from "@/lib/site";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  metadataBase: siteUrl(),
+  title: { default: site.name, template: `%s | ${site.name}` },
+  description: site.description,
+  robots: { index: false, follow: false },
+  openGraph: { title: site.name, description: site.description, type: "website", locale: "en_NG" },
+  twitter: { card: "summary", title: site.name, description: site.description },
+};
+
+export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  // Required for per-request nonce injection; do not cache HTML across users.
+  await connection();
+  return <html lang="en"><body>
+    <a className="skip-link" href="#main">Skip to content</a>
+    {children}
+  </body></html>;
+}

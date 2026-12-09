@@ -1,0 +1,1906 @@
+# Manifesto Guide — 85-asset illustration and wording handoff
+
+This file preserves all 85 individual asset records from the revised Gemini inventory supplied by the user. The incorrect original summary counts have been corrected; the individual records, wording, prompts and page references below are otherwise retained as supplied. The later wording shared in the conversation is preserved in the appendix. These drafts and citations have not been independently verified against the original manifesto PDF.
+
+## Instructions for the continuation session
+- Use the attached original manifesto PDF and completed illustrations as references. Keep the nine website sections and 85-asset inventory fixed. Do not add images to meet an earlier incorrect count of 96.
+- Use simple everyday English for reading and narration; verify figures, conditions and page references against the original PDF. Distinguish proposals, historical figures and illustrative examples. Keep the same information across formats and languages.
+- Use existing filenames, painterly style, colour palette and aspect ratios. Generate only missing actual image files in small batches. Do not count descriptions as images.
+- The previous session reported 40 completed, including eight Education images, but the approved inventory lists seven Education assets (cover plus scenes 01–06). Education scene 07 was introduced later and is outside the 85 records. Verify the actual saved images before continuing. If all approved records through Education are saved, 39 approved assets are complete and 46 remain. The next approved asset is 06-health-cover.png. Healthcare has seven approved assets, not eight.
+- Keep the original wording records as the reference and use the later wording in the appendix for matching filenames, subject to source review and readability improvements. Do not invent missing later revisions.
+
+## Actual inventory counts
+Homepage hero: 1
+Electricity & Energy: 8
+Food & Cost of Living: 7
+Security & Safety: 8
+Jobs & Business: 8
+Education: 7
+Healthcare: 7
+Agriculture: 8
+Roads & Infrastructure: 10
+Governance & Technology: 10
+Supporting illustrations: 11
+Total: 85
+
+---
+
+## Homepage Hero (1 Illustration)
+
+### `00-homepage-hero` (`00-homepage-hero.png`)
+
+* **Website Section:** Homepage Hero
+* **Narrative Sequence:** Hero — Panoramic Everyday Nigerian Life
+* **Manifesto Page Reference:** Manifesto pp. 1–10, 77 (PDF pp. 1–11, 78)
+
+
+* **Plain-Language Reading Text:** The NDC's 2027–2031 manifesto, *Nigeria Will Be OK*, sets out a shared one-term plan for Peter Obi and Rabiu Musa Kwankwaso across nine practical areas of daily life. Every proposal is presented as a plan to be tested against clear targets, funding rules, and public accountability.
+
+
+* **Narration Script:** Across farms, markets, classrooms, clinics, workshops, roads, and power lines, everyday life shows what public policy truly does. This guide organises the NDC's 2027–2031 manifesto into nine practical sections so you can read, listen, and watch how proposals, funding rules, and targets connect.
+
+
+* **Detailed Visual Context:** Wide panoramic composition connecting cultivated farms and irrigation in one stretch, vibrant markets and workshops in the middle, schools, clinics, and clean roads, rail, and power lines across the landscape in warm daylight using Deep Forest Green, Soft Sage, Warm Ivory, Deep Ink, and Warm Gold.
+
+
+* **Interactive Hotspots:** Farmland and irrigation; market and small workshops; school and clinic buildings; road, rail, and power infrastructure.
+* **Accessible Image Description:** Wide panoramic editorial illustration connecting Nigerian farms, markets, schools, clinics, workshops, roads, rail, and power infrastructure in warm daylight.
+* **Image-Generation Prompt:** Wide panoramic contemporary African editorial illustration, rich painterly brushwork, balanced daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, terracotta, and sky blue. A sweeping panoramic scene connecting cultivated farms and trees, a vibrant market and workshops, school and clinic buildings, and clean transport and utility lines across Nigeria. Natural human proportions, clear foreground, middle ground, and background layers, no text, no signs or logos, no watermarks, no borders.
+* **Animation Prompt:** Slow sweeping panoramic camera drift across the landscape; gentle environmental motion—crops and trees swaying, people moving naturally in markets and courtyards, and soft daylight across the horizon.
+
+---
+
+## 1. Electricity & Energy (8 Illustrations: 1 Cover + 7 Narrative Scenes)
+
+### `01-energy-cover` (`01-energy-cover.png`)
+
+* **Website Section:** 1. Electricity & Energy
+* **Narrative Sequence:** Cover — Nigerian Neighbourhood with Electricity Infrastructure
+* **Manifesto Page Reference:** Manifesto pp. 30–36 (PDF pp. 30–37)
+
+
+* **Plain-Language Reading Text:** In Pillar 5, the NDC proposes measuring energy policy by megawatts delivered and naira saved at the pump. It sets targets of over 10,000 MW delivered reliably, zero grid collapses, halving those without power, universal metering, and domestic refining meeting fuel needs.
+
+
+* **Narration Script:** Reliable electricity and fair fuel prices shape every home, clinic, and factory. The NDC proposes focusing on megawatts delivered and naira saved at the pump—with targets including over ten thousand megawatts, zero grid collapses, universal metering, and stronger domestic refining.
+
+
+* **Detailed Visual Context:** Foreground shows a Nigerian neighborhood street at dusk with warm steady lights, rooftop solar panels, and tidy power lines; middle ground shows shops and evening life; background shows transmission towers and twilight sky.
+
+
+* **Interactive Hotspots:** Rooftop solar panels; lit homes; power poles and lines; twilight horizon.
+* **Accessible Image Description:** Painterly 4:3 editorial illustration of a Nigerian neighborhood at dusk with steady lights, rooftop solar, and clean utility lines.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 4:3 aspect ratio, rich painterly texture, warm dusk lighting, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Homes with warm glowing windows and solar panels in the foreground, neighborhood streets and shops in the middle ground, and utility lines and trees under dusk sky in the background. Natural proportions, no text, no watermarks, no borders.
+* **Animation Prompt:** Warm window lights glowing steadily at dusk; gentle breeze moving tree leaves; slow pan across the neighborhood.
+
+### `01-energy-scene-01` (`01-energy-scene-01.png`)
+
+* **Website Section:** 1. Electricity & Energy
+* **Narrative Sequence:** Scene 01 — Power Generation Mix: Thermal Gas, Solar, Mini-Grids and Hydro
+* **Manifesto Page Reference:** Manifesto pp. 18, 31–32, 35–36 (PDF pp. 18, 31–32, 35–37)
+
+
+* **Plain-Language Reading Text:** Noting over 13,600 MW installed capacity but low average grid supply, the manifesto proposes clearing gas-supply and payment bottlenecks for thermal plants, driving solar (especially in the North), scaling verified mini-grids, advancing hydro including Mambilla, and making power gear locally.
+
+
+* **Narration Script:** Nigeria has installed power capacity that is not reaching citizens. The NDC proposes resolving gas-payment bottlenecks, expanding solar and mini-grids, advancing hydro projects including Mambilla, and manufacturing meters, transformers, and solar equipment locally.
+
+
+* **Detailed Visual Context:** Foreground shows solar arrays and complementary power equipment; middle ground shows generation facilities and utility lines; background features hills and clear sky.
+
+
+* **Interactive Hotspots:** Solar panel array; power generation facility; utility lines; hills and sky.
+* **Accessible Image Description:** Editorial 16:9 illustration showing solar panels alongside power generation infrastructure and hills under bright daylight.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, bright natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and sky blue. Solar panels in the foreground, power generation facilities and lines in the middle ground, and rolling hills under a clear sky in the background. Clean mobile framing, no text, no watermarks.
+* **Animation Prompt:** Slow camera pan from the solar panels toward the power facility; soft sunlight shifting across the landscape; calm sky movement.
+
+### `01-energy-scene-02` (`01-energy-scene-02.png`)
+
+* **Website Section:** 1. Electricity & Energy
+* **Narrative Sequence:** Scene 02 — National Transmission Networks, Substations and State Grids
+* **Manifesto Page Reference:** Manifesto pp. 31–32, 36 (PDF pp. 31–32, 37)
+
+
+* **Plain-Language Reading Text:** Highlighting grid fragility and the August 2026 partial collapse, the manifesto puts NISO and TCN on performance-based management contracts, completes transmission upgrades and real-time fault monitoring, and supports states regulating electricity under the Electricity Act 2023 to build regional/state grids.
+
+
+* **Narration Script:** Weak transmission lines leave the grid vulnerable to collapses. The NDC proposes performance-based contracts for system and transmission operators, real-time fault monitoring, grid upgrades, and support for state electricity grids so one line failure does not darken the whole country.
+
+
+* **Detailed Visual Context:** Foreground shows substation transformers and monitoring hardware; middle ground shows high-voltage towers stretching across terrain; background features green countryside and sky.
+
+
+* **Interactive Hotspots:** Substation transformer; monitoring equipment; transmission towers; rural terrain and sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of an electrical substation in the foreground with transmission towers extending into the distance.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, refined painterly texture, daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Substation equipment in the foreground, high-voltage transmission towers in the middle ground, and green countryside under a clear sky in the background. Mobile-safe crop zones, no text, no warning labels or numbers, no watermarks.
+* **Animation Prompt:** Smooth camera push-in toward the substation; subtle wind in nearby grass; slow pan along the towers.
+
+### `01-energy-scene-03` (`01-energy-scene-03.png`)
+
+* **Website Section:** 1. Electricity & Energy
+* **Narrative Sequence:** Scene 03 — Local Electricity Distribution and Mini-Grids
+* **Manifesto Page Reference:** Manifesto pp. 32, 36 (PDF pp. 32, 37)
+
+
+* **Plain-Language Reading Text:** The manifesto holds distribution companies to strict metering and service standards—with licence revocation for non-performance—while expanding mini-grids and home solar for rural areas, markets, universities, and hospitals, paying only on verified connections and publishing weekly supply by area.
+
+
+* **Narration Script:** Power must reach local markets, schools, clinics, and rural homes. The NDC proposes holding distribution companies to strict service standards, scaling mini-grids and solar paid on verified connections, and publishing weekly supply hours by area.
+
+
+* **Detailed Visual Context:** Foreground shows a community mini-grid unit beside active local stalls; middle ground shows local distribution lines and buildings; background features green trees.
+
+
+* **Interactive Hotspots:** Mini-grid unit; local stalls and traders; distribution lines; trees and sky.
+* **Accessible Image Description:** Editorial 16:9 scene of a local mini-grid serving nearby stalls and buildings in a Nigerian community.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, warm light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A compact mini-grid unit and nearby market stalls in the foreground, neighborhood buildings and lines in the middle ground, and trees in the background. Clear mobile framing, no text, no labels, no watermarks.
+* **Animation Prompt:** Gentle camera glide past the mini-grid toward the stalls; subtle movement of shopkeepers and foliage.
+
+### `01-energy-scene-04` (`01-energy-scene-04.png`)
+
+* **Website Section:** 1. Electricity & Energy
+* **Narrative Sequence:** Scene 04 — Electricity Meters, Billing and Lifeline Tariff
+* **Manifesto Page Reference:** Manifesto pp. 31–32, 36 (PDF pp. 31–32, 37)
+
+
+* **Plain-Language Reading Text:** With 4.7 million customers unmetered in August 2026, the manifesto commits to metering every customer to end estimated billing, cutting losses and prosecuting power theft, protecting poor households with a lifeline tariff, and auditing past power spending.
+
+
+* **Narration Script:** Nobody should face estimated bills when they lack a meter. The NDC proposes metering every customer to end estimated billing, cutting losses and power theft, protecting low-income homes with a lifeline tariff, and auditing past power funds.
+
+
+* **Detailed Visual Context:** Foreground shows a technician installing a neat meter box on a wall while a homeowner watches; middle ground shows a clean courtyard; background features trees and daylight.
+
+
+* **Interactive Hotspots:** Utility meter box; technician with tools; homeowner watching; courtyard wall and trees.
+* **Accessible Image Description:** Editorial 16:9 illustration of a technician fitting a neat electricity meter on an exterior wall while a resident watches nearby.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A technician installing a meter box on a wall in the foreground, a resident standing nearby in the middle ground, and a sunlit courtyard with trees in the background. Mobile-safe framing, no text, no digits on meter, no watermarks.
+* **Animation Prompt:** Slow camera zoom onto the meter installation; subtle hand movements of the technician; gentle breeze outside.
+
+### `01-energy-scene-05` (`01-energy-scene-05.png`)
+
+* **Website Section:** 1. Electricity & Energy
+* **Narrative Sequence:** Scene 05 — Crude Oil Production, Refining, Gas Processing and Transparency
+* **Manifesto Page Reference:** Manifesto pp. 31, 33–36 (PDF pp. 31, 33–37)
+
+
+* **Plain-Language Reading Text:** After state refineries shut in February 2026, the manifesto proposes open concessions paid on output, enforcing domestic crude supply, metering every barrel against theft, ending routine gas flaring, advancing gas processing and Kolmani oil/gas fields, and publishing NNPC segment accounts and contracts.
+
+
+* **Narration Script:** Nigeria holds major oil and gas reserves, yet refining and openness have fallen short. The NDC proposes output-linked concessions for state refineries, metering every barrel against theft, ending routine gas flaring, advancing Kolmani, and running NNPC transparently.
+
+
+* **Detailed Visual Context:** Foreground shows industrial pipelines and metering valves; middle ground shows refinery towers and gas units; background features clear sky and horizon.
+
+
+* **Interactive Hotspots:** Pipelines and valve assembly; refinery towers; gas processing unit; open sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of industrial pipelines and refining towers in daylight with clean infrastructure lines.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853 with steel and terracotta tones. Industrial pipelines and valves in the foreground, refining and gas processing towers in the middle ground, and a clear sky in the background. Framed for mobile cropping, no text, no labels or logos, no watermarks.
+* **Animation Prompt:** Slow camera pan across the pipeline and towers; subtle heat shimmer; clear sky movement.
+
+### `01-energy-scene-06` (`01-energy-scene-06.png`)
+
+* **Website Section:** 1. Electricity & Energy
+* **Narrative Sequence:** Scene 06 — Fuel Pricing, Subsidies, Reserves and Autogas (CNG/LPG)
+* **Manifesto Page Reference:** Manifesto pp. 31, 33–36, 68–69 (PDF pp. 31, 33–37, 68–70)
+
+
+* **Plain-Language Reading Text:** The manifesto proposes domestic production-cost-reflective fuel pricing, cutting heavy taxes/levies in pump prices, restoring targeted fuel relief/subsidy without leakages, keeping a strategic fuel reserve, offering energy coupons via a subsidy-savings account, and expanding CNG/LPG vehicle conversions and gas stations.
+
+
+* **Narration Script:** High fuel costs raise transport, food, and business expenses. The NDC proposes cutting heavy pump-price levies, preventing leakages with targeted relief and strategic reserves, and expanding cleaner gas vehicles using CNG and LPG.
+
+
+* **Detailed Visual Context:** Foreground shows a commuter vehicle at a service/gas station bay; middle ground shows station lanes and travelers; background features clean urban trees and daylight.
+
+
+* **Interactive Hotspots:** Vehicle at service bay; station canopy and pumps; commuters and staff; urban background.
+* **Accessible Image Description:** Editorial 16:9 illustration of a vehicle at a clean service station forecourt with travelers and daylight in the background.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A commuter vehicle at a service station forecourt in the foreground, clean bays and people in the middle ground, and trees and buildings in the background. Clean mobile framing, no text, no brand names or price boards, no watermarks.
+* **Animation Prompt:** Gentle camera push-in toward the service bay; subtle movement of people and vehicles; soft daylight.
+
+### `01-energy-scene-07` (`01-energy-scene-07.png`)
+
+* **Website Section:** 1. Electricity & Energy
+* **Narrative Sequence:** Scene 07 — Host Communities, Environmental Cleanup and Energy Transition Balance
+* **Manifesto Page Reference:** Manifesto pp. 31–35, 43 (PDF pp. 31–35, 43)
+
+
+* **Plain-Language Reading Text:** The manifesto pairs oil, gas, and renewables without letting one prematurely strangle financing for the other, enforces the 3% host-community trust share under the PIA with audits, cleans up polluted land and water, reforms NDDC and amnesty programmes, and explores offshore wind and marine renewables.
+
+
+* **Narration Script:** Energy choices must protect both national development and producing communities. The NDC balances gas and renewable energy, enforces audited host-community funding and environmental cleanup, reforms NDDC and amnesty programmes, and explores marine renewables.
+
+
+* **Detailed Visual Context:** Foreground shows clean water, restored greenery, and a community check near a coastal/delta environment; middle ground shows healthy trees and waterways; background features calm sky.
+
+
+* **Interactive Hotspots:** Clean waterway and bank; restored greenery; community members; calm horizon.
+* **Accessible Image Description:** Editorial 16:9 illustration of clean water and lush greenery along a restored waterway under natural daylight.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and sky blue. Clear water and lush vegetation along a bank in the foreground, healthy trees and water in the middle ground, and a calm sky in the background. Mobile-safe framing, no text, no watermarks.
+* **Animation Prompt:** Gentle water ripple in the foreground; soft breeze moving leaves; slow camera pan across the bank.
+
+---
+
+## 2. Food & Cost of Living (7 Illustrations: 1 Cover + 6 Narrative Scenes)
+
+### `02-food-cover` (`02-food-cover.png`)
+
+* **Website Section:** 2. Food & Cost of Living
+* **Narrative Sequence:** Cover — Nigerian Open-Air Food Market
+* **Manifesto Page Reference:** Manifesto pp. 16–20 (PDF pp. 16–21)
+
+
+* **Plain-Language Reading Text:** In Pillar 2, the NDC proposes making food affordable by growing more locally, storing it better, and moving it more cheaply. It sets targets of single-digit food inflation, halving lean-season hunger by 2029 and ending it by 2031, and monthly food-basket tracking against minimum wage.
+
+
+* **Narration Script:** Food prices shape whether families can eat well without falling behind. The NDC proposes tackling food costs by boosting local harvests, cutting post-harvest losses, lowering transport costs, and tracking a basic food basket monthly against minimum wage.
+
+
+* **Detailed Visual Context:** Foreground displays bowls and baskets of grains, tubers, and vegetables; middle ground shows open-air market stalls and shoppers; background features market shades and trees in warm daylight.
+
+
+* **Interactive Hotspots:** Produce bowls and baskets; market vendor and buyer; shaded market stalls; canopy and trees.
+* **Accessible Image Description:** Painterly 4:3 editorial illustration of a vibrant Nigerian open-air market filled with grains, vegetables, and produce baskets.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 4:3 aspect ratio, rich painterly texture, warm natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, terracotta, and ochre. Woven baskets and bowls of grains, yams, and vegetables in the foreground, market stalls and shoppers in the middle ground, and market shade structures with trees in the background. Natural proportions, no text, no price tags or signs, no watermarks, no borders.
+* **Animation Prompt:** Gentle camera drift across the produce baskets; subtle movement of shoppers and vendors in the middle ground; soft breeze rustling canopy shades.
+
+### `02-food-scene-01` (`02-food-scene-01.png`)
+
+* **Website Section:** 2. Food & Cost of Living
+* **Narrative Sequence:** Scene 01 — Household Food Expenditure and Monthly Food-Basket Tracking
+* **Manifesto Page Reference:** Manifesto pp. 17, 19–20 (PDF pp. 17, 19–21)
+
+
+* **Plain-Language Reading Text:** Highlighting 19.57% food inflation in August 2026 and 34.7 million people projected to face acute food insecurity, the manifesto proposes a national food-production emergency in month one and publishing a basic food basket monthly from day 100 so costs fall relative to minimum wage.
+
+
+* **Narration Script:** When food prices outpace earnings, families feel it at every meal. The NDC proposes launching a food-production emergency in month one and publishing a basic food basket monthly from day one hundred so affordability is tracked against minimum wage.
+
+
+* **Detailed Visual Context:** Foreground shows a kitchen table with staple food bowls and a plain notebook; middle ground shows a parent and child; background features a sunlit window and greenery.
+
+
+* **Interactive Hotspots:** Meal bowls on table; household ledger book; family members; sunlit window.
+* **Accessible Image Description:** Editorial 16:9 scene of a Nigerian family at home with a simple meal and notebook on a table beside a sunlit window.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, warm painterly brushwork, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A table in the foreground holding staple food bowls and a plain notebook, a family member and child in the middle ground, and a bright window with garden greenery in the background. Clean mobile crop zones, no text, no readable numbers or words, no watermarks.
+* **Animation Prompt:** Slow push-in toward the table and family; warm light shifting across the wall; gentle outdoor leaf motion outside the window.
+
+### `02-food-scene-02` (`02-food-scene-02.png`)
+
+* **Website Section:** 2. Food & Cost of Living
+* **Narrative Sequence:** Scene 02 — National Food Delivery Unit and State-Local Incentives
+* **Manifesto Page Reference:** Manifesto pp. 17, 19 (PDF pp. 17, 19)
+
+
+* **Plain-Language Reading Text:** The manifesto creates one food delivery unit reporting to the President and the public with published state-by-state targets, assigns clear roles across federal, state, and local governments, and rewards states and local councils that beat staple-crop targets with performance grants.
+
+
+* **Narration Script:** Food is grown in local government areas, so delivery requires clear roles across every tier. The NDC proposes a public food delivery unit with state targets, local price and output reporting, and performance grants for councils and states that beat staple-crop goals.
+
+
+* **Detailed Visual Context:** Foreground shows local coordinators and farmers reviewing regional harvest notes; middle ground shows active farming and local market links; background features green countryside.
+
+
+* **Interactive Hotspots:** Coordinators and farmers; harvest notes; local farm activity; green countryside.
+* **Accessible Image Description:** Editorial 16:9 illustration of local agricultural coordinators and farmers discussing harvest targets outdoors.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Local coordinators and farmers conferring with notes in the foreground, farming activity in the middle ground, and green fields under daylight in the background. Mobile-safe framing, no text, no watermarks.
+* **Animation Prompt:** Gentle camera pan across the group; natural hand gestures; soft breeze across the fields.
+
+### `02-food-scene-03` (`02-food-scene-03.png`)
+
+* **Website Section:** 2. Food & Cost of Living
+* **Narrative Sequence:** Scene 03 — Post-Harvest Storage, Processing Hubs and Strategic Reserves
+* **Manifesto Page Reference:** Manifesto p. 19 (PDF p. 19)
+
+
+* **Plain-Language Reading Text:** To cut post-harvest waste and price swings, the manifesto builds storage in every local government area, deploys modular post-harvest processing at cluster level, runs the national strategic food reserve by published rules (buying at harvest, releasing in lean seasons), and backs traders and aggregators.
+
+
+* **Narration Script:** Much of Nigeria's harvest is lost before reaching families, and prices swing sharply between harvest and lean months. The NDC proposes local storage hubs, cluster processing, rule-based strategic food reserves, and credit and storage support for traders.
+
+
+* **Detailed Visual Context:** Foreground shows harvested sacks and crates staged outside a storage and processing hub; middle ground shows processing and loading; background features trees and daylight.
+
+
+* **Interactive Hotspots:** Harvest sacks and crates; storage hub entrance; processing bay; trees and daylight.
+* **Accessible Image Description:** Editorial 16:9 illustration of harvested produce crates and sacks at a community storage and processing hub.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, rich painterly texture, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and terracotta accents. Harvested produce sacks and crates staged near a storage and processing building in the foreground, loading activity in the middle ground, and trees in the background. Clean mobile framing, no text, no signs or logos, no watermarks.
+* **Animation Prompt:** Slow pan from the produce sacks toward the loading bay; subtle activity of workers in the middle ground; soft sunlight across the scene.
+
+### `02-food-scene-04` (`02-food-scene-04.png`)
+
+* **Website Section:** 2. Food & Cost of Living
+* **Narrative Sequence:** Scene 04 — Cutting Transport Costs: Ending Illegal Levies and Greener Freight
+* **Manifesto Page Reference:** Manifesto p. 19 (PDF p. 19)
+
+
+* **Plain-Language Reading Text:** The manifesto cuts the cost of moving food by ending illegal highway levies and checkpoints, reopening secured highways, moving bulk food by rail and river, and converting food trucks to cheaper compressed natural gas.
+
+
+* **Narration Script:** Informal road levies and high fuel costs add up on every truckload of food. The NDC proposes ending illegal highway levies, reopening safe routes, shifting bulk food to rail and river transport, and converting food trucks to compressed natural gas.
+
+
+* **Detailed Visual Context:** Foreground shows a produce transport truck moving freely along a clear highway; middle ground shows rail/waterway freight links in the distance; background features green hills and sky.
+
+
+* **Interactive Hotspots:** Produce truck on road; clear highway lane; rail/water corridor; hills and sky.
+* **Accessible Image Description:** Editorial 16:9 scene of a produce truck traveling smoothly along an open highway with rail/water corridors and hills behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A produce truck moving along a highway in the foreground, freight corridors and greenery in the middle ground, and hills under a clear sky in the background. Mobile-safe framing, no text, no signs, no watermarks.
+* **Animation Prompt:** Smooth tracking motion following the truck; gentle movement in roadside grass; calm sky.
+
+### `02-food-scene-05` (`02-food-scene-05.png`)
+
+* **Website Section:** 2. Food & Cost of Living
+* **Narrative Sequence:** Scene 05 — Protecting Poor Households with Audited Digital Food Support
+* **Manifesto Page Reference:** Manifesto pp. 19, 59, 63–64 (PDF pp. 19, 59, 63–65)
+
+
+* **Plain-Language Reading Text:** Citing the Auditor-General's July 2026 report on unverified cash transfers, the manifesto uses technology to deliver targeted food support to poor households through a public, verifiable register and direct digital transfers audited to the individual.
+
+
+* **Narration Script:** Emergency food help must reach real families rather than vanishing in unverified lists. The NDC proposes a public, verifiable register and direct digital transfers audited to each individual household.
+
+
+* **Detailed Visual Context:** Foreground shows a household member receiving verified digital support confirmation on a phone beside a local food market/hub; middle ground shows community residents; background features daylight and trees.
+
+
+* **Interactive Hotspots:** Mobile phone screen; household recipient; community hub; trees and daylight.
+* **Accessible Image Description:** Editorial 16:9 illustration of a resident checking a mobile phone near a community support point with trees and daylight behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A resident holding a phone in the foreground near a community support point, people in the middle ground, and trees under daylight in the background. Clean mobile crop areas, no text, no phone text, no watermarks.
+* **Animation Prompt:** Gentle camera push-in toward the resident; subtle movement in the middle ground; soft daylight.
+
+### `02-food-scene-06` (`02-food-scene-06.png`)
+
+* **Website Section:** 2. Food & Cost of Living
+* **Narrative Sequence:** Scene 06 — Food Affordability Benchmarks and Lean-Season Hunger Targets
+* **Manifesto Page Reference:** Manifesto pp. 17, 20 (PDF pp. 17, 21)
+
+
+* **Plain-Language Reading Text:** The manifesto measures progress by moving food inflation to single digits, halving acute food insecurity by 2029 and reaching zero in the lean season by 2031, irrigating 1 million hectares, reaching 50% improved-seed use, and tracking a monthly basic food basket.
+
+
+* **Narration Script:** Citizens can test food policy against clear milestones. The NDC sets targets for single-digit food inflation, halving lean-season hunger by two thousand twenty-nine and ending it by two thousand thirty-one, alongside irrigation and seed benchmarks.
+
+
+* **Detailed Visual Context:** Foreground shows staple foods arranged neatly beside a market scale and record book; middle ground shows community market trade; background features trees and daylight.
+
+
+* **Interactive Hotspots:** Weighing scale and produce; ledger notebook; market traders; trees and sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of staple foods, a weighing scale, and a notebook in a market setting with community trade behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, clear daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Staple foods and a market scale in the foreground, local market activity in the middle ground, and leafy trees under a bright sky in the background. Framed for mobile cropping, no text, no numbers or labels, no watermarks.
+* **Animation Prompt:** Gentle camera push-in toward the scale and produce; subtle background movement of market-goers; soft daylight shift.
+
+---
+
+## 3. Security & Safety (8 Illustrations: 1 Cover + 7 Narrative Scenes)
+
+### `03-security-cover` (`03-security-cover.png`)
+
+* **Website Section:** 3. Security & Safety
+* **Narrative Sequence:** Cover — Nigerian Community Environment
+* **Manifesto Page Reference:** Manifesto pp. 11–15 (PDF pp. 11–16)
+
+
+* **Plain-Language Reading Text:** In Pillar 1, the NDC proposes a unified national security blueprint pairing lawful force with community trust and accountability. It highlights rising abductions and displacement and sets goals to cut abductions by at least two-thirds, reach zero school abductions, and reopen priority corridors.
+
+
+* **Narration Script:** Safety shapes whether families can live without fear at home, on farms, on roads, and in school. The NDC proposes a unified security plan backed by clear command, trained personnel, accountability, and measurable targets rather than spending alone.
+
+
+* **Detailed Visual Context:** Foreground shows neighbors walking calmly along a green village path; middle ground shows a shaded community courtyard; background features hills and daylight in Deep Forest Green, Soft Sage, Warm Ivory, Deep Ink, and Warm Gold.
+
+
+* **Interactive Hotspots:** Pathway walkers; shaded gathering spot; hillside farms; local patrol presence.
+* **Accessible Image Description:** Painterly 4:3 editorial illustration of a calm Nigerian neighborhood where residents move safely past greenery and homes.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 4:3 aspect ratio, rich painterly brushwork, cinematic natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853 with natural earth tones. A peaceful Nigerian community street with neighbors walking together, a shaded courtyard in the middle ground, and green hills in the background. Clear foreground, middle ground, and background depth, natural human proportions, no text, no labels, no watermarks, no borders.
+* **Animation Prompt:** Slow subtle camera push-in toward the community courtyard; gentle breeze moving tree leaves in the foreground and middle ground; warm sunlight shifting softly across the distant hills.
+
+### `03-security-scene-01` (`03-security-scene-01.png`)
+
+* **Website Section:** 3. Security & Safety
+* **Narrative Sequence:** Scene 01 — National Security Coordination and Force Roles
+* **Manifesto Page Reference:** Manifesto pp. 12–13 (PDF pp. 12–13)
+
+
+* **Plain-Language Reading Text:** The manifesto proposes weekly operational security meetings chaired by the President with the National Security Council and intelligence heads, merit-based security appointments, refocusing the armed forces on external defence, borders, and active insurgencies, and designating the police as lead for internal security.
+
+
+* **Narration Script:** Clear command and clear roles prevent confusion in a crisis. The NDC proposes weekly operational meetings chaired by the President, merit-based appointments, armed forces focused on external defence, borders, and active insurgencies, and police leading internal security.
+
+
+* **Detailed Visual Context:** Foreground shows a briefing table with regional maps and files; middle ground shows coordination staff; background shows a sunlit skyline through windows.
+
+
+* **Interactive Hotspots:** Regional map table; coordinating staff; briefing files; skyline view.
+* **Accessible Image Description:** Editorial 16:9 scene showing security planners coordinating around a regional map table with a sunlit city visible behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, balanced daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853 with slate and terracotta accents. Planners gathered around a table with regional maps in the foreground, coordination staff in the middle ground, and a calm urban skyline through windows in the background. Designed for clean mobile cropping, no text, no charts or labels, no watermarks.
+* **Animation Prompt:** Smooth lateral camera pan across the planning table and staff; subtle light rays moving across the room; calm city movement visible outside in the background.
+
+### `03-security-scene-02` (`03-security-scene-02.png`)
+
+* **Website Section:** 3. Security & Safety
+* **Narrative Sequence:** Scene 02 — State Policing, Safeguards and Local Communities
+* **Manifesto Page Reference:** Manifesto pp. 13, 15 (PDF pp. 13, 15)
+
+
+* **Plain-Language Reading Text:** Following state ratification of the state-police constitutional amendment, the manifesto establishes national training standards, a stable funding formula so poorer states are not left behind, and strong safeguards against political abuse by governors.
+
+
+* **Narration Script:** Ratifying state police is only the start; making it safe and fair is the real test. The NDC proposes national training standards, fair state funding, and strict safeguards against political misuse.
+
+
+* **Detailed Visual Context:** Foreground shows community residents speaking with uniformed officers on a shaded street; middle ground shows shops and walkers; background features terracotta roofs and trees.
+
+
+* **Interactive Hotspots:** Residents and elders; uniformed officers; neighborhood shops; terracotta roofs and trees.
+* **Accessible Image Description:** Editorial 16:9 illustration showing community members speaking openly with police officers beside local shops and green trees.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural proportions, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and terracotta tones. Citizens and officers conversing on a lively Nigerian street in the foreground, local shops and passersby in the middle ground, and terracotta rooftops with trees in the background. Ample breathing room for mobile framing, no text, no badges with readable words, no watermarks.
+* **Animation Prompt:** Gentle camera dolly-in toward the street conversation; subtle pedestrian movement in the middle ground; soft sway of tree branches in the background.
+
+### `03-security-scene-03` (`03-security-scene-03.png`)
+
+* **Website Section:** 3. Security & Safety
+* **Narrative Sequence:** Scene 03 — Police Recruitment, Welfare and Ending VIP Escort Duty
+* **Manifesto Page Reference:** Manifesto pp. 12–13 (PDF pp. 12–13)
+
+
+* **Plain-Language Reading Text:** The manifesto grows police numbers toward one officer per 450 people, uses ward committees to vet recruits locally, raises pay and adds life/medical insurance, and ends VIP escort duty by day-one order and law.
+
+
+* **Narration Script:** Communities need officers who know them, are fairly paid and insured, and focus on public safety rather than routine VIP escorts. The NDC proposes ward-level vetting, better pay and insurance, and ending VIP escort duty on day one and in law.
+
+
+* **Detailed Visual Context:** Foreground shows recruits practicing structured drills on an open training ground; middle ground shows instructors and equipment; background features training blocks and trees.
+
+
+* **Interactive Hotspots:** Drilling recruits; training instructors; field gear; academy building and trees.
+* **Accessible Image Description:** Editorial 16:9 illustration of police recruits in structured training on an open field with instructors in the middle ground.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, refined painterly texture, morning light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Recruits training in formation on an open ground in the foreground, instructors and gear in the middle ground, and low-rise training buildings with trees in the background. Clean composition for mobile cropping, no text, no signage, no watermarks.
+* **Animation Prompt:** Slow pan along the training line; rhythmic footwork from the foreground trainees; gentle wind rustling background trees.
+
+### `03-security-scene-04` (`03-security-scene-04.png`)
+
+* **Website Section:** 3. Security & Safety
+* **Narrative Sequence:** Scene 04 — Reclaiming Forests, Priority Farm/Road Corridors and Rapid Response
+* **Manifesto Page Reference:** Manifesto pp. 12–15 (PDF pp. 12–15)
+
+
+* **Plain-Language Reading Text:** The manifesto clears and holds forests sheltering armed groups, opens access roads to turn reclaimed land into secured farming belts, protects priority farm and highway corridors, deploys forest guards, border units, drones, sensors, CCTV, and dispatch centres across all 36 states and the FCT, and strengthens NSCDC infrastructure protection.
+
+
+* **Narration Script:** Armed groups empty farms and block vital highways. The NDC proposes reclaiming forest hideouts for secured farming, holding priority farm and road corridors, fielding forest guards and border units, and backing rapid response with monitoring and dispatch centres.
+
+
+* **Detailed Visual Context:** Foreground shows a highway and adjacent farmland where a produce truck moves smoothly beside cultivated fields; middle ground shows access paths and crops; background features wooded ridges and hills.
+
+
+* **Interactive Hotspots:** Highway truck; cultivated fields; cleared access road; forested ridge.
+* **Accessible Image Description:** Editorial 16:9 scene of a transport truck moving along a rural highway beside active farmland and wooded hills.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, rich painterly texture, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and ochre tones. A cargo truck traveling along a highway in the foreground beside productive fields, rural access paths and patrol presence in the middle ground, and forested hills in the background. Clear focal separation for mobile crops, no text, no signs, no watermarks.
+* **Animation Prompt:** Smooth tracking motion following the truck along the road; crops and tall grass swaying gently; soft cloud drift over distant hills.
+
+### `03-security-scene-05` (`03-security-scene-05.png`)
+
+* **Website Section:** 3. Security & Safety
+* **Narrative Sequence:** Scene 05 — Protection of Schools and Safe Learning Spaces
+* **Manifesto Page Reference:** Manifesto pp. 12, 14–15 (PDF pp. 12, 14–15)
+
+
+* **Plain-Language Reading Text:** Highlighting mass school abductions and underfunding of the 2026 safe-schools plan, the manifesto funds the National Safe Schools Programme with states and local councils—combining physical school security, community watch systems, and rapid-response links—aiming for zero school abductions.
+
+
+* **Narration Script:** Schools must be safe places where children and teachers can learn without fear. The NDC proposes funding safe-schools protection with state and local partners, pairing school security with community watch systems and rapid-response links toward zero school abductions.
+
+
+* **Detailed Visual Context:** Foreground shows pupils with bags walking toward a school gate with a community watch volunteer; middle ground shows school courtyard and classrooms; background features trees and homes.
+
+
+* **Interactive Hotspots:** Pupils with bags; community watch volunteer; school courtyard; trees and homes.
+* **Accessible Image Description:** Editorial 16:9 illustration of school pupils arriving safely at a school compound with a community watch member near the entrance.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, soft morning light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853 with sky blue accents. Students walking with school bags near a school gate alongside a community watch volunteer in the foreground, school buildings and courtyard in the middle ground, and neighborhood trees in the background. Framed for mobile cropping, no text, no words on boards or bags, no watermarks.
+* **Animation Prompt:** Gentle camera zoom toward the school entrance; children walking calmly forward; soft breeze moving foliage around the compound.
+
+### `03-security-scene-06` (`03-security-scene-06.png`)
+
+* **Website Section:** 3. Security & Safety
+* **Narrative Sequence:** Scene 06 — Prosecuting Financiers, Specialised Courts and Operational Accountability
+* **Manifesto Page Reference:** Manifesto pp. 13–14 (PDF pp. 13–14)
+
+
+* **Plain-Language Reading Text:** To end impunity, the manifesto traces ransom payments via financial intelligence to prosecute financiers, suppliers, and informants, sets up specialised courts for kidnapping and terrorism cases with fair-trial guarantees, overhauls targeting rules and intelligence checks, and investigates civilian deaths openly.
+
+
+* **Narration Script:** Stopping crime means going after those who fund and enable it, not just foot soldiers. The NDC proposes financial tracking of ransom networks, specialised courts for kidnapping and terrorism cases, stricter targeting rules, and open investigation of civilian deaths.
+
+
+* **Detailed Visual Context:** Foreground shows legal/investigative case files and orderly court/justice review materials on a table; middle ground shows structured civic chambers; background features calm architectural daylight.
+
+
+* **Interactive Hotspots:** Case files on table; review table; civic chamber; natural light.
+* **Accessible Image Description:** Editorial 16:9 illustration of case files in a structured justice review setting with calm civic architecture behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, calm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Bound case files on a desk in the foreground, a calm civic room in the middle ground, and warm natural light in the background. Mobile-safe framing, no text, no readable words, no watermarks.
+* **Animation Prompt:** Slow camera push-in toward the desk; soft daylight shift across the room; calm atmosphere.
+
+### `03-security-scene-07` (`03-security-scene-07.png`)
+
+* **Website Section:** 3. Security & Safety
+* **Narrative Sequence:** Scene 07 — Resettling Displaced Families, Victim Support and Community Peace
+* **Manifesto Page Reference:** Manifesto pp. 14–15 (PDF pp. 14–15)
+
+
+* **Plain-Language Reading Text:** The manifesto rejects blanket amnesties while keeping dialogue open for those laying down arms, prioritises victims, safely returns displaced families (over 3.7 million displaced in March 2026) toward zero displacement by 2031, sets up a Women and Children Rehabilitation Fund and zonal drug-rehab centres, and promotes modern livestock systems to ease farmer-herder conflict.
+
+
+* **Narration Script:** Peace requires caring for those who suffered and helping displaced families return home safely. The NDC rejects blanket amnesties while keeping dialogue open, supports survivors and rehabilitation, resettles displaced communities as areas are secured, and addresses farmer-herder tensions through modern livestock systems.
+
+
+* **Detailed Visual Context:** Foreground shows diverse neighbors conversing warmly in a welcoming courtyard; middle ground shows community members gathering; background features trees and warm daylight.
+
+
+* **Interactive Hotspots:** Diverse community participants; courtyard gathering; civic/community walls; trees and sky.
+* **Accessible Image Description:** Editorial 16:9 scene of Nigerians from varied backgrounds talking together in a welcoming courtyard.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, expressive painterly texture, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and terracotta accents. Diverse Nigerians in varied everyday and traditional attire conversing respectfully in the foreground, a community gathering in the middle ground, and civic courtyard architecture with trees in the background. Clean mobile framing, no text, no banners, no watermarks.
+* **Animation Prompt:** Slow pan across the gathering; natural gestures and subtle head turns among participants; soft sunlight shifting across the courtyard.
+
+---
+
+## 4. Jobs & Business (8 Illustrations: 1 Cover + 7 Narrative Scenes)
+
+### `04-jobs-cover` (`04-jobs-cover.png`)
+
+* **Website Section:** 4. Jobs & Business
+* **Narrative Sequence:** Cover — Nigerian Manufacturing and Commercial Environment
+* **Manifesto Page Reference:** Manifesto pp. 26–29 (PDF pp. 26–30)
+
+
+* **Plain-Language Reading Text:** In Pillar 4, the NDC declares a manufacturing emergency on day one to move Nigeria from consumption to production. It sets targets of at least 15% manufacturing share of real GDP by 2031, at least $12 billion in annual non-oil exports, industrial clusters in every state, and rising formal employment.
+
+
+* **Narration Script:** Building decent jobs at scale requires strong local production and thriving enterprises. The NDC proposes a manufacturing push from day one—backing industrial clusters with reliable power, helping small businesses access affordable credit, and expanding non-oil exports.
+
+
+* **Detailed Visual Context:** Foreground shows craftspeople, engineers, and makers inspecting finished goods; middle ground shows clean factory bays; background features industrial roofs and green trees.
+
+
+* **Interactive Hotspots:** Makers and finished goods; factory machinery bay; craft and engineering workers; industrial hall and trees.
+* **Accessible Image Description:** Painterly 4:3 editorial illustration of Nigerian workers and engineers collaborating in a productive manufacturing and commercial setting.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 4:3 aspect ratio, rich painterly texture, warm industrial daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and terracotta tones. Artisans and engineers inspecting local products in the foreground, clean production lines in the middle ground, and factory structures with trees in the background. Natural human proportions, no text, no logos or labels, no watermarks, no borders.
+* **Animation Prompt:** Gentle camera push-in toward the workers and goods; subtle motion along the production line; warm light across the hall.
+
+### `04-jobs-scene-01` (`04-jobs-scene-01.png`)
+
+* **Website Section:** 4. Jobs & Business
+* **Narrative Sequence:** Scene 01 — Industrial Clusters, Special Agro-Industrial Zones and Regional Strengths
+* **Manifesto Page Reference:** Manifesto pp. 15, 27–29 (PDF pp. 15, 27–30)
+
+
+* **Plain-Language Reading Text:** The manifesto builds industrial clusters around regional strengths across all six geopolitical zones—starting with an industrial park in every state toward every senatorial district, backed by guaranteed power, one-stop permits, two-year rent/local-levy holidays, finishing special agro-industrial zones, and reviewing Ajaokuta agreements in year one.
+
+
+* **Narration Script:** Different parts of Nigeria excel in distinct industries—from textiles, leather, and food processing to steel, minerals, petrochemicals, and light manufacturing. The NDC proposes power-backed industrial parks starting in every state, linking regional supply chains, and reviewing Ajaokuta agreements in year one.
+
+
+* **Detailed Visual Context:** Foreground shows engineers examining components on an assembly bench; middle ground shows modular cluster workshops and power lines; background shows hills and sky.
+
+
+* **Interactive Hotspots:** Engineers and components; cluster workshops; utility lines; distant hills.
+* **Accessible Image Description:** Editorial 16:9 scene of technicians working on components inside an industrial cluster with workshop bays and hills behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, refined painterly texture, bright light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Technicians inspecting manufactured components in the foreground, industrial cluster workshops in the middle ground, and hills with sky in the background. Framed for mobile cropping, no text, no labels, no watermarks.
+* **Animation Prompt:** Gentle camera push-in toward the technicians; subtle movement of equipment in the middle ground; steady natural light.
+
+### `04-jobs-scene-02` (`04-jobs-scene-02.png`)
+
+* **Website Section:** 4. Jobs & Business
+* **Narrative Sequence:** Scene 02 — Small Businesses, Affordable Credit and Youth Venture Finance
+* **Manifesto Page Reference:** Manifesto pp. 28–29 (PDF pp. 28–29)
+
+
+* **Plain-Language Reading Text:** To widen access to finance and ease operating costs, the manifesto turns the National Credit Guarantee Company into an MSME facility with a published loan book (targeting 1 million MSMEs financed), enforces concessionary rates via DFIs, combines Startup Act and iDICE funds into a venture fund for young founders, and cuts multiple levies.
+
+
+* **Narration Script:** Small firms and young founders often struggle with steep borrowing rates and overlapping levies. The NDC proposes an MSME credit guarantee facility with a published loan book, affordable intervention lending, a unified youth venture fund, and fewer multiple levies.
+
+
+* **Detailed Visual Context:** Foreground shows a small business owner and young entrepreneur reviewing business plans and samples; middle ground shows a workshop and shop space; background features warm light and plants.
+
+
+* **Interactive Hotspots:** Entrepreneurs and samples; planning folder; small workshop; plants and daylight.
+* **Accessible Image Description:** Editorial 16:9 illustration of two small-business entrepreneurs discussing plans beside a bright local workshop.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, warm light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Two entrepreneurs reviewing samples and notes in the foreground, a small enterprise space in the middle ground, and plants and daylight in the background. Clean mobile crop margins, no text, no watermarks.
+* **Animation Prompt:** Subtle camera drift toward the entrepreneurs; natural gestures during discussion; soft light across the room.
+
+### `04-jobs-scene-03` (`04-jobs-scene-03.png`)
+
+* **Website Section:** 4. Jobs & Business
+* **Narrative Sequence:** Scene 03 — "Nigeria First" Procurement, Local Content and Value Addition
+* **Manifesto Page Reference:** Manifesto pp. 27–29 (PDF pp. 27–29)
+
+
+* **Plain-Language Reading Text:** The manifesto enforces procurement preference and "Nigeria First" with published agency compliance, requires jobs, technology transfer, and local content on major federal projects, revives idle medium-sized factories into consortia, and ties firm support to published job, productivity, and export targets.
+
+
+* **Narration Script:** Public spending can help Nigerian makers scale if local-content rules are actually checked. The NDC proposes publishing which agencies follow "Nigeria First" procurement, requiring local value on major projects, helping mid-sized factories form consortia, and tying support to clear job and export targets.
+
+
+* **Detailed Visual Context:** Foreground shows locally made goods and samples beside shipping crates; middle ground shows quality checks and loading; background features a warehouse and yard.
+
+
+* **Interactive Hotspots:** Locally made samples; wooden crates; quality inspectors; warehouse and yard.
+* **Accessible Image Description:** Editorial 16:9 illustration of locally manufactured products and crates in a dispatch area with workers checking quality behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Locally produced goods and crates in the foreground, inspection and loading in the middle ground, and a warehouse exterior with trees in the background. Mobile-safe framing, no text, no shipping text or labels, no watermarks.
+* **Animation Prompt:** Slow pan from the foreground goods toward the loading bay; subtle movement of workers inspecting items; calm daylight.
+
+### `04-jobs-scene-04` (`04-jobs-scene-04.png`)
+
+* **Website Section:** 4. Jobs & Business
+* **Narrative Sequence:** Scene 04 — Artisanal Mining Formalisation and Domestic Mineral Processing
+* **Manifesto Page Reference:** Manifesto pp. 27–29 (PDF pp. 27–29)
+
+
+* **Plain-Language Reading Text:** The manifesto brings artisanal miners into a licensed, taxed, and safe system that formalises them without abuse, shuts down illegal operations, and processes more minerals domestically rather than exporting raw ores alone.
+
+
+* **Narration Script:** Mining communities face real hazards and lost value when operations stay informal or raw minerals leave unprocessed. The NDC proposes a safe, licensed path for artisanal miners, curbing illegal mining, and processing more minerals at home.
+
+
+* **Detailed Visual Context:** Foreground shows mineral samples and processed materials on a field/lab bench alongside safety gear; middle ground shows orderly mineral processing/testing activity; background features hills and daylight.
+
+
+* **Interactive Hotspots:** Mineral samples and safety gear; testing/processing bench; site activity; hills and daylight.
+* **Accessible Image Description:** Editorial 16:9 illustration of mineral samples and safety equipment in the foreground with orderly processing work in the middle ground.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, rich painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and earth tones. Mineral samples and protective gear on a table in the foreground, orderly processing activity in the middle ground, and hills under daylight in the background. Clean mobile framing, no text, no labels, no watermarks.
+* **Animation Prompt:** Gentle camera pan across the samples and table; subtle background movement; steady daylight.
+
+### `04-jobs-scene-05` (`04-jobs-scene-05.png`)
+
+* **Website Section:** 4. Jobs & Business
+* **Narrative Sequence:** Scene 05 — Skills Qualifications, Vocational Colleges and the Green Army
+* **Manifesto Page Reference:** Manifesto p. 29 (PDF p. 29)
+
+
+* **Plain-Language Reading Text:** The manifesto scales up the national skills qualification framework for welders, electricians, mechanics, tailors, and artisans, builds or upgrades technical and vocational colleges starting with one per state matched to local resources, and launches a Green Army funded by climate finance for youth in reforestation, erosion control, and renewables.
+
+
+* **Narration Script:** Practical skills and environmental restoration can create wide employment for young Nigerians. The NDC proposes recognised artisan qualifications, state-matched technical colleges, and a Green Army using climate finance to employ youth in reforestation, erosion control, and renewable energy.
+
+
+* **Detailed Visual Context:** Foreground shows a trainee and instructor practicing technical craft with tools; middle ground shows trainees at work stations; background features a bright workshop and trees.
+
+
+* **Interactive Hotspots:** Trainee and instructor; hand tools; training stations; workshop and trees.
+* **Accessible Image Description:** Editorial 16:9 illustration of a vocational instructor guiding a young trainee with tools in a well-lit skills workshop.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A vocational trainer guiding a young student with practical tools in the foreground, other trainees working in the middle ground, and a bright workshop with trees outside in the background. Clear mobile framing, no text, no safety signs with words, no watermarks.
+* **Animation Prompt:** Gentle camera push-in on the trainer and student; subtle movement of trainees in the middle ground; soft daylight.
+
+### `04-jobs-scene-06` (`04-jobs-scene-06.png`)
+
+* **Website Section:** 4. Jobs & Business
+* **Narrative Sequence:** Scene 06 — Non-Oil Exports, AfCFTA Markets and Formal Job Growth
+* **Manifesto Page Reference:** Manifesto pp. 27–29 (PDF pp. 27–29)
+
+
+* **Plain-Language Reading Text:** Merging investment and export promotion agencies and using AfCFTA, the manifesto targets at least $12 billion in annual non-oil exports and at least 15% manufacturing share of GDP by 2031—starting with refined products, petrochemicals, plastics, pharmaceuticals, garments, and processed food—while growing formal jobs every year.
+
+
+* **Narration Script:** Selling competitive Nigerian-made goods across Africa and beyond helps earn foreign exchange and expand formal jobs. The NDC aims for at least twelve billion dollars in yearly non-oil exports by two thousand thirty-one by backing key manufacturing sectors and regional trade.
+
+
+* **Detailed Visual Context:** Foreground shows export-ready cartons and finished goods; middle ground shows logistics coordination and loading; background features an industrial yard and bright sky.
+
+
+* **Interactive Hotspots:** Export cartons; dispatch coordinator; loading bay; yard and sky.
+* **Accessible Image Description:** Editorial 16:9 scene of export-ready goods being prepared for dispatch in a bright industrial logistics area.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, crisp daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Packed export cartons in the foreground, logistics staff coordinating in the middle ground, and an open industrial yard under daylight in the background. Designed for mobile cropping, no text, no markings on cartons, no watermarks.
+* **Animation Prompt:** Slow camera glide past the cartons toward the yard; subtle worker movement in the middle ground; clear daylight.
+
+### `04-jobs-scene-07` (`04-jobs-scene-07.png`)
+
+* **Website Section:** 4. Jobs & Business
+* **Narrative Sequence:** Scene 07 — Fair Taxation for Enterprises, Minimum Wage and Salary Protections
+* **Manifesto Page Reference:** Manifesto pp. 22–24, 28 (PDF pp. 22–24, 28)
+
+
+* **Plain-Language Reading Text:** The manifesto provides free e-invoicing for small firms, a single simplified tax return option for micro-traders replacing multiple levies, a review of combined corporate tax burden once the tax base widens, the 2027 minimum-wage review, and criminal penalties for non-payment or diversion of released salaries and pensions.
+
+
+* **Narration Script:** Businesses and workers need predictable rules and fair pay. The NDC proposes free e-invoicing and simpler options for small enterprises, a review of company tax burdens as compliance widens, a two thousand twenty-seven minimum-wage review, and strict protection for salaries and pensions.
+
+
+* **Detailed Visual Context:** Foreground shows a small trader and advisor reviewing digital records on a tablet; middle ground shows active small businesses; background features clean civic architecture.
+
+
+* **Interactive Hotspots:** Tablet and records; trader and advisor; small businesses; civic building.
+* **Accessible Image Description:** Editorial 16:9 scene of a small business owner using digital tools beside active shops and clean civic architecture.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A small trader and advisor with a tablet in the foreground, local shops in the middle ground, and clean civic architecture with trees in the background. Designed for mobile cropping, no text, no screen text or logos, no watermarks.
+* **Animation Prompt:** Gentle camera push-in toward the tablet and trader; subtle movement of passersby in the middle ground; soft sunlight on the facade.
+
+---
+
+## 5. Education (7 Illustrations: 1 Cover + 6 Narrative Scenes)
+
+### `05-education-cover` (`05-education-cover.png`)
+
+* **Website Section:** 5. Education
+* **Narrative Sequence:** Cover — Nigerian School Environment
+* **Manifesto Page Reference:** Manifesto pp. 37–40 (PDF pp. 37–41)
+
+
+* **Plain-Language Reading Text:** In Pillar 6, the NDC treats education as an investment rather than a cost. Citing 18.3 million out-of-school children and a 6.05% federal education budget share in 2026, it aims to halve out-of-school numbers by 2029, bring almost all into school by 2031, build roughly half a million classrooms, and raise federal education spending to at least 12% by 2031.
+
+
+* **Narration Script:** Nigeria's young population is its greatest strength when given quality schooling. The NDC proposes treating education as a core investment—bringing almost all out-of-school children into class by two thousand thirty-one, expanding classrooms, supporting teachers, and raising federal education funding to at least twelve percent.
+
+
+* **Detailed Visual Context:** Foreground shows students carrying books in a school courtyard; middle ground shows classroom blocks and teachers; background features shade trees and bright daylight.
+
+
+* **Interactive Hotspots:** Students with books; classroom entrance; teacher and pupils; courtyard trees.
+* **Accessible Image Description:** Painterly 4:3 editorial illustration of Nigerian schoolchildren with books in a welcoming courtyard outside classrooms and trees.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 4:3 aspect ratio, warm painterly brushwork, bright daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Schoolchildren holding books in the foreground, classroom buildings and students in the middle ground, and leafy trees under a clear sky in the background. Natural human proportions, no text, no words on books or walls, no watermarks, no borders.
+* **Animation Prompt:** Gentle camera push-in toward the students; subtle movement of pupils and tree leaves; bright warm daylight.
+
+### `05-education-scene-01` (`05-education-scene-01.png`)
+
+* **Website Section:** 5. Education
+* **Narrative Sequence:** Scene 01 — Free Compulsory Basic Education, Almajiri Integration and School Meals
+* **Manifesto Page Reference:** Manifesto pp. 38–40 (PDF pp. 38–41)
+
+
+* **Plain-Language Reading Text:** The manifesto enforces nine years of free, compulsory basic education under the UBE Act without hidden fees, provides attendance and girls'-education incentives, integrates Almajiri schools into the formal curriculum, and makes the Home-Grown School Feeding Programme a universal daily meal for every public primary pupil funded federally and delivered with states.
+
+
+* **Narration Script:** Hidden school fees and hunger keep children from learning. The NDC proposes enforcing nine years of free compulsory basic education, supporting girls' schooling, integrating Almajiri learning into formal curricula, and providing a daily school meal to every public primary pupil.
+
+
+* **Detailed Visual Context:** Foreground shows primary pupils enjoying a nutritious school meal at tables; middle ground shows classrooms and courtyard; background features shade trees and daylight.
+
+
+* **Interactive Hotspots:** Pupils eating school meals; meal trays and bowls; classroom doorway; trees and courtyard.
+* **Accessible Image Description:** Editorial 16:9 scene of primary school pupils sharing a midday meal at school with classroom buildings behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Primary pupils with school meal bowls in the foreground, classroom doors and students in the middle ground, and shade trees in the background. Mobile-safe framing, no text, no watermarks.
+* **Animation Prompt:** Slow lateral camera pan across the pupils; natural expressions and movement; gentle breeze in the trees.
+
+### `05-education-scene-02` (`05-education-scene-02.png`)
+
+* **Website Section:** 5. Education
+* **Narrative Sequence:** Scene 02 — Out-of-School Children and Dedicated Northern Education Focus
+* **Manifesto Page Reference:** Manifesto pp. 38, 40 (PDF pp. 38, 41)
+
+
+* **Plain-Language Reading Text:** Highlighting 18.3 million out-of-school children and budget insertions into the Almajiri and Out-of-School Children Commission, the manifesto appoints a Minister of State for Northern Education with a real budget, ring-fences funds for children rather than roads, and aims to halve out-of-school numbers by 2029.
+
+
+* **Narration Script:** Bringing millions of out-of-school children back into learning requires protected funding and focused leadership. The NDC proposes appointing a Minister of State for Northern Education with a dedicated budget, ring-fencing funds for children, and halving out-of-school numbers within two years.
+
+
+* **Detailed Visual Context:** Foreground shows a boy and girl walking toward a school gate with books; middle ground shows welcoming teachers and peers; background features a bright school building and trees.
+
+
+* **Interactive Hotspots:** Boy and girl with books; welcoming teacher; open school gate; school building and trees.
+* **Accessible Image Description:** Editorial 16:9 illustration of children walking toward a welcoming school entrance with books in hand.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Two children carrying books toward a school entrance in the foreground, a teacher and classmates in the middle ground, and a school building with trees in the background. Clean mobile crop areas, no text, no signage, no watermarks.
+* **Animation Prompt:** Gentle camera push-in following the children toward the gate; subtle movement of peers in the middle ground; soft light.
+
+### `05-education-scene-03` (`05-education-scene-03.png`)
+
+* **Website Section:** 5. Education
+* **Narrative Sequence:** Scene 03 — Classrooms, Teachers, Rural Incentives and Free Public Exam Fees
+* **Manifesto Page Reference:** Manifesto pp. 38–40 (PDF pp. 38–41)
+
+
+* **Plain-Language Reading Text:** The manifesto builds roughly half a million classrooms (40 four-classroom blocks per LGA annually via UBEC), recruits and trains teachers competitively, adds rural and STEM incentives plus tax relief up to a minimum living income for rural teachers, equips schools with solar and community safety, and makes WAEC, NECO, and JAMB free for public-school candidates.
+
+
+* **Narration Script:** Better learning takes equipped classrooms, supported teachers, and fair exam access. The NDC plans around half a million classrooms over the term, rural and STEM teacher support, solar power and school safety, and free WAEC, NECO, and JAMB registration for public-school candidates.
+
+
+* **Detailed Visual Context:** Foreground shows a teacher helping pupils at desks with notebooks; middle ground shows a bright classroom; background features windows onto greenery.
+
+
+* **Interactive Hotspots:** Teacher helping pupils; student notebooks and desks; classroom windows; green outdoor view.
+* **Accessible Image Description:** Editorial 16:9 scene of a teacher assisting students at desks inside a well-lit classroom with greenery visible through windows.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, refined painterly texture, bright daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A teacher assisting students at classroom desks in the foreground, rows of learners in the middle ground, and bright windows with trees outside in the background. Framed for mobile cropping, no text, no writing on boards or books, no watermarks.
+* **Animation Prompt:** Subtle camera pan across the classroom desks; teacher leaning gently over a pupil's work; soft daylight from the windows.
+
+### `05-education-scene-04` (`05-education-scene-04.png`)
+
+* **Website Section:** 5. Education
+* **Narrative Sequence:** Scene 04 — Curriculum Reform, Unity Schools and Equal Vocational Standing
+* **Manifesto Page Reference:** Manifesto pp. 14, 39 (PDF pp. 14, 39)
+
+
+* **Plain-Language Reading Text:** The manifesto reforms curricula around literacy, numeracy, digital skills, trades, ethics, values, history, and leadership, revives Federal Government unity schools, encourages public-school participation by office holders, ties non-profit school tax exemptions to scholarships for poor children, and gives vocational/technical training equal standing with degrees.
+
+
+* **Narration Script:** Schooling should build character, practical skills, and national unity while valuing every honest pathway after school. The NDC proposes curriculum reforms, reviving unity schools, scholarship conditions for tax-exempt non-profit schools, and equal standing for technical and vocational skills alongside degrees.
+
+
+* **Detailed Visual Context:** Foreground shows students working with technical tools at a bench; middle ground shows a training room with instructors; background features clean workshop architecture.
+
+
+* **Interactive Hotspots:** Technical worktable and tools; students building skills; lab instructor; workshop interior.
+* **Accessible Image Description:** Editorial 16:9 illustration of vocational students working on technical equipment in a bright training laboratory.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Students working with technical tools at a bench in the foreground, a lab instructor and peers in the middle ground, and a clean training workshop in the background. Mobile-safe framing, no text, no labels on instruments, no watermarks.
+* **Animation Prompt:** Slow camera push-in toward the workbench; subtle hands-on motion by students; steady workshop lighting.
+
+### `05-education-scene-05` (`05-education-scene-05.png`)
+
+* **Website Section:** 5. Education
+* **Narrative Sequence:** Scene 05 — Universities, Research Hubs, Ending Strikes and Student Loans
+* **Manifesto Page Reference:** Manifesto pp. 29, 39–40 (PDF pp. 29, 39–41)
+
+
+* **Plain-Language Reading Text:** The manifesto upgrades existing universities, polytechnics, and colleges first, designates research-focused universities in each zone, honours the January 2026 staff-union agreement to end strikes, improves timely student loans with income-linked repayment and polytechnic/vocational eligibility, and proposes a competitive TETFund window for private universities without cutting public shares.
+
+
+* **Narration Script:** Higher institutions need steady calendars, research strength, and dependable student support. The NDC proposes upgrading existing campuses first, backing regional research universities, honouring staff agreements to end strikes, and making student loans timely with income-linked repayment.
+
+
+* **Detailed Visual Context:** Foreground shows university students with books and a laptop on a campus path; middle ground shows campus walkways and peers; background features academic buildings and trees.
+
+
+* **Interactive Hotspots:** Students with books and laptop; campus walkway; university buildings; shade trees.
+* **Accessible Image Description:** Editorial 16:9 scene of university students walking and discussing studies on a leafy campus with academic buildings behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. University students carrying books and a laptop in the foreground, campus paths and peers in the middle ground, and academic buildings with trees in the background. Clean mobile framing, no text, no watermarks.
+* **Animation Prompt:** Gentle camera pan along the campus path; students walking and conversing naturally; soft breeze in the trees.
+
+### `05-education-scene-06` (`05-education-scene-06.png`)
+
+* **Website Section:** 5. Education
+* **Narrative Sequence:** Scene 06 — Learning Outcomes, Community Monitoring and Funding Benchmarks
+* **Manifesto Page Reference:** Manifesto pp. 38–40 (PDF pp. 38–41)
+
+
+* **Plain-Language Reading Text:** The manifesto sets targets of at least 12% federal education budget share by 2031 with matching state commitments, tracks reading and arithmetic from a 2027 national assessment, ties grants to measurable learning outcomes, empowers School-Based Management Committees to monitor school projects, and publishes monthly student-loan disbursements.
+
+
+* **Narration Script:** Education progress should be measured by whether children can read and do basic math, and whether funds reach the classroom. The NDC sets a target of at least twelve percent of the federal budget by two thousand thirty-one, community project monitoring, and open reporting on learning and loans.
+
+
+* **Detailed Visual Context:** Foreground shows community committee members and educators reviewing school progress notes near a classroom; middle ground shows learners; background features bright school architecture and trees.
+
+
+* **Interactive Hotspots:** Committee members and notes; school doorway; active learners; building and trees.
+* **Accessible Image Description:** Editorial 16:9 illustration of school committee members and educators reviewing progress near a school building with learners behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Community members and educators reviewing notes in the foreground, learners in the middle ground, and a school building with trees in the background. Mobile-safe framing, no text, no watermarks.
+* **Animation Prompt:** Slow camera zoom toward the group; subtle gestures as they review notes; calm daylight.
+
+---
+
+## 6. Healthcare (7 Illustrations: 1 Cover + 6 Narrative Scenes)
+
+### `06-health-cover` (`06-health-cover.png`)
+
+* **Website Section:** 6. Healthcare
+* **Narrative Sequence:** Cover — Nigerian Community Healthcare Environment
+* **Manifesto Page Reference:** Manifesto pp. 52–56 (PDF pp. 52–57)
+
+
+* **Plain-Language Reading Text:** In Pillar 10, the NDC treats healthcare as a core part of citizenship. Highlighting high maternal and child deaths, heavy out-of-pocket costs, nurse migration, and 4.26% federal health spending in 2026, it targets a standard primary health centre in every ward, rising insurance coverage, maternal deaths below 500 per 100,000 births, and 15% federal health funding by 2031.
+
+
+* **Narration Script:** Essential healthcare should be close to home, affordable, and reliable for every family. The NDC proposes a standard primary health centre in every ward, broader insurance protection, stronger maternal and child care, and raising federal health funding to at least ten percent in year one and fifteen percent by two thousand thirty-one.
+
+
+* **Detailed Visual Context:** Foreground shows a health worker welcoming a mother and child along a path toward a clinic; middle ground shows the clinic entrance with solar panels; background features green trees and daylight.
+
+
+* **Interactive Hotspots:** Health worker with mother and child; clinic entrance; rooftop solar panels; trees and courtyard.
+* **Accessible Image Description:** Painterly 4:3 editorial illustration of a health worker welcoming a mother and young child outside a bright community clinic surrounded by greenery.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 4:3 aspect ratio, warm painterly brushwork, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A health worker greeting a mother and child in the foreground, a clean clinic building with solar panels in the middle ground, and green trees under daylight in the background. Natural proportions, no text, no clinic signs, no watermarks, no borders.
+* **Animation Prompt:** Gentle camera push-in toward the health worker and family; subtle movement of leaves in the breeze; warm daylight.
+
+### `06-health-scene-01` (`06-health-scene-01.png`)
+
+* **Website Section:** 6. Healthcare
+* **Narrative Sequence:** Scene 01 — Primary Healthcare Centres in Every Ward and BHCPF Accountability
+* **Manifesto Page Reference:** Manifesto pp. 53–54, 56 (PDF pp. 53–54, 57)
+
+
+* **Plain-Language Reading Text:** With only about 900 primary health centres revitalised by April 2025 and typical centres meeting roughly 41% of minimum standards, the manifesto works with states and local councils to achieve one standard-compliant centre in every ward—with qualified staff, medicines, diagnostics, solar power, clean water, and annual compliance reporting—while strengthening performance-linked BHCPF releases.
+
+
+* **Narration Script:** Ward-level clinics are where most health needs begin. The NDC proposes a primary health centre in every ward meeting national standards—with staff, medicines, clean water, solar power, yearly compliance reporting, and performance-linked primary care funding.
+
+
+* **Detailed Visual Context:** Foreground shows a nurse or health worker preparing care supplies in a clean clinic room; middle ground shows a consultation area; background features bright daylight and greenery.
+
+
+* **Interactive Hotspots:** Health worker and care kit; consultation table; bright window; garden greenery.
+* **Accessible Image Description:** Editorial 16:9 scene of a nurse or health worker organizing care supplies inside a clean, well-lit primary health clinic.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, clean daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A health worker arranging medical supplies on a table in the foreground, a clean clinic room in the middle ground, and bright windows with greenery in the background. Mobile-safe framing, no text, no labels on supplies, no watermarks.
+* **Animation Prompt:** Slow camera zoom onto the health worker and supplies; subtle hand movement; calm natural light.
+
+### `06-health-scene-02` (`06-health-scene-02.png`)
+
+* **Website Section:** 6. Healthcare
+* **Narrative Sequence:** Scene 02 — Health Insurance Expansion, Vulnerable Groups, Trauma Care and Health Bank
+* **Manifesto Page Reference:** Manifesto pp. 53–56 (PDF pp. 53–57)
+
+
+* **Plain-Language Reading Text:** To reduce out-of-pocket health spending from roughly 72% and expand coverage beyond about one in ten Nigerians, the manifesto funds the Vulnerable Group Fund for poor households, pregnant women, children, older people, persons with disabilities, and people living with HIV, covers five deadliest diseases and emergency trauma care with motor insurers, gives 100% medical cover to active-duty security personnel, and sets up a Health Bank.
+
+
+* **Narration Script:** Illness should not force families into debt or delay emergency care. The NDC proposes expanding health insurance toward universal coverage, funding the Vulnerable Group Fund, covering five major diseases and accident trauma emergencies, full health cover for security personnel, and a Health Bank.
+
+
+* **Detailed Visual Context:** Foreground shows an older adult and family member speaking with a clinic care coordinator; middle ground shows patients waiting calmly; background features bright interior light.
+
+
+* **Interactive Hotspots:** Senior citizen and family member; care coordinator; waiting area; bright room light.
+* **Accessible Image Description:** Editorial 16:9 illustration of an older adult and companion speaking with a clinic coordinator in a calm, welcoming health facility.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, soft daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. An older adult and family member speaking with a health coordinator in the foreground, patients seated in the middle ground, and a bright clinic interior in the background. Clean mobile crop areas, no text, no watermarks.
+* **Animation Prompt:** Gentle camera push-in toward the conversation; subtle movement of people in the middle ground; soft light.
+
+### `06-health-scene-03` (`06-health-scene-03.png`)
+
+* **Website Section:** 6. Healthcare
+* **Narrative Sequence:** Scene 03 — Maternal, Newborn and Child Health, Immunisation and Nutrition
+* **Manifesto Page Reference:** Manifesto pp. 53–54, 56 (PDF pp. 53–54, 57)
+
+
+* **Plain-Language Reading Text:** Aiming to cut maternal deaths below 500 per 100,000 births, under-five deaths below 75 per 1,000, stunting below 30%, and raise full child immunisation to 80%, the manifesto makes antenatal care and delivery free in public facilities with states, traces missed vaccines, screens nutrition, and sets annual public targets.
+
+
+* **Narration Script:** Safe pregnancy care, timely vaccines, and good nutrition give children a strong start. The NDC proposes free antenatal care and delivery in public facilities with states, tracing missed immunisations, nutrition screening, and public annual progress reports.
+
+
+* **Detailed Visual Context:** Foreground shows a midwife or doctor gently checking a mother and infant; middle ground shows clinic nurses and care equipment; background features soft daylight.
+
+
+* **Interactive Hotspots:** Mother and infant; midwife/doctor; care station; bright room.
+* **Accessible Image Description:** Editorial 16:9 scene of a healthcare worker caring for a mother and baby in a calm, well-lit maternal health setting.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, tender painterly brushwork, soft natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A health worker caring for a mother and infant in the foreground, clinic staff in the middle ground, and a bright, calm room in the background. Mobile-safe framing, no text, no watermarks.
+* **Animation Prompt:** Very slow, gentle camera zoom toward the mother, baby, and caregiver; calm breathing and subtle movement; warm light.
+
+### `06-health-scene-04` (`06-health-scene-04.png`)
+
+* **Website Section:** 6. Healthcare
+* **Narrative Sequence:** Scene 04 — Integrated HIV Response and Double Burden of Disease
+* **Manifesto Page Reference:** Manifesto pp. 53, 55–56 (PDF pp. 53, 55–57)
+
+
+* **Plain-Language Reading Text:** Addressing both infectious illnesses (malaria, TB, HIV, respiratory infections) and non-communicable conditions (hypertension, diabetes, heart disease, cancers, kidney disease, sickle-cell disease), the manifesto guarantees quality HIV treatment for roughly 2 million people living with HIV, expands viral-load testing and viral suppression, links care services, and raises domestic HIV funding.
+
+
+* **Narration Script:** Nigeria faces both long-standing infections and rising chronic conditions. The NDC proposes guaranteed HIV treatment and viral-load tracking linked with TB, hypertension, diabetes, cancer, kidney, and sickle-cell care, backed by rising domestic financing so care does not depend on aid shifts alone.
+
+
+* **Detailed Visual Context:** Foreground shows a clinician and patient reviewing care guidance calmly in a private consultation room; middle ground shows clean clinic facilities; background features soft natural light.
+
+
+* **Interactive Hotspots:** Clinician and patient; care notes; consultation room; soft light.
+* **Accessible Image Description:** Editorial 16:9 illustration of a clinician speaking calmly with a patient in a bright, private clinic consultation room.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, calm natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A clinician speaking respectfully with a patient in the foreground, a clean clinic setting in the middle ground, and soft daylight in the background. Clean mobile framing, no text, no watermarks.
+* **Animation Prompt:** Slow camera push-in toward the clinician and patient; gentle conversational gestures; soft light.
+
+### `06-health-scene-05` (`06-health-scene-05.png`)
+
+* **Website Section:** 6. Healthcare
+* **Narrative Sequence:** Scene 05 — Training and Retaining Health Workers
+* **Manifesto Page Reference:** Manifesto pp. 53, 55 (PDF pp. 53, 55)
+
+
+* **Plain-Language Reading Text:** With over 42,000 nurses having left in three years, the manifesto conducts a national workforce assessment, completes a full review of pay, allowances, and working conditions within 12 months to end strikes, expands specialist training and rural incentives, manages migration ethically, and launches a health diaspora programme.
+
+
+* **Narration Script:** Hospitals and clinics cannot function without enough trained, supported health workers. The NDC proposes reviewing pay and conditions within twelve months to end strikes, expanding specialist training and rural allowances, and connecting diaspora health professionals for teaching, care, and research.
+
+
+* **Detailed Visual Context:** Foreground shows doctors and nurses collaborating warmly in a bright hospital space; middle ground shows clinical colleagues and equipment; background features clean hospital lighting.
+
+
+* **Interactive Hotspots:** Doctors and nurses collaborating; clinical workspace; colleagues in middle ground; bright lighting.
+* **Accessible Image Description:** Editorial 16:9 scene of Nigerian doctors and nurses collaborating in a bright clinical setting.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, crisp daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Doctors and nurses conferring in the foreground, clinical colleagues in the middle ground, and a bright hospital interior in the background. Mobile-safe framing, no text, no watermarks.
+* **Animation Prompt:** Gentle camera pan across the team; natural gestures and expressions; steady lighting.
+
+### `06-health-scene-06` (`06-health-scene-06.png`)
+
+* **Website Section:** 6. Healthcare
+* **Narrative Sequence:** Scene 06 — Hospitals, Diagnostics, Medicine Supply and Health Data Systems
+* **Manifesto Page Reference:** Manifesto pp. 55–56 (PDF pp. 55–57)
+
+
+* **Plain-Language Reading Text:** The manifesto modernises federal tertiary hospitals and state secondary referral centres, expands cancer centres and diagnostics, enforces equipment maintenance and emergency referrals, strengthens NAFDAC against fake drugs with pooled procurement and local production, sets interoperable digital health records and NCDC disease mapping, and publishes an annual Health Sector Performance Report.
+
+
+* **Narration Script:** Patients need dependable hospitals, safe medicines, and timely referrals when care escalates. The NDC proposes modernising tertiary and secondary hospitals, expanding diagnostics and cancer care, fighting fake drugs through NAFDAC, supporting local medicine production, and building interoperable health records.
+
+
+* **Detailed Visual Context:** Foreground shows biomedical technicians inspecting diagnostic equipment alongside organized medicine/lab supplies; middle ground shows a clean clinical facility; background features bright daylight.
+
+
+* **Interactive Hotspots:** Diagnostic equipment; biomedical technicians; clinical facility; bright light.
+* **Accessible Image Description:** Editorial 16:9 illustration of hospital technicians inspecting medical equipment in a clean, modern clinical facility.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, crisp clinical daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Technicians checking medical equipment in the foreground, a clean hospital corridor and staff in the middle ground, and bright modern architecture in the background. Clean mobile framing, no text, no monitor readouts or labels, no watermarks.
+* **Animation Prompt:** Slow camera glide past the equipment toward the corridor; subtle technician movement; steady lighting.
+
+---
+
+## 7. Agriculture (8 Illustrations: 1 Cover + 7 Narrative Scenes)
+
+### `07-agri-cover` (`07-agri-cover.png`)
+
+* **Website Section:** 7. Agriculture
+* **Narrative Sequence:** Cover — Productive Nigerian Farmland and Agro-Value Chain
+* **Manifesto Page Reference:** Manifesto pp. 17–20, 27–29 (PDF pp. 17–21, 27–30)
+
+
+* **Plain-Language Reading Text:** Across Pillars 2 and 4, the NDC proposes treating farming as a real emergency—securing farm corridors, expanding irrigation to 1 million hectares by 2031, using soil-tested fertiliser and improved seeds, supporting smallholders and commercial farms linked to processing, and planting economic trees.
+
+
+* **Narration Script:** Nigeria has abundant land and hardworking farmers, yet insecurity, weak inputs, and poor water management hold harvests back. The NDC proposes securing farm corridors, expanding irrigation, pairing science with local farming, and linking crops to processing and markets.
+
+
+* **Detailed Visual Context:** Foreground shows fertile green crops and a farmer inspecting healthy plants; middle ground shows irrigated fields and processing structures; background features rolling hills and daylight in Soft Sage, Deep Forest Green, and Warm Gold.
+
+
+* **Interactive Hotspots:** Farmer and healthy crops; irrigation channel/field; processing/storage hub; rolling hills.
+* **Accessible Image Description:** Painterly 4:3 editorial illustration of a farmer tending lush crops in fertile fields with irrigation and hills behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 4:3 aspect ratio, rich painterly texture, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853 with earth tones. A farmer inspecting crops in a lush field in the foreground, irrigated rows and rural structures in the middle ground, and green hills under daylight in the background. Natural proportions, no text, no watermarks, no borders.
+* **Animation Prompt:** Gentle camera push-in toward the farmer and crops; soft breeze rippling through leaves; warm sunlight across the hills.
+
+### `07-agri-scene-01` (`07-agri-scene-01.png`)
+
+* **Website Section:** 7. Agriculture
+* **Narrative Sequence:** Scene 01 — Securing Farmland, Digital Land Titling and Verified Farmer Register
+* **Manifesto Page Reference:** Manifesto pp. 13, 17–19 (PDF pp. 13, 17–19)
+
+
+* **Plain-Language Reading Text:** The manifesto reclaims and secures farmland corridor by corridor, works with states on digital land titling and fair land banks so tenure can support credit, registers named farmers on mapped land to eliminate ghost beneficiaries, and links tax records to credit history.
+
+
+* **Narration Script:** Inputs cannot help if farmers cannot reach safe land or prove tenure. The NDC proposes securing farm corridors, working with states on digital land titling, verifying named farmers on mapped land to stop ghost beneficiaries, and helping farmers build credit records.
+
+
+* **Detailed Visual Context:** Foreground shows a farmer and surveyor examining field boundaries and soil; middle ground shows tilled rows and farm activity; background features hills and daylight.
+
+
+* **Interactive Hotspots:** Farmer and boundary check; tilled crop rows; farm activity; hills and sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of a farmer examining field land with crop rows stretching into the distance under a broad sky.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and earth tones. A farmer inspecting soil and field markers in the foreground, tilled rows and farm machinery in the middle ground, and rolling countryside in the background. Clear foreground and background layers for mobile cropping, no text, no watermarks.
+* **Animation Prompt:** Slow pan across the field edge toward the crops; gentle breeze rippling through young plants; soft cloud movement overhead.
+
+### `07-agri-scene-02` (`07-agri-scene-02.png`)
+
+* **Website Section:** 7. Agriculture
+* **Narrative Sequence:** Scene 02 — Soil Testing, Certified Seeds, Extension Services and Fertiliser Standards
+* **Manifesto Page Reference:** Manifesto pp. 17–20 (PDF pp. 17–21)
+
+
+* **Plain-Language Reading Text:** The manifesto distributes fertiliser based on soil tests and crop needs, expands domestic fertiliser production and blending from Nigerian gas for local farms first, enforces quality standards against fake agrochemicals, passes the Nigerian Extension Services Act tying agricultural universities/institutes to farmers, and expands certified seeds.
+
+
+* **Narration Script:** Matching fertiliser to soil and crop needs—and keeping domestic gas-based fertiliser affordable at home—helps prevent yield loss. The NDC proposes soil-test-based fertiliser, quality enforcement, certified improved seeds, and funded extension services linking research institutes to farmers.
+
+
+* **Detailed Visual Context:** Foreground shows an extension specialist and farmer inspecting seedlings and a soil sample; middle ground shows demonstration plots; background features research station buildings and trees.
+
+
+* **Interactive Hotspots:** Seedlings and soil sample; extension officer and farmer; test plots; research facility.
+* **Accessible Image Description:** Editorial 16:9 scene of an agricultural extension officer and farmer inspecting crop seedlings beside research plots.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, refined painterly style, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. An extension specialist and farmer examining healthy seedlings and a soil tray in the foreground, neat test plots in the middle ground, and low buildings with trees in the background. Mobile-safe composition, no text, no labels or diagrams, no watermarks.
+* **Animation Prompt:** Subtle zoom on the seedlings and soil tray; extension specialist gesturing toward the plots; gentle breeze in the background foliage.
+
+### `07-agri-scene-03` (`07-agri-scene-03.png`)
+
+* **Website Section:** 7. Agriculture
+* **Narrative Sequence:** Scene 03 — Irrigation to 1 Million Hectares, Dams and Mambilla Water Use
+* **Manifesto Page Reference:** Manifesto pp. 18, 20, 43 (PDF pp. 18, 21, 43)
+
+
+* **Plain-Language Reading Text:** Targeting at least 1 million irrigated hectares by 2031, the manifesto completes abandoned dams and canals, revives river basin authorities, maintains and upgrades existing dams, advances Mambilla hydroelectric/irrigation work (20,000 hectares irrigation potential), builds small earth dams with rural micro-turbines, and forms water users' associations.
+
+
+* **Narration Script:** Expanding year-round farming means fixing stalled canals, maintaining existing dams, and using water wisely. The NDC aims to irrigate one million hectares by two thousand thirty-one, build small rural earth dams with micro-turbines, and involve local water users' associations in canal care.
+
+
+* **Detailed Visual Context:** Foreground shows water flowing along an irrigation channel into green crop beds; middle ground shows canal gates and irrigated farmland; background features a reservoir and hills.
+
+
+* **Interactive Hotspots:** Flowing irrigation channel; water sluice gate; irrigated crop beds; reservoir and hills.
+* **Accessible Image Description:** Editorial 16:9 illustration of irrigation water flowing through channels into lush green farmland with a reservoir visible in the distance.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, bright natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and sky blue water tones. Clear water flowing along an irrigation channel feeding green farm beds in the foreground, canal structures and crops in the middle ground, and a reservoir with hills in the background. Suited for mobile cropping, no text, no watermarks.
+* **Animation Prompt:** Water rippling along the foreground canal; subtle shimmer on the reservoir; gentle movement of nearby crops and grass.
+
+### `07-agri-scene-04` (`07-agri-scene-04.png`)
+
+* **Website Section:** 7. Agriculture
+* **Narrative Sequence:** Scene 04 — Mechanisation, Tractor Hiring Units and Bank of Agriculture Credit
+* **Manifesto Page Reference:** Manifesto pp. 17–18, 20 (PDF pp. 17–18, 21)
+
+
+* **Plain-Language Reading Text:** The manifesto provides tractor hiring units across all 774 local governments and cluster mechanisation centres, incentivises local farm machinery/input production, supports cooperatives, funds the announced ₦1.5 trillion Bank of Agriculture recapitalisation for semi-commercial lending with farm insurance, and works toward guaranteed produce prices.
+
+
+* **Narration Script:** Affordable land preparation and timely credit help farmers plant on schedule and protect against shocks. The NDC proposes tractor hiring units across local governments, local machinery incentives, farm insurance, and funding the Bank of Agriculture recapitalisation.
+
+
+* **Detailed Visual Context:** Foreground shows farm equipment and a tractor/implement staged near a cooperative field; middle ground shows prepared land and workers; background features trees and daylight.
+
+
+* **Interactive Hotspots:** Farm implement/tractor; cooperative workers; prepared field rows; trees and sky.
+* **Accessible Image Description:** Editorial 16:9 scene of farm machinery and workers in a cooperative agricultural setting under natural daylight.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Agricultural machinery and cooperative workers in the foreground, prepared farmland in the middle ground, and trees under daylight in the background. Clean mobile framing, no text, no logos on machinery, no watermarks.
+* **Animation Prompt:** Gentle camera pan across the equipment and field; subtle movement of workers and foliage; steady daylight.
+
+### `07-agri-scene-05` (`07-agri-scene-05.png`)
+
+* **Website Section:** 7. Agriculture
+* **Narrative Sequence:** Scene 05 — Commercial Farms Co-Located with Processing and Export Standards
+* **Manifesto Page Reference:** Manifesto pp. 17–18, 28 (PDF pp. 17–18, 28)
+
+
+* **Plain-Language Reading Text:** The manifesto encourages large commercial farms in every geopolitical zone—especially in the North—each linked to a nearby processing plant (such as Niger State ginger feeding a neighbouring processing plant), while keeping smallholders central and building export terminals, testing labs, and certification.
+
+
+* **Narration Script:** Linking large farms to nearby processing plants cuts spoilage and builds local agro-industry while smallholders remain vital. The NDC proposes zone-based commercial farming paired with nearby processing, testing labs, and export certification.
+
+
+* **Detailed Visual Context:** Foreground shows harvested crops beside a nearby agro-processing facility; middle ground shows processing bays and transport; background features trees and open sky.
+
+
+* **Interactive Hotspots:** Harvested produce; processing plant entrance; transport bay; trees and sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of harvested crops near an agro-processing facility with trees and daylight behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Harvested produce in the foreground beside a clean agro-processing building in the middle ground, with trees and sky in the background. Mobile-safe framing, no text, no watermarks.
+* **Animation Prompt:** Slow camera push-in toward the produce and facility; subtle movement in the middle ground; soft daylight.
+
+### `07-agri-scene-06` (`07-agri-scene-06.png`)
+
+* **Website Section:** 7. Agriculture
+* **Narrative Sequence:** Scene 06 — Modern Livestock Systems, Ranches and Dairy
+* **Manifesto Page Reference:** Manifesto p. 19 (PDF p. 19)
+
+
+* **Plain-Language Reading Text:** Treating livestock as both food and peace policy, the manifesto promotes modern livestock systems—including ranches developed voluntarily with willing states and communities, forage production, dairy, and animal vaccination and tagging—while judging the Ministry of Livestock Development by output.
+
+
+* **Narration Script:** Modern livestock management can support both food supply and peaceful land use. The NDC proposes voluntary ranching with willing states and communities, forage and dairy development, animal vaccination and tagging, and judging livestock agencies by real results.
+
+
+* **Detailed Visual Context:** Foreground shows healthy cattle/livestock in a well-managed pasture/ranch area with forage and water access; middle ground shows a herder/stockperson tending the herd; background features open grassland and sky.
+
+
+* **Interactive Hotspots:** Cattle in pasture; stockperson/herder; forage and water trough; open grassland.
+* **Accessible Image Description:** Editorial 16:9 illustration of cattle grazing in a well-tended pasture with a stockperson and open grassland behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, warm painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Healthy livestock in a green pasture in the foreground, a stockperson in the middle ground, and open grassland with trees under a clear sky in the background. Clean mobile framing, no text, no watermarks.
+* **Animation Prompt:** Gentle camera pan across the pasture; cattle grazing and flicking tails calmly; soft breeze in the grass.
+
+### `07-agri-scene-07` (`07-agri-scene-07.png`)
+
+* **Website Section:** 7. Agriculture
+* **Narrative Sequence:** Scene 07 — Economic Tree Planting, Desertification and Erosion Control
+* **Manifesto Page Reference:** Manifesto pp. 18, 43, 67 (PDF pp. 18, 43, 68)
+
+
+* **Plain-Language Reading Text:** The manifesto proposes planting about 2.5 million economic trees every year in every state—such as cashew, cocoa, oil palm, shea, gum arabic, and moringa—alongside large-scale tree planting and Lake Chad Basin restoration to fight desertification and gully erosion, while noting a broader partnership goal of 10 million economic trees per state and FCT for medium-to-long-term revenue.
+
+
+* **Narration Script:** Economic trees protect soil against erosion and desertification while generating income and export value over time. The NDC proposes planting around two and a half million economic trees yearly across states, backing Lake Chad restoration, and scaling tree planting for long-term livelihoods.
+
+
+* **Detailed Visual Context:** Foreground shows community planters placing young economic tree saplings into soil beside baskets of seedlings; middle ground shows planted rows and green cover; background features hills and daylight.
+
+
+* **Interactive Hotspots:** Tree saplings and planting tools; community planters; planted rows; hills and sky.
+* **Accessible Image Description:** Editorial 16:9 scene of community members planting young tree saplings in fertile soil with green rows behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Community planters setting young tree saplings into soil in the foreground, planted rows and greenery in the middle ground, and hills under daylight in the background. Mobile-safe framing, no text, no watermarks.
+* **Animation Prompt:** Gentle camera push-in toward the planters and saplings; soft breeze moving leaves; warm daylight.
+
+---
+
+## 8. Roads & Infrastructure (10 Illustrations: 1 Cover + 9 Narrative Scenes)
+
+### `08-infra-cover` (`08-infra-cover.png`)
+
+* **Website Section:** 8. Roads & Infrastructure
+* **Narrative Sequence:** Cover — Integrated Nigerian Transport and Urban Infrastructure
+* **Manifesto Page Reference:** Manifesto pp. 41–44 (PDF pp. 41–45)
+
+
+* **Plain-Language Reading Text:** In Pillar 7, the NDC proposes building and repairing what moves people, goods, and water most cheaply at transparent prices. It calls for value-for-money audits, rehabilitating existing federal roads, expanding rail and ports, bringing safe water to underserved areas, and widening housing and land titling.
+
+
+* **Narration Script:** Practical infrastructure lowers the cost of food, trade, and daily travel. The NDC proposes independent project audits, fixing existing federal roads, expanding rail and port efficiency, completing water schemes, and broadening access to housing and land titles.
+
+
+* **Detailed Visual Context:** Foreground shows a well-maintained road and rail corridor beside neighborhood homes and greenery; middle ground shows transit and water/utility links; background features a broad horizon and sky.
+
+
+* **Interactive Hotspots:** Road and rail corridor; housing and trees; transit movement; horizon and sky.
+* **Accessible Image Description:** Painterly 4:3 editorial illustration showing integrated road and rail transport alongside homes, green spaces, and daylight.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 4:3 aspect ratio, rich painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Roadway and rail line in the foreground beside homes and trees, transport movement in the middle ground, and a clear horizon in the background. Natural proportions, no text, no signs or labels, no watermarks, no borders.
+* **Animation Prompt:** Smooth camera pan across the transport corridor and homes; subtle movement along the road and rail; calm sky.
+
+### `08-infra-scene-01` (`08-infra-scene-01.png`)
+
+* **Website Section:** 8. Roads & Infrastructure
+* **Narrative Sequence:** Scene 01 — Rehabilitating Existing Federal Roads and Highway Concessions
+* **Manifesto Page Reference:** Manifesto pp. 42, 44 (PDF pp. 42, 45)
+
+
+* **Plain-Language Reading Text:** The manifesto prioritises rehabilitating existing federal roads first, uses transparent build-operate-transfer concessions backed by a joint Highway Trust Fund (federal, state, and private capital), and builds motorway rest areas with fuel, food, clinics, and emergency services.
+
+
+* **Narration Script:** Fixing worn roads that people already use every day gives high return on public money. The NDC proposes prioritizing federal road rehabilitation, using transparent concessions with a Highway Trust Fund, and adding rest areas with clinics, fuel, food, and emergency help.
+
+
+* **Detailed Visual Context:** Foreground shows a repaired highway lane with smooth pavement and travelers; middle ground shows a shaded rest area; background features green hills and sky.
+
+
+* **Interactive Hotspots:** Repaired road surface; vehicles in motion; highway rest area; green hills and sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of a smooth highway with vehicles and a shaded rest area beside green hills.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A smooth highway with vehicles in the foreground, a rest area with trees in the middle ground, and rolling green hills under daylight in the background. Clean mobile framing, no text, no road signs with words, no watermarks.
+* **Animation Prompt:** Gentle tracking motion along the highway; vehicles moving steadily; soft breeze in roadside trees.
+
+### `08-infra-scene-02` (`08-infra-scene-02.png`)
+
+* **Website Section:** 8. Roads & Infrastructure
+* **Narrative Sequence:** Scene 02 — Value-for-Money Audits and Open Competitive Contracting
+* **Manifesto Page Reference:** Manifesto pp. 42, 44, 72 (PDF pp. 42, 45, 72)
+
+
+* **Plain-Language Reading Text:** Highlighting the ~₦15 trillion Lagos-Calabar Coastal Highway awarded without open competitive tender, the manifesto commissions independent value-for-money audits of all major ongoing infrastructure projects (published openly) and makes open competitive bidding mandatory for new contracts.
+
+
+* **Narration Script:** Major public projects deserve transparent pricing and independent checks. The NDC proposes publishing independent value-for-money audits of major ongoing projects—including the Lagos-Calabar Coastal Highway—and requiring open competitive bidding on new contracts.
+
+
+* **Detailed Visual Context:** Foreground shows engineers and auditors reviewing blueprints and site progress on a table; middle ground shows an active infrastructure site; background features hills and daylight.
+
+
+* **Interactive Hotspots:** Rolled plans and site notes; engineers reviewing progress; construction site; hills and sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of engineers reviewing plans in the foreground with an orderly infrastructure project in the middle ground.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Engineers examining plans on a site table in the foreground, structured construction work in the middle ground, and green hills under daylight in the background. Clean mobile framing, no text, no blueprints with readable text, no watermarks.
+* **Animation Prompt:** Gentle camera pan across the table and site; subtle movement of workers in the middle ground; soft daylight.
+
+### `08-infra-scene-03` (`08-infra-scene-03.png`)
+
+* **Website Section:** 8. Roads & Infrastructure
+* **Narrative Sequence:** Scene 03 — National and Regional Railway Corridors
+* **Manifesto Page Reference:** Manifesto pp. 42–43 (PDF pp. 42–43)
+
+
+* **Plain-Language Reading Text:** The manifesto revives rail to move freight and passengers cheaply, links ports to free zones and industrial parks, supports state-built railways under constitutional powers (with federal track-laying and private train operations), and advances Kano-Katsina-Maradi, Kaduna-Kano, the Port Harcourt-Maiduguri Eastern Corridor, and the proposed Lagos-Maiduguri high-speed corridor.
+
+
+* **Narration Script:** Connecting ports, industrial hubs, and regions by rail cuts transport costs for goods and travellers. The NDC proposes linking ports to industrial estates, supporting state rail initiatives, and advancing major corridors across Nigeria.
+
+
+* **Detailed Visual Context:** Foreground shows railway tracks leading toward a modern train; middle ground shows the train along the corridor; background features open countryside and trees.
+
+
+* **Interactive Hotspots:** Rail tracks and ballast; train moving along line; corridor embankment; countryside and sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of railway tracks and a train moving through open countryside under natural daylight.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, refined painterly texture, daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Railway tracks in the foreground, a train traveling along the line in the middle ground, and Nigerian countryside with trees in the background. Mobile-safe framing, no text, no station names or numbers, no watermarks.
+* **Animation Prompt:** Slow push-in along the tracks as the train glides forward; subtle motion of grass and trees beside the line.
+
+### `08-infra-scene-04` (`08-infra-scene-04.png`)
+
+* **Website Section:** 8. Roads & Infrastructure
+* **Narrative Sequence:** Scene 04 — Port Decongestion and 72-Hour Cargo Clearance
+* **Manifesto Page Reference:** Manifesto pp. 42–44 (PDF pp. 42–44)
+
+
+* **Plain-Language Reading Text:** Noting 18–21 days to clear a container at a Nigerian port versus four days in Cotonou, the manifesto targets clearance within 72 hours of berthing by making the National Single Window work, reducing port agencies, running rail to inland dry ports, using other ports more fully, and publishing dwell times monthly.
+
+
+* **Narration Script:** Slow port clearance drives up import and production costs across the country. The NDC targets cargo clearance within seventy-two hours of berthing through a working National Single Window, fewer overlapping port agencies, rail links to dry ports, and monthly dwell-time reporting.
+
+
+* **Detailed Visual Context:** Foreground shows cargo handling and logistics coordination at a quay; middle ground shows vessels and cranes; background features water and port cranes under bright light.
+
+
+* **Interactive Hotspots:** Quay cargo and containers; logistics workers; vessels on water; port cranes and sky.
+* **Accessible Image Description:** Editorial 16:9 scene of port and waterway logistics with cargo handling in the foreground and vessels and cranes behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853 with sky blue water. Cargo handling at a dockside in the foreground, vessels and port cranes in the middle ground, and open water and sky in the background. Clean mobile crop areas, no text, no container markings, no watermarks.
+* **Animation Prompt:** Slow pan across the quay and water; gentle ripple on the water and subtle movement of cranes and workers.
+
+### `08-infra-scene-05` (`08-infra-scene-05.png`)
+
+* **Website Section:** 8. Roads & Infrastructure
+* **Narrative Sequence:** Scene 05 — River Ports, Niger Dredging and Inland Waterways
+* **Manifesto Page Reference:** Manifesto pp. 43–44 (PDF pp. 43–44)
+
+
+* **Plain-Language Reading Text:** The manifesto brings idle river ports at Baro, Onitsha, and Lokoja into regular cargo use with road/rail links and working concessions, completes the port at Idah, builds Benue River ports at Makurdi, Ibi, and Yola, and dredges and maintains the River Niger channel to Baro.
+
+
+* **Narration Script:** Nigeria's major rivers can carry bulk cargo into the interior if channels and river ports are put to work. The NDC proposes dredging the River Niger to Baro, linking Baro, Onitsha, and Lokoja to road and rail, and developing river ports along the Benue.
+
+
+* **Detailed Visual Context:** Foreground shows river cargo barges/boats and dock workers along a calm river port; middle ground shows river channel and port structures; background features trees and daylight.
+
+
+* **Interactive Hotspots:** River boat/barge and dock; port workers; river channel; trees and sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of river cargo activity at a waterway port with calm river water and trees behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and sky blue. River vessels and dockside activity in the foreground, waterway structures in the middle ground, and trees under a bright sky in the background. Mobile-safe framing, no text, no watermarks.
+* **Animation Prompt:** Gentle camera pan along the riverbank; soft water ripples; subtle movement of boats and workers.
+
+### `08-infra-scene-06` (`08-infra-scene-06.png`)
+
+* **Website Section:** 8. Roads & Infrastructure
+* **Narrative Sequence:** Scene 06 — Aviation Regulation, Air Cargo Gateways and Transport Oversight
+* **Manifesto Page Reference:** Manifesto p. 43 (PDF p. 43)
+
+
+* **Plain-Language Reading Text:** The manifesto passes and staffs the long-delayed National Transport Commission as an independent regulator, reviews Bilateral Air Services Agreements for fair reciprocity and domestic aviation competitiveness/safety, and develops new international air gateways linked to cargo terminals for farm produce and manufactured exports.
+
+
+* **Narration Script:** Better air links and clear transport regulation help perishable produce and local goods reach distant markets faster. The NDC proposes staffing the National Transport Commission, ensuring fair aviation reciprocity, and expanding air cargo gateways for farm and industrial exports.
+
+
+* **Detailed Visual Context:** Foreground shows air-cargo pallets/produce containers staged near a modern terminal apron; middle ground shows aircraft and terminal structures; background features open sky and daylight.
+
+
+* **Interactive Hotspots:** Air-cargo containers; airport apron; aircraft and terminal; open sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of cargo handling on an airport apron with terminal buildings and open sky behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, bright daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and sky blue. Cargo containers on an apron in the foreground, terminal and aircraft in the middle ground, and a clear sky in the background. Clean mobile framing, no text, no airline or airport names, no watermarks.
+* **Animation Prompt:** Slow camera glide across the apron; subtle ground movement; clear sky.
+
+### `08-infra-scene-07` (`08-infra-scene-07.png`)
+
+* **Website Section:** 8. Roads & Infrastructure
+* **Narrative Sequence:** Scene 07 — Clean Water, Sanitation and Flood/Environmental Protection
+* **Manifesto Page Reference:** Manifesto pp. 43–44 (PDF pp. 43–44)
+
+
+* **Plain-Language Reading Text:** Working with states, the manifesto completes abandoned water-supply schemes and brings safe water and sanitation to underserved communities—starting where cholera and diarrhoea hit hardest—while using dams for water, irrigation, fish farming, and hydropower and building flood controls.
+
+
+* **Narration Script:** Safe water and flood protection safeguard health and livelihoods in towns and river communities. The NDC proposes completing stalled water schemes, prioritizing high-disease areas, using dams for multiple community needs, and building flood defences.
+
+
+* **Detailed Visual Context:** Foreground shows a clean community water standpipe with residents collecting water into containers; middle ground shows neighborhood paths and facilities; background features trees and daylight.
+
+
+* **Interactive Hotspots:** Community water tap/standpipe; water containers; residents collecting water; neighborhood trees.
+* **Accessible Image Description:** Editorial 16:9 illustration of residents collecting clean water at a community tap with green trees and homes behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, warm painterly texture, daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, Warm Gold #D4A853, and sky blue. A community water standpipe with clean containers in the foreground, residents and pathways in the middle ground, and trees and homes in the background. Framed for mobile cropping, no text, no watermarks.
+* **Animation Prompt:** Gentle stream of clear water filling a container; subtle movement of residents and leaves; bright daylight.
+
+### `08-infra-scene-08` (`08-infra-scene-08.png`)
+
+* **Website Section:** 8. Roads & Infrastructure
+* **Narrative Sequence:** Scene 08 — Affordable Housing, Mortgage Access and Model Towns
+* **Manifesto Page Reference:** Manifesto p. 44 (PDF p. 44)
+
+
+* **Plain-Language Reading Text:** The manifesto reforms the Federal Mortgage Bank, opens access to the National Housing Fund for contributors, partners with private developers and mortgage banks to deliver affordable mass housing and model new towns in every state and the FCT, and publishes annual mortgage figures by state.
+
+
+* **Narration Script:** Workers who contribute to the housing fund should have a real chance at affordable homes. The NDC proposes reforming mortgage access, partnering on affordable housing and model towns across states, and publishing housing progress by state.
+
+
+* **Detailed Visual Context:** Foreground shows a family near a modest, welcoming home with garden greenery; middle ground shows a planned residential street with trees; background features open sky.
+
+
+* **Interactive Hotspots:** Family by home entrance; residential facade and garden; neighborhood street; open sky.
+* **Accessible Image Description:** Editorial 16:9 scene of a family outside a well-kept home in a calm neighborhood with trees and daylight.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A family near a modest, welcoming home in the foreground, neat residential buildings and trees in the middle ground, and a clear sky in the background. Mobile-safe framing, no text, no house numbers or signs, no watermarks.
+* **Animation Prompt:** Slow camera push-in toward the family and home; gentle breeze moving garden plants; soft warm daylight.
+
+### `08-infra-scene-09` (`08-infra-scene-09.png`)
+
+* **Website Section:** 8. Roads & Infrastructure
+* **Narrative Sequence:** Scene 09 — Digital Land Titling for Household and Business Collateral
+* **Manifesto Page Reference:** Manifesto pp. 18, 44 (PDF pp. 18, 44)
+
+
+* **Plain-Language Reading Text:** Across Pillars 2 and 7, the manifesto works with state governments to fund and complete digital land titling and publish the number of titles issued in each state so millions of Nigerians can use land rights as collateral.
+
+
+* **Narration Script:** Clear, verifiable land titles help turn property into security and credit opportunity. The NDC proposes partnering with states on digital land titling, publishing titles issued per state, and enabling secure tenure for families and producers.
+
+
+* **Detailed Visual Context:** Foreground shows a resident and land surveyor/officer reviewing property plot boundaries and digital records outdoors; middle ground shows homes and plots; background features trees and daylight.
+
+
+* **Interactive Hotspots:** Resident and surveyor; plot survey markers; neighborhood homes; trees and sky.
+* **Accessible Image Description:** Editorial 16:9 scene of a resident and surveyor checking property plot boundaries in a daylight neighborhood.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A resident and surveyor checking plot boundaries in the foreground, neighborhood homes and trees in the middle ground, and a clear sky in the background. Clean mobile framing, no text, no watermarks.
+* **Animation Prompt:** Gentle camera pan across the foreground pair; subtle movement of leaves and passersby; soft daylight.
+
+---
+
+## 9. Governance & Technology (10 Illustrations: 1 Cover + 9 Narrative Scenes)
+
+### `09-govtech-cover` (`09-govtech-cover.png`)
+
+* **Website Section:** 9. Governance & Technology
+* **Narrative Sequence:** Cover — Transparent Civic Institutions and Digital Public Access
+* **Manifesto Page Reference:** Manifesto pp. 45–48, 57–61 (PDF pp. 45–49, 57–62)
+
+
+* **Plain-Language Reading Text:** Combining Pillars 8 and 11, the NDC proposes accountable institutions, direct funding for all 774 local councils, credible elections, fibre broadband via Project BRIDGE, 50 online/agent federal services, and open public data so citizens can see how government works.
+
+
+* **Narration Script:** Honest governance and modern digital tools work best together when citizens can see what government does. The NDC combines institutional accountability, local council autonomy, credible elections, broadband expansion, online public services, and open contracting.
+
+
+* **Detailed Visual Context:** Foreground shows citizens using digital tools outside a dignified civic building in daylight; middle ground shows courtyard paths and greenery; background features structured civic architecture and sky.
+
+
+* **Interactive Hotspots:** Citizens with devices; civic building entrance; courtyard trees; bright sky.
+* **Accessible Image Description:** Painterly 4:3 editorial illustration of citizens in a sunlit civic courtyard approaching a public building surrounded by trees.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 4:3 aspect ratio, rich painterly texture, clear daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Citizens walking in a civic courtyard in the foreground, building steps and greenery in the middle ground, and structured civic architecture under a clear sky in the background. Natural proportions, no text, no building inscriptions, no watermarks, no borders.
+* **Animation Prompt:** Slow camera push-in toward the civic entrance; subtle movement of citizens and tree leaves; steady daylight.
+
+### `09-govtech-scene-01` (`09-govtech-scene-01.png`)
+
+* **Website Section:** 9. Governance & Technology
+* **Narrative Sequence:** Scene 01 — Cutting Cost of Governance and Rebuilding Merit Civil Service
+* **Manifesto Page Reference:** Manifesto pp. 46, 69 (PDF pp. 46, 70)
+
+
+* **Plain-Language Reading Text:** On day one, the manifesto cuts pay, allowances, convoys, and foreign travel for the President, Vice-President, and political appointees, publishes the new figures, harmonises public pay with teachers, health workers, and security personnel, and rebuilds a merit-based civil service.
+
+
+* **Narration Script:** Cutting waste starts at the top of government. The NDC proposes reducing political pay, convoys, and foreign travel on day one, publishing the savings, aligning public pay more fairly, and rebuilding a merit-driven civil service.
+
+
+* **Detailed Visual Context:** Foreground shows a modest vehicle and civil servants arriving calmly; middle ground shows an office entrance; background features trees and daylight.
+
+
+* **Interactive Hotspots:** Modest vehicle; civil servants walking; office entrance; trees and daylight.
+* **Accessible Image Description:** Editorial 16:9 illustration of public servants arriving calmly at a civic building with modest transport and green trees.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Public servants walking beside a modest vehicle in the foreground, an office entrance in the middle ground, and trees under daylight in the background. Mobile-safe framing, no text, no license plates or signs, no watermarks.
+* **Animation Prompt:** Gentle camera pan alongside the walkers; subtle movement of leaves and passersby; calm light.
+
+### `09-govtech-scene-02` (`09-govtech-scene-02.png`)
+
+* **Website Section:** 9. Governance & Technology
+* **Narrative Sequence:** Scene 02 — Independent Auditing, Special Counsel, Whistleblowers and Asset Recovery
+* **Manifesto Page Reference:** Manifesto pp. 46–47, 58 (PDF pp. 46–48, 58)
+
+
+* **Plain-Language Reading Text:** The manifesto enacts the Federal Audit Service Bill for Auditor-General independence, seeks constitutional amendments separating Attorney-General from Minister of Justice and creating an independent Office of Special Counsel, enacts a Whistleblower Protection Act, publishes asset declarations, and channels recovered assets to schools, clinics, and youth innovation.
+
+
+* **Narration Script:** Independent checks keep power accountable regardless of who holds office. The NDC proposes enacting federal audit independence, creating a shielded Special Counsel, protecting whistleblowers by law, publishing asset declarations, and directing recovered funds to schools, clinics, and young founders.
+
+
+* **Detailed Visual Context:** Foreground shows bound audit ledgers and legal volumes on a table; middle ground shows a quiet formal chamber; background features stone/wood architecture and daylight.
+
+
+* **Interactive Hotspots:** Audit ledgers and books; chamber seating; architectural pillars; natural daylight.
+* **Accessible Image Description:** Editorial 16:9 illustration of audit books and files on a table inside a formal, well-lit accountability chamber.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, refined painterly texture, calm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Bound audit ledgers and reference books on a table in the foreground, a quiet formal chamber in the middle ground, and dignified architectural columns in the background. Mobile-safe framing, no text, no book titles, no watermarks.
+* **Animation Prompt:** Slow camera zoom onto the ledgers; subtle light shift across the chamber; calm atmosphere.
+
+### `09-govtech-scene-03` (`09-govtech-scene-03.png`)
+
+* **Website Section:** 9. Governance & Technology
+* **Narrative Sequence:** Scene 03 — Local Council Autonomy, Federalism and Ward Committees
+* **Manifesto Page Reference:** Manifesto pp. 46–48 (PDF pp. 46–49)
+
+
+* **Plain-Language Reading Text:** Highlighting that no local council received direct Federation Account payments in NULGE's September 2026 report despite the July 2024 Supreme Court ruling, the manifesto enforces direct funding for all 774 councils, reviews legislative lists with states, pursues consensus restructuring, and sets up ward development committees across all 8,809 wards.
+
+
+* **Narration Script:** Local councils are closest to citizens, yet their funds have been held back. The NDC proposes enforcing direct payments to all seven hundred and seventy-four local councils, reviewing powers with states, and forming ward committees across all wards to track projects.
+
+
+* **Detailed Visual Context:** Foreground shows diverse ward committee members discussing a local project; middle ground shows community structures; background features trees and open sky.
+
+
+* **Interactive Hotspots:** Ward committee members; local project site; community structures; open sky.
+* **Accessible Image Description:** Editorial 16:9 scene of local ward committee members meeting outdoors near a community project site.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A diverse group of local residents and committee members conferring in the foreground, community structures in the middle ground, and trees under daylight in the background. Framed for mobile cropping, no text, no watermarks.
+* **Animation Prompt:** Gentle camera pan across the group; natural gestures and expressions; soft wind moving nearby leaves.
+
+### `09-govtech-scene-04` (`09-govtech-scene-04.png`)
+
+* **Website Section:** 9. Governance & Technology
+* **Narrative Sequence:** Scene 04 — Credible Elections, Mandatory Electronic Transmission and Diaspora Voting
+* **Manifesto Page Reference:** Manifesto pp. 7, 47–48, 60–61 (PDF pp. 7, 47–49, 60–62)
+
+
+* **Plain-Language Reading Text:** To close the "communication failure" override loophole in the Electoral Act 2026, the manifesto makes electronic result transmission genuinely mandatory with satellite backup and logged/certified exceptions, puts real-time public viewing in law, seeks independent INEC appointment reforms, creates an Electoral Offences Commission, requires petitions before swearing-in, and enables diaspora voting by 2031.
+
+
+* **Narration Script:** Confidence in democracy depends on rules that cannot be bypassed on election day. The NDC proposes closing the manual-override loophole by making electronic result transmission mandatory, establishing an Electoral Offences Commission, resolving petitions before swearing-in, and extending voting to Nigerians abroad by two thousand thirty-one.
+
+
+* **Detailed Visual Context:** Foreground shows citizens queuing calmly at a bright polling station; middle ground shows polling stations and officials; background features trees and buildings.
+
+
+* **Interactive Hotspots:** Voters in orderly line; polling canopy and tables; officials; neighborhood trees.
+* **Accessible Image Description:** Editorial 16:9 illustration of Nigerian citizens waiting calmly and orderly at a daytime polling location surrounded by trees.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, crisp morning light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Citizens standing calmly in an orderly line in the foreground, shaded polling stations in the middle ground, and trees and buildings in the background. Clean mobile framing, no text, no banners or ballot text, no watermarks.
+* **Animation Prompt:** Slow camera glide along the orderly queue; subtle movement of people and tree leaves; bright morning light.
+
+### `09-govtech-scene-05` (`09-govtech-scene-05.png`)
+
+* **Website Section:** 9. Governance & Technology
+* **Narrative Sequence:** Scene 05 — Open Data, NOCOPO E-Procurement and Press/Speech Freedoms
+* **Manifesto Page Reference:** Manifesto pp. 46–48, 59–61 (PDF pp. 46–48, 59–62)
+
+
+* **Plain-Language Reading Text:** The manifesto publishes FEC decisions weekly and budgets, contracts, and payments as open machine-readable data, makes full NOCOPO contract publication a legal duty from late 2027 (100% above-threshold procurement by May 2029), protects press freedom and social media without bans, and obeys court orders.
+
+
+* **Narration Script:** Citizens and journalists should be able to follow public decisions and contracts in the open. The NDC proposes weekly cabinet disclosures, legally binding full contract publication, respect for court orders, and protection for press and online expression without platform bans.
+
+
+* **Detailed Visual Context:** Foreground shows a citizen or journalist reading public records on a screen and printed guide; middle ground shows readers in a bright hall; background features windows and shelves.
+
+
+* **Interactive Hotspots:** Reader with tablet and guide; reading tables; sunlit shelves; calm interior.
+* **Accessible Image Description:** Editorial 16:9 scene of a citizen reading public information in a bright library space with other readers in the background.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A citizen reading a tablet and printed pages at a table in the foreground, other readers in the middle ground, and bookshelves with daylight in the background. Mobile-safe crop zones, no text, no readable words, no watermarks.
+* **Animation Prompt:** Gentle camera push-in toward the reader; subtle movement of readers in the middle ground; soft light.
+
+### `09-govtech-scene-06` (`09-govtech-scene-06.png`)
+
+* **Website Section:** 9. Governance & Technology
+* **Narrative Sequence:** Scene 06 — Project BRIDGE Broadband and Affordable Data Access
+* **Manifesto Page Reference:** Manifesto pp. 43, 58–61 (PDF pp. 43, 58–62)
+
+
+* **Plain-Language Reading Text:** Highlighting that actual internet usage is about 45% despite higher subscription numbers, the manifesto fast-tracks Project BRIDGE to bring fibre broadband to every state capital, tertiary institution, and major town (and connects schools, clinics, and council offices), cuts operator cost barriers, keeps off the 5% telecom excise, and targets a basic data basket at 5% of income for the poorest 40%.
+
+
+* **Narration Script:** Reliable, affordable internet is essential for learning, work, and modern services. The NDC proposes advancing Project BRIDGE fibre broadband to state capitals, campuses, towns, schools, and clinics, cutting operator cost barriers without new call or data taxes, and bringing basic data costs down gradually.
+
+
+* **Detailed Visual Context:** Foreground shows a network engineer inspecting connectivity gear along a clean street; middle ground shows town activity and infrastructure; background features trees and daylight.
+
+
+* **Interactive Hotspots:** Network technician and gear; street connectivity node; town street; daylight and trees.
+* **Accessible Image Description:** Editorial 16:9 illustration of a network technician servicing connectivity hardware along a sunlit Nigerian street.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A technician inspecting network equipment in the foreground, a clean street with people in the middle ground, and trees and buildings in the background. Mobile-safe framing, no text, no logos or labels, no watermarks.
+* **Animation Prompt:** Slow camera pan toward the technician; subtle movement of street passersby; soft daylight.
+
+### `09-govtech-scene-07` (`09-govtech-scene-07.png`)
+
+* **Website Section:** 9. Governance & Technology
+* **Narrative Sequence:** Scene 07 — 50 Digital Public Services, Local Cloud Hosting and Data Protection
+* **Manifesto Page Reference:** Manifesto pp. 59–61 (PDF pp. 59–62)
+
+
+* **Plain-Language Reading Text:** The manifesto makes the 50 most-used federal services completable online or via accredited local agents, links agencies under the Nigeria Data Protection Act with citizen visibility and independent review, runs a 100-day review of government IT spending, moves agencies onto cloud services in Nigerian data centres, and pays verified transfers into NIN-verified accounts.
+
+
+* **Narration Script:** Digital public services should save time while protecting personal data. The NDC proposes putting fifty top federal services online or through local agents, hosting government cloud services in Nigerian data centres, and linking systems safely under the Nigeria Data Protection Act.
+
+
+* **Detailed Visual Context:** Foreground shows a citizen and local service agent using a digital device; middle ground shows a calm service desk; background features bright daylight.
+
+
+* **Interactive Hotspots:** Digital device; citizen and local agent; service desk; bright window.
+* **Accessible Image Description:** Editorial 16:9 scene of a citizen using a digital service with a local agent in a bright, orderly setting.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A citizen and local service agent at a counter with a tablet in the foreground, other visitors in the middle ground, and bright windows in the background. Clean mobile crop margins, no text, no watermarks.
+* **Animation Prompt:** Gentle camera zoom toward the tablet and counter; subtle gestures; calm daylight.
+
+### `09-govtech-scene-08` (`09-govtech-scene-08.png`)
+
+* **Website Section:** 9. Governance & Technology
+* **Narrative Sequence:** Scene 08 — Tech Entrepreneurship, Startup Act Portal and Digital Skills
+* **Manifesto Page Reference:** Manifesto pp. 58–61 (PDF pp. 58–62)
+
+
+* **Plain-Language Reading Text:** The manifesto creates a predictable, light-touch startup environment, turns the Startup Act portal into a fast one-stop shop for registration and incentives, coordinates investor entry, funds digital skills training aiming for at least 60% in work or self-employment 12 months later, and finances digital commitments mainly from existing committed/earmarked funds without new consumer taxes.
+
+
+* **Narration Script:** Young Nigerians are already building digital products and services. The NDC proposes a predictable startup regime, a faster Startup Act portal, publicly funded digital skills training tied to job outcomes, and funding digital plans from existing earmarked sources rather than new consumer taxes.
+
+
+* **Detailed Visual Context:** Foreground shows young founders and learners collaborating with laptops and notes in a sunlit space; middle ground shows teammates working together; background features studio daylight.
+
+
+* **Interactive Hotspots:** Founders/learners and laptops; notes and desk; teammates; bright studio.
+* **Accessible Image Description:** Editorial 16:9 illustration of young Nigerian technologists collaborating around laptops in a bright workspace.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, vibrant yet refined painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Young Nigerian tech workers and students using laptops in the foreground, colleagues collaborating in the middle ground, and a bright workspace with plants in the background. Natural proportions, no text, no screen text or logos, no watermarks, no borders.
+* **Animation Prompt:** Gentle camera push-in toward the laptops and creators; subtle typing and hand gestures; bright daylight.
+
+### `09-govtech-scene-09` (`09-govtech-scene-09.png`)
+
+* **Website Section:** 9. Governance & Technology
+* **Narrative Sequence:** Scene 09 — Nigerian AI Capability, Science Council and Creative Industries
+* **Manifesto Page Reference:** Manifesto pp. 9, 59–61 (PDF pp. 9, 59–62)
+
+
+* **Plain-Language Reading Text:** The manifesto scales up and funds the Nigerian-language AI model launched in 2025 with shared public computing and open datasets, sets a public AI risk register and cybersecurity standards, chairs a quarterly science and technology council, moves R&D toward 0.5% of GDP, and enforces copyright and export support for Nollywood, music, and fashion.
+
+
+* **Narration Script:** Nigeria can shape technology and creative exports rather than only renting tools or losing value to piracy. The NDC proposes scaling Nigerian-language AI and shared computing, setting AI and cybersecurity safeguards, chairing a science and technology council, and backing film, music, and fashion creators.
+
+
+* **Detailed Visual Context:** Foreground shows researchers and creative technologists working across computing and creative production tools; middle ground shows collaborative teams; background features bright studio space.
+
+
+* **Interactive Hotspots:** Workstations and creative gear; researchers/creators; collaborative room; bright daylight.
+* **Accessible Image Description:** Editorial 16:9 scene of researchers and creators collaborating with digital and creative tools in a bright studio.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Researchers and creative technologists collaborating at workstations in the foreground, teammates in the middle ground, and a bright studio in the background. Mobile-safe framing, no text, no watermarks.
+* **Animation Prompt:** Gentle camera glide across the workstations; subtle movement of hands and colleagues; bright light.
+
+---
+
+## Retained Supporting Content (11 Illustrations: General, Economic Guardrails, Record & Covenant)
+
+### `99-support-01` (`99-support-01.png`)
+
+* **Website Section:** Supporting Content — Introduction to the Manifesto
+* **Narrative Sequence:** Supporting 01 — Introduction to the Manifesto
+* **Manifesto Page Reference:** Manifesto pp. 1–3, 10 (PDF pp. 1–3, 10)
+
+
+* **Plain-Language Reading Text:** Peter Obi and Rabiu Musa Kwankwaso introduce a shared single four-year NDC ticket for 2027–2031—with Obi serving one term as President and Kwankwaso as Vice-President—asking citizens to test their plan against past public-money records and measurable outcomes.
+
+
+* **Narration Script:** Two former governors who ran separately in two thousand twenty-three present a shared one-term ticket for two thousand twenty-seven to two thousand thirty-one. They ask Nigerians to judge their plan by public-money track records and verifiable results.
+
+
+* **Detailed Visual Context:** Foreground shows an open bound publication on a wooden table in a calm sunlit study; middle ground shows study chairs; background features bookshelves and warm daylight.
+
+
+* **Interactive Hotspots:** Open publication pages; reading table; study chairs; sunlit window.
+* **Accessible Image Description:** Editorial 16:9 illustration of an open publication on a table in a warm, sunlit study with shelves behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, warm light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. An open bound book on a wooden table in the foreground, calm study seating in the middle ground, and bookshelves with daylight in the background. Clean mobile framing, no text, no readable words on pages, no watermarks.
+* **Animation Prompt:** Gentle camera push-in toward the open pages; soft daylight moving across the table; subtle breeze outside.
+
+### `99-support-02` (`99-support-02.png`)
+
+* **Website Section:** Supporting Content — State of the Nation (September 2026)
+* **Narrative Sequence:** Supporting 02 — State of the Nation
+* **Manifesto Page Reference:** Manifesto pp. 4–7 (PDF pp. 4–7)
+
+
+* **Plain-Language Reading Text:** Reviewing conditions as of September 2026, the manifesto contrasts headline GDP and rebased inflation numbers with lived household pressures: about 63% (140 million) in poverty, 19.57% food inflation, 34.7 million facing acute food insecurity, high debt/interest pressure, insecurity, power shortfalls, and Electoral Act loopholes.
+
+
+* **Narration Script:** Headline statistics do not tell the whole story of daily life. The manifesto's September two thousand twenty-six review compares official figures with household realities—poverty, food inflation, food insecurity, debt interest, insecurity, power shortfalls, and voting rules—to explain why change is proposed.
+
+
+* **Detailed Visual Context:** Foreground shows a citizen standing by a window looking out over a quiet street at dusk with contrast between warm indoor light and dim street lighting; middle ground shows homes; background features evening sky.
+
+
+* **Interactive Hotspots:** Citizen at window; indoor lamp/table; street outside; evening sky.
+* **Accessible Image Description:** Editorial 16:9 scene of a citizen looking thoughtfully from a window toward a street at dusk.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, expressive painterly texture, dusk contrast, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A person standing near a window in the foreground looking out at a quiet street in the middle ground under twilight sky in the background. Mobile-safe framing, no text, no charts or numbers, no watermarks.
+* **Animation Prompt:** Slow camera zoom toward the window; subtle light glow inside and outside; calm dusk atmosphere.
+
+### `99-support-03` (`99-support-03.png`)
+
+* **Website Section:** Supporting Content — Ten Convictions and 51 Priority Sectors
+* **Narrative Sequence:** Supporting 03 — Principles and Policy Priorities
+* **Manifesto Page Reference:** Manifesto pp. 8–10 (PDF pp. 8–10)
+
+
+* **Plain-Language Reading Text:** Ten convictions shape the manifesto: security and welfare first, markets supported by public foundations, making what Nigeria uses, shared prosperity, national unity, public-office integrity, strong standing abroad, talent, digital growth, and the blue economy across 12 pillars and 51 priority sectors, with a stated target to exceed 10% annual GDP growth.
+
+
+* **Narration Script:** Ten core convictions guide the NDC's proposals across twelve pillars and fifty-one priority sectors—from security, welfare, and local production to shared prosperity, unity, honest office, talent, digital work, and marine resources.
+
+
+* **Detailed Visual Context:** Foreground shows structured blocks and planning tools on a worktable; middle ground shows a calm planning studio; background features bright windows and greenery.
+
+
+* **Interactive Hotspots:** Structured blocks on table; drafting tools; studio table; sunlit greenery.
+* **Accessible Image Description:** Editorial 16:9 illustration of structured blocks and planning tools on a table in a bright workspace.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Well-proportioned blocks and planning tools arranged on a table in the foreground, a calm workspace in the middle ground, and bright windows with greenery in the background. Clean mobile framing, no text, no numbers or labels, no watermarks.
+* **Animation Prompt:** Gentle camera pan across the blocks and tools; soft daylight shift; calm studio ambiance.
+
+### `99-support-04` (`99-support-04.png`)
+
+* **Website Section:** Supporting Content — How We Will Pay for It: Ten Financing Sources
+* **Narrative Sequence:** Supporting 04 — Sources of Government Revenue
+* **Manifesto Page Reference:** Manifesto pp. 65–68 (PDF pp. 65–68)
+
+
+* **Plain-Language Reading Text:** Rather than raising tax rates on households first, the manifesto lists ten financing channels: curbing waste and theft (zero tolerance to corruption), PPPs, production investment, MOFI asset optimisation, diaspora and pension funds, NSIA/climate finance, widening the tax base, capital-market expansion, exports, and economic tree planting.
+
+
+* **Narration Script:** A credible plan explains how commitments are funded without squeezing struggling households first. The NDC highlights ten financing sources—including curbing waste and oil theft, public-private partnerships, asset optimisation, broader tax compliance, exports, and economic trees.
+
+
+* **Detailed Visual Context:** Foreground shows diverse workers, traders, and producers in active enterprise; middle ground shows enterprise activity; background features civic buildings and daylight.
+
+
+* **Interactive Hotspots:** Productive workers and traders; enterprise hub; civic building; daylight sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of productive workers and enterprise activity feeding into public development in clear daylight.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Workers, traders, and producers in active enterprise in the foreground, structured economic activity in the middle ground, and civic buildings with trees in the background. Mobile-safe framing, no text, no currency signs or charts, no watermarks.
+* **Animation Prompt:** Slow camera glide across the productive scene; subtle movement of workers; steady daylight.
+
+### `99-support-05` (`99-support-05.png`)
+
+* **Website Section:** Supporting Content — How We Will Pay for It: Expenditure Allocation
+* **Narrative Sequence:** Supporting 05 — Proposed Allocation of Public Expenditure
+* **Manifesto Page Reference:** Manifesto pp. 68–71 (PDF pp. 68–72)
+
+
+* **Plain-Language Reading Text:** The manifesto channels savings from discretionary Service-Wide Votes, capped tax waivers, perk cuts, and a wider tax base into protected priorities—health toward 10% in year one and 15% by 2031, education toward 12%–15%, policing, school meals, classrooms, insurance for the poor, and energy coupons—while targeting a deficit within 3% of GDP and interest below 35% of federal revenue.
+
+
+* **Narration Script:** Budgets reflect priorities. The NDC proposes shifting money from wasteful spending and leakages into health, education, security, school meals, classrooms, health insurance for the poor, and energy relief—while bringing deficits and debt-interest shares back under control.
+
+
+* **Detailed Visual Context:** Foreground shows a planning table connected visually to learning, healthcare, and community scenes in the middle ground; background features trees and daylight.
+
+
+* **Interactive Hotspots:** Allocation table; school/learning scene; health/care scene; community paths.
+* **Accessible Image Description:** Editorial 16:9 illustration showing public resources directed toward education, health, and community life under natural light.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A planning table in the foreground connected visually to learning, healthcare, and community scenes in the middle ground, with trees and daylight in the background. Clean mobile crop margins, no text, no percentages or labels, no watermarks.
+* **Animation Prompt:** Gentle camera push-in and pan toward the middle-ground scenes; subtle movement of people; warm daylight.
+
+### `99-support-06` (`99-support-06.png`)
+
+* **Website Section:** Supporting Content — How We Will Pay for It: Fiscal Rules and Shock Plans
+* **Narrative Sequence:** Supporting 06 — Funding Assumptions and Economic Risks
+* **Manifesto Page Reference:** Manifesto pp. 68–71 (PDF pp. 68–72)
+
+
+* **Plain-Language Reading Text:** The manifesto sets fiscal rules—no borrowing for consumption once recurrent spending is met by 2029, cautious oil assumptions with a stabilisation fund, a 1% contingency reserve, paying states on verified results, and fallback actions if oil falls to $50/barrel, tax revenue comes in 10% below plan, or rates/exchange rates shift sharply—without cutting protection for the poorest.
+
+
+* **Narration Script:** Economic assumptions can be tested by global shocks. The NDC sets fiscal rules—cautious oil budgeting, a stabilisation fund, a contingency reserve, paying states for results, and pre-set adjustments if revenues dip or markets swing—while keeping the poorest last for cuts.
+
+
+* **Detailed Visual Context:** Foreground shows a stone shelter wall and compass/vane motif beside calm terrain in the middle ground and shifting clouds in the background.
+
+
+* **Interactive Hotspots:** Compass/vane motif; stone shelter wall; calm middle ground; shifting clouds and sky.
+* **Accessible Image Description:** Editorial 16:9 illustration symbolizing economic shock resilience with a steady structure in the foreground and shifting clouds in the distance.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural lighting, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A sturdy stone wall and compass-like motif in the foreground, calm terrain in the middle ground, and soft clouds over a horizon in the background. Mobile-safe framing, no text, no numbers or labels, no watermarks.
+* **Animation Prompt:** Clouds drifting gently across the sky while the foreground and middle ground remain steady; slow camera push-in.
+
+### `99-support-07` (`99-support-07.png`)
+
+* **Website Section:** Supporting Content — The First 100 Days (29 May – Early September 2027)
+* **Narrative Sequence:** Supporting 07 — First 100 Days
+* **Manifesto Page Reference:** Manifesto pp. 72–73 (PDF pp. 72–74)
+
+
+* **Plain-Language Reading Text:** Starting 29 May 2027 through early September 2027, the manifesto lists 16 actions across day one, the first month, and day 100—including cutting political perks, declaring food and manufacturing emergencies, weekly security meetings, power and waste teams, open bidding, refinery concessions, reform bills, rapid-response units, and social-register verification.
+
+
+* **Narration Script:** The first hundred days set the direction from twenty-nine May two thousand twenty-seven. The NDC lists sixteen actions across day one, the first month, and day one hundred—cutting perks, launching delivery units, starting audits and legislative reforms, and reporting publicly at day one hundred.
+
+
+* **Detailed Visual Context:** Foreground shows early-action files and a desk planner at sunrise; middle ground shows teams working across a bright office; background features morning light and trees.
+
+
+* **Interactive Hotspots:** Planner and files; sunrise desk; active team in middle ground; morning light and trees.
+* **Accessible Image Description:** Editorial 16:9 scene of an early-action planner and files on a desk at sunrise with teams working in the background.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, warm sunrise light, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Planning folders and a desk lamp/planner in the foreground, team members actively working in the middle ground, and morning light with trees in the background. Clean mobile framing, no text, no dates or numbers, no watermarks.
+* **Animation Prompt:** Sunrise light brightening steadily across the desk; gentle camera push-in toward the workspace; subtle movement in the middle ground.
+
+### `99-support-08` (`99-support-08.png`)
+
+* **Website Section:** Supporting Content — Four-Year Implementation Timeline (2027–2031)
+* **Narrative Sequence:** Supporting 08 — Four-Year Implementation Timeline
+* **Manifesto Page Reference:** Manifesto pp. 3, 10, 18, 22, 60–61, 72–74 (PDF pp. 3, 10, 18, 22, 60–62, 72–74)
+
+
+* **Plain-Language Reading Text:** Across the single four-year term from 29 May 2027 to 2031, the manifesto sequences early 100-day steps, mid-term checkpoints around 2029 (such as covering recurrent spending with revenue, halving lean-season hunger and out-of-school children, and 100% above-threshold NOCOPO procurement), and end-of-term targets by 2031.
+
+
+* **Narration Script:** A four-year term unfolds in phases—early steps in the first hundred days, mid-term checkpoints around two thousand twenty-nine, and end-of-term goals by two thousand thirty-one, with regular public updates along the way.
+
+
+* **Detailed Visual Context:** Foreground shows a stepping path leading through green terrain; middle ground shows progressive community and infrastructure work; background features a bright horizon.
+
+
+* **Interactive Hotspots:** Stepping path in foreground; mid-way milestone area; distant horizon work; daylight sky.
+* **Accessible Image Description:** Editorial 16:9 illustration of a winding path through a bright landscape showing progressive stages from foreground to horizon.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A clear stepping path in the foreground leading through green terrain and active community scenes in the middle ground toward a bright horizon in the background. Mobile-safe crop zones, no text, no years or numbers, no watermarks.
+* **Animation Prompt:** Smooth forward camera glide along the path; subtle movement in the middle ground; soft daylight.
+
+### `99-support-09` (`99-support-09.png`)
+
+* **Website Section:** Supporting Content — The 2031 Scorecard
+* **Narrative Sequence:** Supporting 09 — The 2031 Scorecard
+* **Manifesto Page Reference:** Manifesto p. 74 (PDF p. 74)
+
+
+* **Plain-Language Reading Text:** Page 74 sets twelve headline results to be judged on in 2031—tracked quarterly—spanning abductions and displacement, food inflation and hunger, irrigation, inflation and debt interest, manufacturing and exports, power and grid stability, domestic fuel refining, out-of-school children, maternal mortality, health/education budgets, mandatory electronic results and local council funding, and poverty reduction.
+
+
+* **Narration Script:** By two thousand thirty-one, citizens can check twelve headline results published quarterly—covering safety, food, stability, jobs, power, fuel, schooling, health, governance, and poverty reduction.
+
+
+* **Detailed Visual Context:** Foreground shows a citizen holding a review board and pencil; middle ground shows community members; background features trees and daylight.
+
+
+* **Interactive Hotspots:** Review board and pencil; citizen checking items; community members; bright background.
+* **Accessible Image Description:** Editorial 16:9 scene of a citizen holding a review board with a pencil in daylight with community members in the background.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly brushwork, natural daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. A citizen holding a blank checklist board and pencil in the foreground, community members in the middle ground, and trees under daylight in the background. Clean mobile framing, no text, no checklist words or numbers, no watermarks.
+* **Animation Prompt:** Gentle camera push-in toward the citizen and board; subtle movement in the background; steady daylight.
+
+### `99-support-10` (`99-support-10.png`)
+
+* **Website Section:** Supporting Content — Historical Governance Records (Anambra & Kano)
+* **Narrative Sequence:** Supporting 10 — Historical Governance Records
+* **Manifesto Page Reference:** Manifesto pp. 3, 75–76 (PDF pp. 3, 75–77)
+
+
+* **Plain-Language Reading Text:** The manifesto cites past state records—Peter Obi's 2006–2014 governance in Anambra (handover balances and investments, low external debt, school/health/enterprise steps) and Rabiu Musa Kwankwaso's 1999–2003 and 2011–2015 governance in Kano (capital budget shift, TSA/e-payments, school meals/enrolment, scholarships, and skills institutes)—inviting voters to compare records.
+
+
+* **Narration Script:** Past records in public office give citizens concrete evidence to examine. The manifesto points to governance records in Anambra and Kano across finances, schools, health, skills, and transparency so voters can compare for themselves.
+
+
+* **Detailed Visual Context:** Foreground shows two neat sets of bound records side by side on a table; middle ground shows a calm archive/office; background features soft daylight.
+
+
+* **Interactive Hotspots:** Paired record folders; table surface; civic shelves; warm light.
+* **Accessible Image Description:** Editorial 16:9 illustration of two sets of public-record folders resting side by side on a table in soft daylight.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, painterly texture, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Two neat sets of bound records side by side on a table in the foreground, a calm archive/office in the middle ground, and soft daylight in the background. Mobile-safe framing, no text, no readable labels or dates, no watermarks.
+* **Animation Prompt:** Slow camera pan across the two sets of records; soft light shift; calm atmosphere.
+
+### `99-support-11` (`99-support-11.png`)
+
+* **Website Section:** Supporting Content — Public Commitments and Covenant (16 January 2027)
+* **Narrative Sequence:** Supporting 11 — Public Commitments and Accountability
+* **Manifesto Page Reference:** Manifesto pp. 77–79 (PDF pp. 77–80)
+
+
+* **Plain-Language Reading Text:** Concluding with its covenant ahead of the 16 January 2027 election, the manifesto pledges integrity, humility, defending democracy and unity, justice, putting national interest first, serving one term and handing over peacefully, and testing every policy by whether it improves Nigerians' lives, dignity, and productive capacity.
+
+
+* **Narration Script:** A manifesto is a public test of trust. The NDC concludes with a covenant pledging integrity, respect for democracy and unity, a single term with peaceful handover, and judging every policy by whether it improves Nigerians' lives, dignity, and productive capacity.
+
+
+* **Detailed Visual Context:** Foreground shows citizens standing together in quiet resolve in warm light; middle ground shows a broader community assembly; background features a bright horizon.
+
+
+* **Interactive Hotspots:** Citizens standing together; shared pledge/gesture; community gathering; bright horizon.
+* **Accessible Image Description:** Editorial 16:9 illustration of Nigerian citizens standing together in warm light with a broader community and bright horizon behind.
+* **Image-Generation Prompt:** Contemporary African editorial illustration in 16:9 aspect ratio, rich painterly brushwork, warm daylight, Deep Forest Green #143D30, Soft Sage #B9D9AE, Warm Ivory #F8F7F2, Deep Ink #19221E, and Warm Gold #D4A853. Citizens standing together in quiet resolve in the foreground, a community gathering in the middle ground, and a bright horizon under a clear sky in the background. Clean mobile framing, no text, no slogans or banners, no watermarks.
+* **Animation Prompt:** Slow camera push-in toward the foreground figures; gentle movement in the community behind; warm, steady daylight.
+
+---
+
+# Appendix — later wording supplied in the conversation
+
+The following is the subsequent Gemini wording provided by the user. It is reproduced as supplied, not independently verified. Later simplified wording for the other generated batches was not shared in full, so the original records above remain the available reference for them.
+
+## Jobs & Business — later wording (exact asset filename not confirmed)
+Reading Text: Steady work and thriving small businesses help families plan for the future. The manifesto proposes practical support—easier access to affordable loans, hands-on skills training, local food and goods processing, fairer taxes for small shops, and steadier power for workshops. These are proposals rather than guaranteed results.
+Narration Script: When people can find good work or grow a small business, whole communities benefit. The NDC sets out ideas like lower-cost loans, practical skills training, processing more local farm goods at home, lighter tax rules for small traders, and more reliable power—framed as proposals to build on rather than promises of instant change.
+
+## Education — later wording
+
+### 05-education-cover.png — Nigerian School Environment
+Original Manifesto Page Reference: Manifesto pp. 37–40 (PDF pp. 37–41)
+Reading Text: Good schooling helps children build a strong future. The manifesto proposes helping far more children get into class, building more classrooms, supporting teachers, and raising federal education funding to at least 12% by 2031. These are plans to be worked toward, not guaranteed results.
+Narration Script: When children have good schools and caring teachers, they get a fairer shot at life. The NDC proposes bringing almost all out-of-school children into school by two thousand thirty-one, adding classrooms, backing teachers, and lifting federal education funding to at least twelve percent—as proposals to test against real progress.
+
+### 05-education-scene-01.png — Free Basic Education, Almajiri Learning and School Meals
+Original Manifesto Page Reference: Manifesto pp. 38–40 (PDF pp. 38–41)
+Reading Text: Hidden school costs and an empty stomach make it hard for children to learn. The manifesto proposes enforcing nine years of free, compulsory basic schooling without hidden fees, supporting girls' education, bringing Almajiri learning into formal school subjects, and giving every public primary pupil a daily school meal with states. These are proposals rather than guaranteed outcomes.
+Narration Script: Children cannot focus when they are hungry or kept out by extra charges. The NDC proposes enforcing nine years of free basic schooling, helping girls stay in school, weaving Almajiri education into formal lessons, and offering a daily meal to every public primary pupil together with states—as proposals rather than promises.
+
+### 05-education-scene-02.png — Out-of-School Children and Focused Northern Education
+Original Manifesto Page Reference: Manifesto pp. 38, 40 (PDF pp. 38, 41)
+Reading Text: Millions of children are currently out of school, and money meant for education has sometimes been shifted elsewhere. The manifesto proposes appointing a Minister of State for Northern Education with a real budget, protecting funds meant for children, and aiming to cut out-of-school numbers by half by 2029. These are proposals, not guaranteed results.
+Narration Script: Getting millions of children back into classrooms takes dedicated leadership and money that actually stays with children. The NDC proposes a Minister of State for Northern Education with a real budget, ring-fencing funds for kids, and aiming to halve out-of-school numbers by two thousand twenty-nine—as proposals to track.
+
+### 05-education-scene-03.png — Classrooms, Teachers, Rural Support and Free Public Exam Fees
+Original Manifesto Page Reference: Manifesto pp. 38–40 (PDF pp. 38–41)
+Reading Text: Crowded rooms, overstretched teachers, and exam fees hold back learners. The manifesto proposes building around half a million classrooms over the four-year term, hiring and training teachers fairly, adding extra support for rural and science/math teachers, using solar power and safer school grounds, and making WAEC, NECO, and JAMB free for public-school students. These are proposals rather than guaranteed results.
+Narration Script: Good teaching needs decent classrooms, fair pay, and exam access that does not lock out poorer families. The NDC proposes roughly half a million classrooms over four years, extra help for rural and STEM teachers, solar power and school safety, and free WAEC, NECO, and JAMB fees for public-school students—as proposals to work toward.
+
+### 05-education-scene-04.png — Practical Skills, Curriculum Reform and Vocational Training
+Original Manifesto Page Reference: Manifesto pp. 14, 39 (PDF pp. 14, 39)
+Reading Text: Schooling should teach reading, math, digital skills, practical trades, good values, history, and leadership. The manifesto proposes updating school subjects, reviving unity schools, linking tax breaks for non-profit schools to scholarships for children from low-income families, and treating hands-on trade and technical training as equal in respect to university degrees. These are proposals, not guaranteed results.
+Narration Script: Not every young person wants the same path after secondary school, and hands-on skills deserve real respect. The NDC proposes updating lessons for practical and digital skills, reviving unity schools, tying non-profit school tax relief to scholarships, and giving trade and technical training equal standing with degrees—as proposals rather than guarantees.
+
+### 05-education-scene-05.png — Universities, Polytechnics, Steady Calendars and Student Loans
+Original Manifesto Page Reference: Manifesto pp. 29, 39–40 (PDF pp. 29, 39–41)
+Reading Text: Frequent strikes and slow funding disrupt higher education. The manifesto proposes upgrading existing universities, polytechnics, and colleges first, supporting research universities across regions, honouring the January 2026 staff-union agreement to stop strikes, making student loans arrive on time with repayments tied to future income (including for polytechnic and vocational students), and opening a competitive TETFund option for private universities without cutting public schools' share. These are proposals, not guaranteed outcomes.
+Narration Script: Students and lecturers need steady school terms and dependable support. The NDC proposes fixing existing campuses first, backing regional research universities, keeping staff agreements to prevent strikes, making student loans timely with income-based repayment including for polytechnic and vocational learners, and opening a competitive TETFund window for private universities without cutting public shares—as proposals to build on.
+
+### 05-education-scene-06.png — Keeping Girls and Vulnerable Children in School
+Original Manifesto Page Reference: Manifesto pp. 38–40 (PDF pp. 38–41)
+Reading Text: Poverty, distance, and safety worries often push girls and vulnerable children out of school early. The manifesto proposes attendance support, girls' education incentives, safe learning spaces, and protected school funding so children can stay in class and finish basic schooling. These are proposals, not guaranteed results.
+Narration Script: Too many girls and children from struggling homes leave school before they should. The NDC proposes practical attendance help, incentives for girls' schooling, safer schools, and protected funding to keep children learning—framed as proposals rather than guaranteed outcomes.
+
+### Additional later draft: 05-education-scene-07.png — Checking Learning Progress and School Spending
+This filename is not part of the approved 85-asset inventory. Preserve the wording for reference; do not generate a new illustration for it unless the user explicitly changes the inventory.
+Original Manifesto Page Reference: Manifesto pp. 38–40 (PDF pp. 38–41)
+Reading Text: Citizens should be able to see whether children are actually learning to read and do basic math and whether school money reaches classrooms. The manifesto proposes a national reading and math check starting in 2027, tying grants to real learning progress, letting local school committees watch over school projects, and publishing monthly student-loan payouts. These are proposals rather than guaranteed results.
+Narration Script: Spending money on schools only counts if children learn and funds are not lost along the way. The NDC proposes tracking reading and basic math from two thousand twenty-seven, tying grants to learning results, giving local school committees oversight, and publishing monthly student-loan releases—as proposals to test publicly.

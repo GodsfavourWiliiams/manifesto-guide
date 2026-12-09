@@ -1,0 +1,2290 @@
+{
+  "locale": "en",
+  "status": "draft",
+  "topics": [
+    {
+      "topicId": "electricity-energy",
+      "title": "Electricity & Energy",
+      "editorialStatus": "draft",
+      "scenes": [
+        {
+          "id": "01-energy-cover",
+          "topicId": "electricity-energy",
+          "title": "Nigerian Neighbourhood with Electricity Infrastructure",
+          "readingText": "In Pillar 5, the NDC proposes measuring energy policy by megawatts delivered and naira saved at the pump. It sets targets of over 10,000 MW delivered reliably, zero grid collapses, halving those without power, universal metering, and domestic refining meeting fuel needs.",
+          "narrationScript": "Reliable electricity and fair fuel prices shape every home, clinic, and factory. The NDC proposes focusing on megawatts delivered and naira saved at the pump—with targets including over ten thousand megawatts, zero grid collapses, universal metering, and stronger domestic refining.",
+          "accessibleDescription": "Painterly 4:3 editorial illustration of a Nigerian neighborhood at dusk with steady lights, rooftop solar, and clean utility lines.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 30–36 (PDF pp. 30–37)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "01-energy-cover-illustration",
+          "animationId": "01-energy-cover-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "01-energy-cover-en-heart",
+              "captionsId": "01-energy-cover-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Rooftop solar panels",
+            "lit homes",
+            "power poles and lines",
+            "twilight horizon"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "01-energy-scene-01",
+          "topicId": "electricity-energy",
+          "title": "Power Generation Mix: Thermal Gas, Solar, Mini-Grids and Hydro",
+          "readingText": "Noting over 13,600 MW installed capacity but low average grid supply, the manifesto proposes clearing gas-supply and payment bottlenecks for thermal plants, driving solar (especially in the North), scaling verified mini-grids, advancing hydro including Mambilla, and making power gear locally.",
+          "narrationScript": "Nigeria has installed power capacity that is not reaching citizens. The NDC proposes resolving gas-payment bottlenecks, expanding solar and mini-grids, advancing hydro projects including Mambilla, and manufacturing meters, transformers, and solar equipment locally.",
+          "accessibleDescription": "Editorial 16:9 illustration showing solar panels alongside power generation infrastructure and hills under bright daylight.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 18, 31–32, 35–36 (PDF pp. 18, 31–32, 35–37)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "01-energy-scene-01-illustration",
+          "animationId": "01-energy-scene-01-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "01-energy-scene-01-en-heart",
+              "captionsId": "01-energy-scene-01-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Solar panel array",
+            "power generation facility",
+            "utility lines",
+            "hills and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "01-energy-scene-02",
+          "topicId": "electricity-energy",
+          "title": "National Transmission Networks, Substations and State Grids",
+          "readingText": "Highlighting grid fragility and the August 2026 partial collapse, the manifesto puts NISO and TCN on performance-based management contracts, completes transmission upgrades and real-time fault monitoring, and supports states regulating electricity under the Electricity Act 2023 to build regional/state grids.",
+          "narrationScript": "Weak transmission lines leave the grid vulnerable to collapses. The NDC proposes performance-based contracts for system and transmission operators, real-time fault monitoring, grid upgrades, and support for state electricity grids so one line failure does not darken the whole country.",
+          "accessibleDescription": "Editorial 16:9 illustration of an electrical substation in the foreground with transmission towers extending into the distance.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 31–32, 36 (PDF pp. 31–32, 37)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "01-energy-scene-02-illustration",
+          "animationId": "01-energy-scene-02-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "01-energy-scene-02-en-heart",
+              "captionsId": "01-energy-scene-02-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Substation transformer",
+            "monitoring equipment",
+            "transmission towers",
+            "rural terrain and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "01-energy-scene-03",
+          "topicId": "electricity-energy",
+          "title": "Local Electricity Distribution and Mini-Grids",
+          "readingText": "The manifesto holds distribution companies to strict metering and service standards—with licence revocation for non-performance—while expanding mini-grids and home solar for rural areas, markets, universities, and hospitals, paying only on verified connections and publishing weekly supply by area.",
+          "narrationScript": "Power must reach local markets, schools, clinics, and rural homes. The NDC proposes holding distribution companies to strict service standards, scaling mini-grids and solar paid on verified connections, and publishing weekly supply hours by area.",
+          "accessibleDescription": "Editorial 16:9 scene of a local mini-grid serving nearby stalls and buildings in a Nigerian community.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 32, 36 (PDF pp. 32, 37)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "01-energy-scene-03-illustration",
+          "animationId": "01-energy-scene-03-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "01-energy-scene-03-en-heart",
+              "captionsId": "01-energy-scene-03-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Mini-grid unit",
+            "local stalls and traders",
+            "distribution lines",
+            "trees and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "01-energy-scene-04",
+          "topicId": "electricity-energy",
+          "title": "Electricity Meters, Billing and Lifeline Tariff",
+          "readingText": "With 4.7 million customers unmetered in August 2026, the manifesto commits to metering every customer to end estimated billing, cutting losses and prosecuting power theft, protecting poor households with a lifeline tariff, and auditing past power spending.",
+          "narrationScript": "Nobody should face estimated bills when they lack a meter. The NDC proposes metering every customer to end estimated billing, cutting losses and power theft, protecting low-income homes with a lifeline tariff, and auditing past power funds.",
+          "accessibleDescription": "Editorial 16:9 illustration of a technician fitting a neat electricity meter on an exterior wall while a resident watches nearby.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 31–32, 36 (PDF pp. 31–32, 37)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "01-energy-scene-04-illustration",
+          "animationId": "01-energy-scene-04-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "01-energy-scene-04-en-heart",
+              "captionsId": "01-energy-scene-04-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Utility meter box",
+            "technician with tools",
+            "homeowner watching",
+            "courtyard wall and trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "01-energy-scene-05",
+          "topicId": "electricity-energy",
+          "title": "Crude Oil Production, Refining, Gas Processing and Transparency",
+          "readingText": "After state refineries shut in February 2026, the manifesto proposes open concessions paid on output, enforcing domestic crude supply, metering every barrel against theft, ending routine gas flaring, advancing gas processing and Kolmani oil/gas fields, and publishing NNPC segment accounts and contracts.",
+          "narrationScript": "Nigeria holds major oil and gas reserves, yet refining and openness have fallen short. The NDC proposes output-linked concessions for state refineries, metering every barrel against theft, ending routine gas flaring, advancing Kolmani, and running NNPC transparently.",
+          "accessibleDescription": "Editorial 16:9 illustration of industrial pipelines and refining towers in daylight with clean infrastructure lines.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 31, 33–36 (PDF pp. 31, 33–37)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "01-energy-scene-05-illustration",
+          "animationId": "01-energy-scene-05-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "01-energy-scene-05-en-heart",
+              "captionsId": "01-energy-scene-05-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Pipelines and valve assembly",
+            "refinery towers",
+            "gas processing unit",
+            "open sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "01-energy-scene-06",
+          "topicId": "electricity-energy",
+          "title": "Fuel Pricing, Subsidies, Reserves and Autogas (CNG/LPG)",
+          "readingText": "The manifesto proposes domestic production-cost-reflective fuel pricing, cutting heavy taxes/levies in pump prices, restoring targeted fuel relief/subsidy without leakages, keeping a strategic fuel reserve, offering energy coupons via a subsidy-savings account, and expanding CNG/LPG vehicle conversions and gas stations.",
+          "narrationScript": "High fuel costs raise transport, food, and business expenses. The NDC proposes cutting heavy pump-price levies, preventing leakages with targeted relief and strategic reserves, and expanding cleaner gas vehicles using CNG and LPG.",
+          "accessibleDescription": "Editorial 16:9 illustration of a vehicle at a clean service station forecourt with travelers and daylight in the background.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 31, 33–36, 68–69 (PDF pp. 31, 33–37, 68–70)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "01-energy-scene-06-illustration",
+          "animationId": "01-energy-scene-06-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "01-energy-scene-06-en-heart",
+              "captionsId": "01-energy-scene-06-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Vehicle at service bay",
+            "station canopy and pumps",
+            "commuters and staff",
+            "urban background"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "01-energy-scene-07",
+          "topicId": "electricity-energy",
+          "title": "Host Communities, Environmental Cleanup and Energy Transition Balance",
+          "readingText": "The manifesto pairs oil, gas, and renewables without letting one prematurely strangle financing for the other, enforces the 3% host-community trust share under the PIA with audits, cleans up polluted land and water, reforms NDDC and amnesty programmes, and explores offshore wind and marine renewables.",
+          "narrationScript": "Energy choices must protect both national development and producing communities. The NDC balances gas and renewable energy, enforces audited host-community funding and environmental cleanup, reforms NDDC and amnesty programmes, and explores marine renewables.",
+          "accessibleDescription": "Editorial 16:9 illustration of clean water and lush greenery along a restored waterway under natural daylight.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 31–35, 43 (PDF pp. 31–35, 43)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "01-energy-scene-07-illustration",
+          "animationId": "01-energy-scene-07-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "01-energy-scene-07-en-heart",
+              "captionsId": "01-energy-scene-07-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Clean waterway and bank",
+            "restored greenery",
+            "community members",
+            "calm horizon"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        }
+      ],
+      "videos": [
+        {
+          "format": "landscape",
+          "locale": "en",
+          "videoId": "electricity-energy-en-landscape",
+          "captionsId": "electricity-energy-en-srt"
+        }
+      ]
+    },
+    {
+      "topicId": "food-cost-of-living",
+      "title": "Food & Cost of Living",
+      "editorialStatus": "draft",
+      "scenes": [
+        {
+          "id": "02-food-cover",
+          "topicId": "food-cost-of-living",
+          "title": "Nigerian Open-Air Food Market",
+          "readingText": "In Pillar 2, the NDC proposes making food affordable by growing more locally, storing it better, and moving it more cheaply. It sets targets of single-digit food inflation, halving lean-season hunger by 2029 and ending it by 2031, and monthly food-basket tracking against minimum wage.",
+          "narrationScript": "Food prices shape whether families can eat well without falling behind. The NDC proposes tackling food costs by boosting local harvests, cutting post-harvest losses, lowering transport costs, and tracking a basic food basket monthly against minimum wage.",
+          "accessibleDescription": "Painterly 4:3 editorial illustration of a vibrant Nigerian open-air market filled with grains, vegetables, and produce baskets.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 16–20 (PDF pp. 16–21)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "02-food-cover-illustration",
+          "animationId": "02-food-cover-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "02-food-cover-en-heart",
+              "captionsId": "02-food-cover-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Produce bowls and baskets",
+            "market vendor and buyer",
+            "shaded market stalls",
+            "canopy and trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "02-food-scene-01",
+          "topicId": "food-cost-of-living",
+          "title": "Household Food Expenditure and Monthly Food-Basket Tracking",
+          "readingText": "Highlighting 19.57% food inflation in August 2026 and 34.7 million people projected to face acute food insecurity, the manifesto proposes a national food-production emergency in month one and publishing a basic food basket monthly from day 100 so costs fall relative to minimum wage.",
+          "narrationScript": "When food prices outpace earnings, families feel it at every meal. The NDC proposes launching a food-production emergency in month one and publishing a basic food basket monthly from day one hundred so affordability is tracked against minimum wage.",
+          "accessibleDescription": "Editorial 16:9 scene of a Nigerian family at home with a simple meal and notebook on a table beside a sunlit window.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 17, 19–20 (PDF pp. 17, 19–21)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "02-food-scene-01-illustration",
+          "animationId": "02-food-scene-01-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "02-food-scene-01-en-heart",
+              "captionsId": "02-food-scene-01-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Meal bowls on table",
+            "household ledger book",
+            "family members",
+            "sunlit window"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "02-food-scene-02",
+          "topicId": "food-cost-of-living",
+          "title": "National Food Delivery Unit and State-Local Incentives",
+          "readingText": "The manifesto creates one food delivery unit reporting to the President and the public with published state-by-state targets, assigns clear roles across federal, state, and local governments, and rewards states and local councils that beat staple-crop targets with performance grants.",
+          "narrationScript": "Food is grown in local government areas, so delivery requires clear roles across every tier. The NDC proposes a public food delivery unit with state targets, local price and output reporting, and performance grants for councils and states that beat staple-crop goals.",
+          "accessibleDescription": "Editorial 16:9 illustration of local agricultural coordinators and farmers discussing harvest targets outdoors.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 17, 19 (PDF pp. 17, 19)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "02-food-scene-02-illustration",
+          "animationId": "02-food-scene-02-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "02-food-scene-02-en-heart",
+              "captionsId": "02-food-scene-02-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Coordinators and farmers",
+            "harvest notes",
+            "local farm activity",
+            "green countryside"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "02-food-scene-03",
+          "topicId": "food-cost-of-living",
+          "title": "Post-Harvest Storage, Processing Hubs and Strategic Reserves",
+          "readingText": "To cut post-harvest waste and price swings, the manifesto builds storage in every local government area, deploys modular post-harvest processing at cluster level, runs the national strategic food reserve by published rules (buying at harvest, releasing in lean seasons), and backs traders and aggregators.",
+          "narrationScript": "Much of Nigeria's harvest is lost before reaching families, and prices swing sharply between harvest and lean months. The NDC proposes local storage hubs, cluster processing, rule-based strategic food reserves, and credit and storage support for traders.",
+          "accessibleDescription": "Editorial 16:9 illustration of harvested produce crates and sacks at a community storage and processing hub.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto p. 19 (PDF p. 19)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "02-food-scene-03-illustration",
+          "animationId": "02-food-scene-03-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "02-food-scene-03-en-heart",
+              "captionsId": "02-food-scene-03-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Harvest sacks and crates",
+            "storage hub entrance",
+            "processing bay",
+            "trees and daylight"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "02-food-scene-04",
+          "topicId": "food-cost-of-living",
+          "title": "Cutting Transport Costs: Ending Illegal Levies and Greener Freight",
+          "readingText": "The manifesto cuts the cost of moving food by ending illegal highway levies and checkpoints, reopening secured highways, moving bulk food by rail and river, and converting food trucks to cheaper compressed natural gas.",
+          "narrationScript": "Informal road levies and high fuel costs add up on every truckload of food. The NDC proposes ending illegal highway levies, reopening safe routes, shifting bulk food to rail and river transport, and converting food trucks to compressed natural gas.",
+          "accessibleDescription": "Editorial 16:9 scene of a produce truck traveling smoothly along an open highway with rail/water corridors and hills behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto p. 19 (PDF p. 19)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "02-food-scene-04-illustration",
+          "animationId": "02-food-scene-04-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "02-food-scene-04-en-heart",
+              "captionsId": "02-food-scene-04-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Produce truck on road",
+            "clear highway lane",
+            "rail/water corridor",
+            "hills and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "02-food-scene-05",
+          "topicId": "food-cost-of-living",
+          "title": "Protecting Poor Households with Audited Digital Food Support",
+          "readingText": "Citing the Auditor-General's July 2026 report on unverified cash transfers, the manifesto uses technology to deliver targeted food support to poor households through a public, verifiable register and direct digital transfers audited to the individual.",
+          "narrationScript": "Emergency food help must reach real families rather than vanishing in unverified lists. The NDC proposes a public, verifiable register and direct digital transfers audited to each individual household.",
+          "accessibleDescription": "Editorial 16:9 illustration of a resident checking a mobile phone near a community support point with trees and daylight behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 19, 59, 63–64 (PDF pp. 19, 59, 63–65)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "02-food-scene-05-illustration",
+          "animationId": "02-food-scene-05-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "02-food-scene-05-en-heart",
+              "captionsId": "02-food-scene-05-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Mobile phone screen",
+            "household recipient",
+            "community hub",
+            "trees and daylight"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "02-food-scene-06",
+          "topicId": "food-cost-of-living",
+          "title": "Food Affordability Benchmarks and Lean-Season Hunger Targets",
+          "readingText": "The manifesto measures progress by moving food inflation to single digits, halving acute food insecurity by 2029 and reaching zero in the lean season by 2031, irrigating 1 million hectares, reaching 50% improved-seed use, and tracking a monthly basic food basket.",
+          "narrationScript": "Citizens can test food policy against clear milestones. The NDC sets targets for single-digit food inflation, halving lean-season hunger by two thousand twenty-nine and ending it by two thousand thirty-one, alongside irrigation and seed benchmarks.",
+          "accessibleDescription": "Editorial 16:9 illustration of staple foods, a weighing scale, and a notebook in a market setting with community trade behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 17, 20 (PDF pp. 17, 21)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "02-food-scene-06-illustration",
+          "animationId": "02-food-scene-06-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "02-food-scene-06-en-heart",
+              "captionsId": "02-food-scene-06-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Weighing scale and produce",
+            "ledger notebook",
+            "market traders",
+            "trees and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "topicId": "security-safety",
+      "title": "Security & Safety",
+      "editorialStatus": "draft",
+      "scenes": [
+        {
+          "id": "03-security-cover",
+          "topicId": "security-safety",
+          "title": "Nigerian Community Environment",
+          "readingText": "In Pillar 1, the NDC proposes a unified national security blueprint pairing lawful force with community trust and accountability. It highlights rising abductions and displacement and sets goals to cut abductions by at least two-thirds, reach zero school abductions, and reopen priority corridors.",
+          "narrationScript": "Safety shapes whether families can live without fear at home, on farms, on roads, and in school. The NDC proposes a unified security plan backed by clear command, trained personnel, accountability, and measurable targets rather than spending alone.",
+          "accessibleDescription": "Painterly 4:3 editorial illustration of a calm Nigerian neighborhood where residents move safely past greenery and homes.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 11–15 (PDF pp. 11–16)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "03-security-cover-illustration",
+          "animationId": "03-security-cover-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "03-security-cover-en-heart",
+              "captionsId": "03-security-cover-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Pathway walkers",
+            "shaded gathering spot",
+            "hillside farms",
+            "local patrol presence"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "03-security-scene-01",
+          "topicId": "security-safety",
+          "title": "National Security Coordination and Force Roles",
+          "readingText": "The manifesto proposes weekly operational security meetings chaired by the President with the National Security Council and intelligence heads, merit-based security appointments, refocusing the armed forces on external defence, borders, and active insurgencies, and designating the police as lead for internal security.",
+          "narrationScript": "Clear command and clear roles prevent confusion in a crisis. The NDC proposes weekly operational meetings chaired by the President, merit-based appointments, armed forces focused on external defence, borders, and active insurgencies, and police leading internal security.",
+          "accessibleDescription": "Editorial 16:9 scene showing security planners coordinating around a regional map table with a sunlit city visible behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 12–13 (PDF pp. 12–13)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "03-security-scene-01-illustration",
+          "animationId": "03-security-scene-01-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "03-security-scene-01-en-heart",
+              "captionsId": "03-security-scene-01-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Regional map table",
+            "coordinating staff",
+            "briefing files",
+            "skyline view"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "03-security-scene-02",
+          "topicId": "security-safety",
+          "title": "State Policing, Safeguards and Local Communities",
+          "readingText": "Following state ratification of the state-police constitutional amendment, the manifesto establishes national training standards, a stable funding formula so poorer states are not left behind, and strong safeguards against political abuse by governors.",
+          "narrationScript": "Ratifying state police is only the start; making it safe and fair is the real test. The NDC proposes national training standards, fair state funding, and strict safeguards against political misuse.",
+          "accessibleDescription": "Editorial 16:9 illustration showing community members speaking openly with police officers beside local shops and green trees.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 13, 15 (PDF pp. 13, 15)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "03-security-scene-02-illustration",
+          "animationId": "03-security-scene-02-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "03-security-scene-02-en-heart",
+              "captionsId": "03-security-scene-02-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Residents and elders",
+            "uniformed officers",
+            "neighborhood shops",
+            "terracotta roofs and trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "03-security-scene-03",
+          "topicId": "security-safety",
+          "title": "Police Recruitment, Welfare and Ending VIP Escort Duty",
+          "readingText": "The manifesto grows police numbers toward one officer per 450 people, uses ward committees to vet recruits locally, raises pay and adds life/medical insurance, and ends VIP escort duty by day-one order and law.",
+          "narrationScript": "Communities need officers who know them, are fairly paid and insured, and focus on public safety rather than routine VIP escorts. The NDC proposes ward-level vetting, better pay and insurance, and ending VIP escort duty on day one and in law.",
+          "accessibleDescription": "Editorial 16:9 illustration of police recruits in structured training on an open field with instructors in the middle ground.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 12–13 (PDF pp. 12–13)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "03-security-scene-03-illustration",
+          "animationId": "03-security-scene-03-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "03-security-scene-03-en-heart",
+              "captionsId": "03-security-scene-03-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Drilling recruits",
+            "training instructors",
+            "field gear",
+            "academy building and trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "03-security-scene-04",
+          "topicId": "security-safety",
+          "title": "Reclaiming Forests, Priority Farm/Road Corridors and Rapid Response",
+          "readingText": "The manifesto clears and holds forests sheltering armed groups, opens access roads to turn reclaimed land into secured farming belts, protects priority farm and highway corridors, deploys forest guards, border units, drones, sensors, CCTV, and dispatch centres across all 36 states and the FCT, and strengthens NSCDC infrastructure protection.",
+          "narrationScript": "Armed groups empty farms and block vital highways. The NDC proposes reclaiming forest hideouts for secured farming, holding priority farm and road corridors, fielding forest guards and border units, and backing rapid response with monitoring and dispatch centres.",
+          "accessibleDescription": "Editorial 16:9 scene of a transport truck moving along a rural highway beside active farmland and wooded hills.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 12–15 (PDF pp. 12–15)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "03-security-scene-04-illustration",
+          "animationId": "03-security-scene-04-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "03-security-scene-04-en-heart",
+              "captionsId": "03-security-scene-04-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Highway truck",
+            "cultivated fields",
+            "cleared access road",
+            "forested ridge"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "03-security-scene-05",
+          "topicId": "security-safety",
+          "title": "Protection of Schools and Safe Learning Spaces",
+          "readingText": "Highlighting mass school abductions and underfunding of the 2026 safe-schools plan, the manifesto funds the National Safe Schools Programme with states and local councils—combining physical school security, community watch systems, and rapid-response links—aiming for zero school abductions.",
+          "narrationScript": "Schools must be safe places where children and teachers can learn without fear. The NDC proposes funding safe-schools protection with state and local partners, pairing school security with community watch systems and rapid-response links toward zero school abductions.",
+          "accessibleDescription": "Editorial 16:9 illustration of school pupils arriving safely at a school compound with a community watch member near the entrance.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 12, 14–15 (PDF pp. 12, 14–15)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "03-security-scene-05-illustration",
+          "animationId": "03-security-scene-05-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "03-security-scene-05-en-heart",
+              "captionsId": "03-security-scene-05-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Pupils with bags",
+            "community watch volunteer",
+            "school courtyard",
+            "trees and homes"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "03-security-scene-06",
+          "topicId": "security-safety",
+          "title": "Prosecuting Financiers, Specialised Courts and Operational Accountability",
+          "readingText": "To end impunity, the manifesto traces ransom payments via financial intelligence to prosecute financiers, suppliers, and informants, sets up specialised courts for kidnapping and terrorism cases with fair-trial guarantees, overhauls targeting rules and intelligence checks, and investigates civilian deaths openly.",
+          "narrationScript": "Stopping crime means going after those who fund and enable it, not just foot soldiers. The NDC proposes financial tracking of ransom networks, specialised courts for kidnapping and terrorism cases, stricter targeting rules, and open investigation of civilian deaths.",
+          "accessibleDescription": "Editorial 16:9 illustration of case files in a structured justice review setting with calm civic architecture behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 13–14 (PDF pp. 13–14)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "03-security-scene-06-illustration",
+          "animationId": "03-security-scene-06-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "03-security-scene-06-en-heart",
+              "captionsId": "03-security-scene-06-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Case files on table",
+            "review table",
+            "civic chamber",
+            "natural light"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "03-security-scene-07",
+          "topicId": "security-safety",
+          "title": "Resettling Displaced Families, Victim Support and Community Peace",
+          "readingText": "The manifesto rejects blanket amnesties while keeping dialogue open for those laying down arms, prioritises victims, safely returns displaced families (over 3.7 million displaced in March 2026) toward zero displacement by 2031, sets up a Women and Children Rehabilitation Fund and zonal drug-rehab centres, and promotes modern livestock systems to ease farmer-herder conflict.",
+          "narrationScript": "Peace requires caring for those who suffered and helping displaced families return home safely. The NDC rejects blanket amnesties while keeping dialogue open, supports survivors and rehabilitation, resettles displaced communities as areas are secured, and addresses farmer-herder tensions through modern livestock systems.",
+          "accessibleDescription": "Editorial 16:9 scene of Nigerians from varied backgrounds talking together in a welcoming courtyard.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 14–15 (PDF pp. 14–15)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": "03-security-scene-07-illustration",
+          "animationId": "03-security-scene-07-animation",
+          "audioTracks": [
+            {
+              "voiceId": "kokoro-heart",
+              "locale": "en",
+              "audioId": "03-security-scene-07-en-heart",
+              "captionsId": "03-security-scene-07-en-captions"
+            }
+          ],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Diverse community participants",
+            "courtyard gathering",
+            "civic/community walls",
+            "trees and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "topicId": "jobs-business",
+      "title": "Jobs & Business",
+      "editorialStatus": "draft",
+      "scenes": [
+        {
+          "id": "04-jobs-cover",
+          "topicId": "jobs-business",
+          "title": "Nigerian Manufacturing and Commercial Environment",
+          "readingText": "In Pillar 4, the NDC declares a manufacturing emergency on day one to move Nigeria from consumption to production. It sets targets of at least 15% manufacturing share of real GDP by 2031, at least $12 billion in annual non-oil exports, industrial clusters in every state, and rising formal employment.",
+          "narrationScript": "Building decent jobs at scale requires strong local production and thriving enterprises. The NDC proposes a manufacturing push from day one—backing industrial clusters with reliable power, helping small businesses access affordable credit, and expanding non-oil exports.",
+          "accessibleDescription": "Painterly 4:3 editorial illustration of Nigerian workers and engineers collaborating in a productive manufacturing and commercial setting.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 26–29 (PDF pp. 26–30)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Makers and finished goods",
+            "factory machinery bay",
+            "craft and engineering workers",
+            "industrial hall and trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "04-jobs-scene-01",
+          "topicId": "jobs-business",
+          "title": "Industrial Clusters, Special Agro-Industrial Zones and Regional Strengths",
+          "readingText": "The manifesto builds industrial clusters around regional strengths across all six geopolitical zones—starting with an industrial park in every state toward every senatorial district, backed by guaranteed power, one-stop permits, two-year rent/local-levy holidays, finishing special agro-industrial zones, and reviewing Ajaokuta agreements in year one.",
+          "narrationScript": "Different parts of Nigeria excel in distinct industries—from textiles, leather, and food processing to steel, minerals, petrochemicals, and light manufacturing. The NDC proposes power-backed industrial parks starting in every state, linking regional supply chains, and reviewing Ajaokuta agreements in year one.",
+          "accessibleDescription": "Editorial 16:9 scene of technicians working on components inside an industrial cluster with workshop bays and hills behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 15, 27–29 (PDF pp. 15, 27–30)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Engineers and components",
+            "cluster workshops",
+            "utility lines",
+            "distant hills"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "04-jobs-scene-02",
+          "topicId": "jobs-business",
+          "title": "Small Businesses, Affordable Credit and Youth Venture Finance",
+          "readingText": "To widen access to finance and ease operating costs, the manifesto turns the National Credit Guarantee Company into an MSME facility with a published loan book (targeting 1 million MSMEs financed), enforces concessionary rates via DFIs, combines Startup Act and iDICE funds into a venture fund for young founders, and cuts multiple levies.",
+          "narrationScript": "Small firms and young founders often struggle with steep borrowing rates and overlapping levies. The NDC proposes an MSME credit guarantee facility with a published loan book, affordable intervention lending, a unified youth venture fund, and fewer multiple levies.",
+          "accessibleDescription": "Editorial 16:9 illustration of two small-business entrepreneurs discussing plans beside a bright local workshop.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 28–29 (PDF pp. 28–29)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Entrepreneurs and samples",
+            "planning folder",
+            "small workshop",
+            "plants and daylight"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "04-jobs-scene-03",
+          "topicId": "jobs-business",
+          "title": "\"Nigeria First\" Procurement, Local Content and Value Addition",
+          "readingText": "The manifesto enforces procurement preference and \"Nigeria First\" with published agency compliance, requires jobs, technology transfer, and local content on major federal projects, revives idle medium-sized factories into consortia, and ties firm support to published job, productivity, and export targets.",
+          "narrationScript": "Public spending can help Nigerian makers scale if local-content rules are actually checked. The NDC proposes publishing which agencies follow \"Nigeria First\" procurement, requiring local value on major projects, helping mid-sized factories form consortia, and tying support to clear job and export targets.",
+          "accessibleDescription": "Editorial 16:9 illustration of locally manufactured products and crates in a dispatch area with workers checking quality behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 27–29 (PDF pp. 27–29)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Locally made samples",
+            "wooden crates",
+            "quality inspectors",
+            "warehouse and yard"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "04-jobs-scene-04",
+          "topicId": "jobs-business",
+          "title": "Artisanal Mining Formalisation and Domestic Mineral Processing",
+          "readingText": "The manifesto brings artisanal miners into a licensed, taxed, and safe system that formalises them without abuse, shuts down illegal operations, and processes more minerals domestically rather than exporting raw ores alone.",
+          "narrationScript": "Mining communities face real hazards and lost value when operations stay informal or raw minerals leave unprocessed. The NDC proposes a safe, licensed path for artisanal miners, curbing illegal mining, and processing more minerals at home.",
+          "accessibleDescription": "Editorial 16:9 illustration of mineral samples and safety equipment in the foreground with orderly processing work in the middle ground.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 27–29 (PDF pp. 27–29)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Mineral samples and safety gear",
+            "testing/processing bench",
+            "site activity",
+            "hills and daylight"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "04-jobs-scene-05",
+          "topicId": "jobs-business",
+          "title": "Skills Qualifications, Vocational Colleges and the Green Army",
+          "readingText": "The manifesto scales up the national skills qualification framework for welders, electricians, mechanics, tailors, and artisans, builds or upgrades technical and vocational colleges starting with one per state matched to local resources, and launches a Green Army funded by climate finance for youth in reforestation, erosion control, and renewables.",
+          "narrationScript": "Practical skills and environmental restoration can create wide employment for young Nigerians. The NDC proposes recognised artisan qualifications, state-matched technical colleges, and a Green Army using climate finance to employ youth in reforestation, erosion control, and renewable energy.",
+          "accessibleDescription": "Editorial 16:9 illustration of a vocational instructor guiding a young trainee with tools in a well-lit skills workshop.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto p. 29 (PDF p. 29)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Trainee and instructor",
+            "hand tools",
+            "training stations",
+            "workshop and trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "04-jobs-scene-06",
+          "topicId": "jobs-business",
+          "title": "Non-Oil Exports, AfCFTA Markets and Formal Job Growth",
+          "readingText": "Merging investment and export promotion agencies and using AfCFTA, the manifesto targets at least $12 billion in annual non-oil exports and at least 15% manufacturing share of GDP by 2031—starting with refined products, petrochemicals, plastics, pharmaceuticals, garments, and processed food—while growing formal jobs every year.",
+          "narrationScript": "Selling competitive Nigerian-made goods across Africa and beyond helps earn foreign exchange and expand formal jobs. The NDC aims for at least twelve billion dollars in yearly non-oil exports by two thousand thirty-one by backing key manufacturing sectors and regional trade.",
+          "accessibleDescription": "Editorial 16:9 scene of export-ready goods being prepared for dispatch in a bright industrial logistics area.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 27–29 (PDF pp. 27–29)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Export cartons",
+            "dispatch coordinator",
+            "loading bay",
+            "yard and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "04-jobs-scene-07",
+          "topicId": "jobs-business",
+          "title": "Fair Taxation for Enterprises, Minimum Wage and Salary Protections",
+          "readingText": "The manifesto provides free e-invoicing for small firms, a single simplified tax return option for micro-traders replacing multiple levies, a review of combined corporate tax burden once the tax base widens, the 2027 minimum-wage review, and criminal penalties for non-payment or diversion of released salaries and pensions.",
+          "narrationScript": "Businesses and workers need predictable rules and fair pay. The NDC proposes free e-invoicing and simpler options for small enterprises, a review of company tax burdens as compliance widens, a two thousand twenty-seven minimum-wage review, and strict protection for salaries and pensions.",
+          "accessibleDescription": "Editorial 16:9 scene of a small business owner using digital tools beside active shops and clean civic architecture.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 22–24, 28 (PDF pp. 22–24, 28)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Tablet and records",
+            "trader and advisor",
+            "small businesses",
+            "civic building"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "topicId": "education",
+      "title": "Education",
+      "editorialStatus": "draft",
+      "scenes": [
+        {
+          "id": "05-education-cover",
+          "topicId": "education",
+          "title": "Nigerian School Environment",
+          "readingText": "In Pillar 6, the NDC treats education as an investment rather than a cost. Citing 18.3 million out-of-school children and a 6.05% federal education budget share in 2026, it aims to halve out-of-school numbers by 2029, bring almost all into school by 2031, build roughly half a million classrooms, and raise federal education spending to at least 12% by 2031.",
+          "narrationScript": "Nigeria's young population is its greatest strength when given quality schooling. The NDC proposes treating education as a core investment—bringing almost all out-of-school children into class by two thousand thirty-one, expanding classrooms, supporting teachers, and raising federal education funding to at least twelve percent.",
+          "accessibleDescription": "Painterly 4:3 editorial illustration of Nigerian schoolchildren with books in a welcoming courtyard outside classrooms and trees.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 37–40 (PDF pp. 37–41)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Students with books",
+            "classroom entrance",
+            "teacher and pupils",
+            "courtyard trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "05-education-scene-01",
+          "topicId": "education",
+          "title": "Free Compulsory Basic Education, Almajiri Integration and School Meals",
+          "readingText": "The manifesto enforces nine years of free, compulsory basic education under the UBE Act without hidden fees, provides attendance and girls'-education incentives, integrates Almajiri schools into the formal curriculum, and makes the Home-Grown School Feeding Programme a universal daily meal for every public primary pupil funded federally and delivered with states.",
+          "narrationScript": "Hidden school fees and hunger keep children from learning. The NDC proposes enforcing nine years of free compulsory basic education, supporting girls' schooling, integrating Almajiri learning into formal curricula, and providing a daily school meal to every public primary pupil.",
+          "accessibleDescription": "Editorial 16:9 scene of primary school pupils sharing a midday meal at school with classroom buildings behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 38–40 (PDF pp. 38–41)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Pupils eating school meals",
+            "meal trays and bowls",
+            "classroom doorway",
+            "trees and courtyard"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "05-education-scene-02",
+          "topicId": "education",
+          "title": "Out-of-School Children and Dedicated Northern Education Focus",
+          "readingText": "Highlighting 18.3 million out-of-school children and budget insertions into the Almajiri and Out-of-School Children Commission, the manifesto appoints a Minister of State for Northern Education with a real budget, ring-fences funds for children rather than roads, and aims to halve out-of-school numbers by 2029.",
+          "narrationScript": "Bringing millions of out-of-school children back into learning requires protected funding and focused leadership. The NDC proposes appointing a Minister of State for Northern Education with a dedicated budget, ring-fencing funds for children, and halving out-of-school numbers within two years.",
+          "accessibleDescription": "Editorial 16:9 illustration of children walking toward a welcoming school entrance with books in hand.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 38, 40 (PDF pp. 38, 41)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Boy and girl with books",
+            "welcoming teacher",
+            "open school gate",
+            "school building and trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "05-education-scene-03",
+          "topicId": "education",
+          "title": "Classrooms, Teachers, Rural Incentives and Free Public Exam Fees",
+          "readingText": "The manifesto builds roughly half a million classrooms (40 four-classroom blocks per LGA annually via UBEC), recruits and trains teachers competitively, adds rural and STEM incentives plus tax relief up to a minimum living income for rural teachers, equips schools with solar and community safety, and makes WAEC, NECO, and JAMB free for public-school candidates.",
+          "narrationScript": "Better learning takes equipped classrooms, supported teachers, and fair exam access. The NDC plans around half a million classrooms over the term, rural and STEM teacher support, solar power and school safety, and free WAEC, NECO, and JAMB registration for public-school candidates.",
+          "accessibleDescription": "Editorial 16:9 scene of a teacher assisting students at desks inside a well-lit classroom with greenery visible through windows.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 38–40 (PDF pp. 38–41)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Teacher helping pupils",
+            "student notebooks and desks",
+            "classroom windows",
+            "green outdoor view"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "05-education-scene-04",
+          "topicId": "education",
+          "title": "Curriculum Reform, Unity Schools and Equal Vocational Standing",
+          "readingText": "The manifesto reforms curricula around literacy, numeracy, digital skills, trades, ethics, values, history, and leadership, revives Federal Government unity schools, encourages public-school participation by office holders, ties non-profit school tax exemptions to scholarships for poor children, and gives vocational/technical training equal standing with degrees.",
+          "narrationScript": "Schooling should build character, practical skills, and national unity while valuing every honest pathway after school. The NDC proposes curriculum reforms, reviving unity schools, scholarship conditions for tax-exempt non-profit schools, and equal standing for technical and vocational skills alongside degrees.",
+          "accessibleDescription": "Editorial 16:9 illustration of vocational students working on technical equipment in a bright training laboratory.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 14, 39 (PDF pp. 14, 39)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Technical worktable and tools",
+            "students building skills",
+            "lab instructor",
+            "workshop interior"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "05-education-scene-05",
+          "topicId": "education",
+          "title": "Universities, Research Hubs, Ending Strikes and Student Loans",
+          "readingText": "The manifesto upgrades existing universities, polytechnics, and colleges first, designates research-focused universities in each zone, honours the January 2026 staff-union agreement to end strikes, improves timely student loans with income-linked repayment and polytechnic/vocational eligibility, and proposes a competitive TETFund window for private universities without cutting public shares.",
+          "narrationScript": "Higher institutions need steady calendars, research strength, and dependable student support. The NDC proposes upgrading existing campuses first, backing regional research universities, honouring staff agreements to end strikes, and making student loans timely with income-linked repayment.",
+          "accessibleDescription": "Editorial 16:9 scene of university students walking and discussing studies on a leafy campus with academic buildings behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 29, 39–40 (PDF pp. 29, 39–41)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Students with books and laptop",
+            "campus walkway",
+            "university buildings",
+            "shade trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "05-education-scene-06",
+          "topicId": "education",
+          "title": "Learning Outcomes, Community Monitoring and Funding Benchmarks",
+          "readingText": "The manifesto sets targets of at least 12% federal education budget share by 2031 with matching state commitments, tracks reading and arithmetic from a 2027 national assessment, ties grants to measurable learning outcomes, empowers School-Based Management Committees to monitor school projects, and publishes monthly student-loan disbursements.",
+          "narrationScript": "Education progress should be measured by whether children can read and do basic math, and whether funds reach the classroom. The NDC sets a target of at least twelve percent of the federal budget by two thousand thirty-one, community project monitoring, and open reporting on learning and loans.",
+          "accessibleDescription": "Editorial 16:9 illustration of school committee members and educators reviewing progress near a school building with learners behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 38–40 (PDF pp. 38–41)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Committee members and notes",
+            "school doorway",
+            "active learners",
+            "building and trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "topicId": "healthcare",
+      "title": "Healthcare",
+      "editorialStatus": "draft",
+      "scenes": [
+        {
+          "id": "06-health-cover",
+          "topicId": "healthcare",
+          "title": "Nigerian Community Healthcare Environment",
+          "readingText": "In Pillar 10, the NDC treats healthcare as a core part of citizenship. Highlighting high maternal and child deaths, heavy out-of-pocket costs, nurse migration, and 4.26% federal health spending in 2026, it targets a standard primary health centre in every ward, rising insurance coverage, maternal deaths below 500 per 100,000 births, and 15% federal health funding by 2031.",
+          "narrationScript": "Essential healthcare should be close to home, affordable, and reliable for every family. The NDC proposes a standard primary health centre in every ward, broader insurance protection, stronger maternal and child care, and raising federal health funding to at least ten percent in year one and fifteen percent by two thousand thirty-one.",
+          "accessibleDescription": "Painterly 4:3 editorial illustration of a health worker welcoming a mother and young child outside a bright community clinic surrounded by greenery.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 52–56 (PDF pp. 52–57)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Health worker with mother and child",
+            "clinic entrance",
+            "rooftop solar panels",
+            "trees and courtyard"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "06-health-scene-01",
+          "topicId": "healthcare",
+          "title": "Primary Healthcare Centres in Every Ward and BHCPF Accountability",
+          "readingText": "With only about 900 primary health centres revitalised by April 2025 and typical centres meeting roughly 41% of minimum standards, the manifesto works with states and local councils to achieve one standard-compliant centre in every ward—with qualified staff, medicines, diagnostics, solar power, clean water, and annual compliance reporting—while strengthening performance-linked BHCPF releases.",
+          "narrationScript": "Ward-level clinics are where most health needs begin. The NDC proposes a primary health centre in every ward meeting national standards—with staff, medicines, clean water, solar power, yearly compliance reporting, and performance-linked primary care funding.",
+          "accessibleDescription": "Editorial 16:9 scene of a nurse or health worker organizing care supplies inside a clean, well-lit primary health clinic.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 53–54, 56 (PDF pp. 53–54, 57)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Health worker and care kit",
+            "consultation table",
+            "bright window",
+            "garden greenery"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "06-health-scene-02",
+          "topicId": "healthcare",
+          "title": "Health Insurance Expansion, Vulnerable Groups, Trauma Care and Health Bank",
+          "readingText": "To reduce out-of-pocket health spending from roughly 72% and expand coverage beyond about one in ten Nigerians, the manifesto funds the Vulnerable Group Fund for poor households, pregnant women, children, older people, persons with disabilities, and people living with HIV, covers five deadliest diseases and emergency trauma care with motor insurers, gives 100% medical cover to active-duty security personnel, and sets up a Health Bank.",
+          "narrationScript": "Illness should not force families into debt or delay emergency care. The NDC proposes expanding health insurance toward universal coverage, funding the Vulnerable Group Fund, covering five major diseases and accident trauma emergencies, full health cover for security personnel, and a Health Bank.",
+          "accessibleDescription": "Editorial 16:9 illustration of an older adult and companion speaking with a clinic coordinator in a calm, welcoming health facility.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 53–56 (PDF pp. 53–57)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Senior citizen and family member",
+            "care coordinator",
+            "waiting area",
+            "bright room light"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "06-health-scene-03",
+          "topicId": "healthcare",
+          "title": "Maternal, Newborn and Child Health, Immunisation and Nutrition",
+          "readingText": "Aiming to cut maternal deaths below 500 per 100,000 births, under-five deaths below 75 per 1,000, stunting below 30%, and raise full child immunisation to 80%, the manifesto makes antenatal care and delivery free in public facilities with states, traces missed vaccines, screens nutrition, and sets annual public targets.",
+          "narrationScript": "Safe pregnancy care, timely vaccines, and good nutrition give children a strong start. The NDC proposes free antenatal care and delivery in public facilities with states, tracing missed immunisations, nutrition screening, and public annual progress reports.",
+          "accessibleDescription": "Editorial 16:9 scene of a healthcare worker caring for a mother and baby in a calm, well-lit maternal health setting.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 53–54, 56 (PDF pp. 53–54, 57)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Mother and infant",
+            "midwife/doctor",
+            "care station",
+            "bright room"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "06-health-scene-04",
+          "topicId": "healthcare",
+          "title": "Integrated HIV Response and Double Burden of Disease",
+          "readingText": "Addressing both infectious illnesses (malaria, TB, HIV, respiratory infections) and non-communicable conditions (hypertension, diabetes, heart disease, cancers, kidney disease, sickle-cell disease), the manifesto guarantees quality HIV treatment for roughly 2 million people living with HIV, expands viral-load testing and viral suppression, links care services, and raises domestic HIV funding.",
+          "narrationScript": "Nigeria faces both long-standing infections and rising chronic conditions. The NDC proposes guaranteed HIV treatment and viral-load tracking linked with TB, hypertension, diabetes, cancer, kidney, and sickle-cell care, backed by rising domestic financing so care does not depend on aid shifts alone.",
+          "accessibleDescription": "Editorial 16:9 illustration of a clinician speaking calmly with a patient in a bright, private clinic consultation room.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 53, 55–56 (PDF pp. 53, 55–57)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Clinician and patient",
+            "care notes",
+            "consultation room",
+            "soft light"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "06-health-scene-05",
+          "topicId": "healthcare",
+          "title": "Training and Retaining Health Workers",
+          "readingText": "With over 42,000 nurses having left in three years, the manifesto conducts a national workforce assessment, completes a full review of pay, allowances, and working conditions within 12 months to end strikes, expands specialist training and rural incentives, manages migration ethically, and launches a health diaspora programme.",
+          "narrationScript": "Hospitals and clinics cannot function without enough trained, supported health workers. The NDC proposes reviewing pay and conditions within twelve months to end strikes, expanding specialist training and rural allowances, and connecting diaspora health professionals for teaching, care, and research.",
+          "accessibleDescription": "Editorial 16:9 scene of Nigerian doctors and nurses collaborating in a bright clinical setting.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 53, 55 (PDF pp. 53, 55)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Doctors and nurses collaborating",
+            "clinical workspace",
+            "colleagues in middle ground",
+            "bright lighting"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "06-health-scene-06",
+          "topicId": "healthcare",
+          "title": "Hospitals, Diagnostics, Medicine Supply and Health Data Systems",
+          "readingText": "The manifesto modernises federal tertiary hospitals and state secondary referral centres, expands cancer centres and diagnostics, enforces equipment maintenance and emergency referrals, strengthens NAFDAC against fake drugs with pooled procurement and local production, sets interoperable digital health records and NCDC disease mapping, and publishes an annual Health Sector Performance Report.",
+          "narrationScript": "Patients need dependable hospitals, safe medicines, and timely referrals when care escalates. The NDC proposes modernising tertiary and secondary hospitals, expanding diagnostics and cancer care, fighting fake drugs through NAFDAC, supporting local medicine production, and building interoperable health records.",
+          "accessibleDescription": "Editorial 16:9 illustration of hospital technicians inspecting medical equipment in a clean, modern clinical facility.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 55–56 (PDF pp. 55–57)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Diagnostic equipment",
+            "biomedical technicians",
+            "clinical facility",
+            "bright light"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "topicId": "agriculture",
+      "title": "Agriculture",
+      "editorialStatus": "draft",
+      "scenes": [
+        {
+          "id": "07-agri-cover",
+          "topicId": "agriculture",
+          "title": "Productive Nigerian Farmland and Agro-Value Chain",
+          "readingText": "Across Pillars 2 and 4, the NDC proposes treating farming as a real emergency—securing farm corridors, expanding irrigation to 1 million hectares by 2031, using soil-tested fertiliser and improved seeds, supporting smallholders and commercial farms linked to processing, and planting economic trees.",
+          "narrationScript": "Nigeria has abundant land and hardworking farmers, yet insecurity, weak inputs, and poor water management hold harvests back. The NDC proposes securing farm corridors, expanding irrigation, pairing science with local farming, and linking crops to processing and markets.",
+          "accessibleDescription": "Painterly 4:3 editorial illustration of a farmer tending lush crops in fertile fields with irrigation and hills behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 17–20, 27–29 (PDF pp. 17–21, 27–30)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Farmer and healthy crops",
+            "irrigation channel/field",
+            "processing/storage hub",
+            "rolling hills"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "07-agri-scene-01",
+          "topicId": "agriculture",
+          "title": "Securing Farmland, Digital Land Titling and Verified Farmer Register",
+          "readingText": "The manifesto reclaims and secures farmland corridor by corridor, works with states on digital land titling and fair land banks so tenure can support credit, registers named farmers on mapped land to eliminate ghost beneficiaries, and links tax records to credit history.",
+          "narrationScript": "Inputs cannot help if farmers cannot reach safe land or prove tenure. The NDC proposes securing farm corridors, working with states on digital land titling, verifying named farmers on mapped land to stop ghost beneficiaries, and helping farmers build credit records.",
+          "accessibleDescription": "Editorial 16:9 illustration of a farmer examining field land with crop rows stretching into the distance under a broad sky.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 13, 17–19 (PDF pp. 13, 17–19)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Farmer and boundary check",
+            "tilled crop rows",
+            "farm activity",
+            "hills and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "07-agri-scene-02",
+          "topicId": "agriculture",
+          "title": "Soil Testing, Certified Seeds, Extension Services and Fertiliser Standards",
+          "readingText": "The manifesto distributes fertiliser based on soil tests and crop needs, expands domestic fertiliser production and blending from Nigerian gas for local farms first, enforces quality standards against fake agrochemicals, passes the Nigerian Extension Services Act tying agricultural universities/institutes to farmers, and expands certified seeds.",
+          "narrationScript": "Matching fertiliser to soil and crop needs—and keeping domestic gas-based fertiliser affordable at home—helps prevent yield loss. The NDC proposes soil-test-based fertiliser, quality enforcement, certified improved seeds, and funded extension services linking research institutes to farmers.",
+          "accessibleDescription": "Editorial 16:9 scene of an agricultural extension officer and farmer inspecting crop seedlings beside research plots.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 17–20 (PDF pp. 17–21)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Seedlings and soil sample",
+            "extension officer and farmer",
+            "test plots",
+            "research facility"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "07-agri-scene-03",
+          "topicId": "agriculture",
+          "title": "Irrigation to 1 Million Hectares, Dams and Mambilla Water Use",
+          "readingText": "Targeting at least 1 million irrigated hectares by 2031, the manifesto completes abandoned dams and canals, revives river basin authorities, maintains and upgrades existing dams, advances Mambilla hydroelectric/irrigation work (20,000 hectares irrigation potential), builds small earth dams with rural micro-turbines, and forms water users' associations.",
+          "narrationScript": "Expanding year-round farming means fixing stalled canals, maintaining existing dams, and using water wisely. The NDC aims to irrigate one million hectares by two thousand thirty-one, build small rural earth dams with micro-turbines, and involve local water users' associations in canal care.",
+          "accessibleDescription": "Editorial 16:9 illustration of irrigation water flowing through channels into lush green farmland with a reservoir visible in the distance.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 18, 20, 43 (PDF pp. 18, 21, 43)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Flowing irrigation channel",
+            "water sluice gate",
+            "irrigated crop beds",
+            "reservoir and hills"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "07-agri-scene-04",
+          "topicId": "agriculture",
+          "title": "Mechanisation, Tractor Hiring Units and Bank of Agriculture Credit",
+          "readingText": "The manifesto provides tractor hiring units across all 774 local governments and cluster mechanisation centres, incentivises local farm machinery/input production, supports cooperatives, funds the announced ₦1.5 trillion Bank of Agriculture recapitalisation for semi-commercial lending with farm insurance, and works toward guaranteed produce prices.",
+          "narrationScript": "Affordable land preparation and timely credit help farmers plant on schedule and protect against shocks. The NDC proposes tractor hiring units across local governments, local machinery incentives, farm insurance, and funding the Bank of Agriculture recapitalisation.",
+          "accessibleDescription": "Editorial 16:9 scene of farm machinery and workers in a cooperative agricultural setting under natural daylight.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 17–18, 20 (PDF pp. 17–18, 21)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Farm implement/tractor",
+            "cooperative workers",
+            "prepared field rows",
+            "trees and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "07-agri-scene-05",
+          "topicId": "agriculture",
+          "title": "Commercial Farms Co-Located with Processing and Export Standards",
+          "readingText": "The manifesto encourages large commercial farms in every geopolitical zone—especially in the North—each linked to a nearby processing plant (such as Niger State ginger feeding a neighbouring processing plant), while keeping smallholders central and building export terminals, testing labs, and certification.",
+          "narrationScript": "Linking large farms to nearby processing plants cuts spoilage and builds local agro-industry while smallholders remain vital. The NDC proposes zone-based commercial farming paired with nearby processing, testing labs, and export certification.",
+          "accessibleDescription": "Editorial 16:9 illustration of harvested crops near an agro-processing facility with trees and daylight behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 17–18, 28 (PDF pp. 17–18, 28)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Harvested produce",
+            "processing plant entrance",
+            "transport bay",
+            "trees and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "07-agri-scene-06",
+          "topicId": "agriculture",
+          "title": "Modern Livestock Systems, Ranches and Dairy",
+          "readingText": "Treating livestock as both food and peace policy, the manifesto promotes modern livestock systems—including ranches developed voluntarily with willing states and communities, forage production, dairy, and animal vaccination and tagging—while judging the Ministry of Livestock Development by output.",
+          "narrationScript": "Modern livestock management can support both food supply and peaceful land use. The NDC proposes voluntary ranching with willing states and communities, forage and dairy development, animal vaccination and tagging, and judging livestock agencies by real results.",
+          "accessibleDescription": "Editorial 16:9 illustration of cattle grazing in a well-tended pasture with a stockperson and open grassland behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto p. 19 (PDF p. 19)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Cattle in pasture",
+            "stockperson/herder",
+            "forage and water trough",
+            "open grassland"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "07-agri-scene-07",
+          "topicId": "agriculture",
+          "title": "Economic Tree Planting, Desertification and Erosion Control",
+          "readingText": "The manifesto proposes planting about 2.5 million economic trees every year in every state—such as cashew, cocoa, oil palm, shea, gum arabic, and moringa—alongside large-scale tree planting and Lake Chad Basin restoration to fight desertification and gully erosion, while noting a broader partnership goal of 10 million economic trees per state and FCT for medium-to-long-term revenue.",
+          "narrationScript": "Economic trees protect soil against erosion and desertification while generating income and export value over time. The NDC proposes planting around two and a half million economic trees yearly across states, backing Lake Chad restoration, and scaling tree planting for long-term livelihoods.",
+          "accessibleDescription": "Editorial 16:9 scene of community members planting young tree saplings in fertile soil with green rows behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 18, 43, 67 (PDF pp. 18, 43, 68)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Tree saplings and planting tools",
+            "community planters",
+            "planted rows",
+            "hills and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "topicId": "roads-infrastructure",
+      "title": "Roads & Infrastructure",
+      "editorialStatus": "draft",
+      "scenes": [
+        {
+          "id": "08-infra-cover",
+          "topicId": "roads-infrastructure",
+          "title": "Integrated Nigerian Transport and Urban Infrastructure",
+          "readingText": "In Pillar 7, the NDC proposes building and repairing what moves people, goods, and water most cheaply at transparent prices. It calls for value-for-money audits, rehabilitating existing federal roads, expanding rail and ports, bringing safe water to underserved areas, and widening housing and land titling.",
+          "narrationScript": "Practical infrastructure lowers the cost of food, trade, and daily travel. The NDC proposes independent project audits, fixing existing federal roads, expanding rail and port efficiency, completing water schemes, and broadening access to housing and land titles.",
+          "accessibleDescription": "Painterly 4:3 editorial illustration showing integrated road and rail transport alongside homes, green spaces, and daylight.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 41–44 (PDF pp. 41–45)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Road and rail corridor",
+            "housing and trees",
+            "transit movement",
+            "horizon and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "08-infra-scene-01",
+          "topicId": "roads-infrastructure",
+          "title": "Rehabilitating Existing Federal Roads and Highway Concessions",
+          "readingText": "The manifesto prioritises rehabilitating existing federal roads first, uses transparent build-operate-transfer concessions backed by a joint Highway Trust Fund (federal, state, and private capital), and builds motorway rest areas with fuel, food, clinics, and emergency services.",
+          "narrationScript": "Fixing worn roads that people already use every day gives high return on public money. The NDC proposes prioritizing federal road rehabilitation, using transparent concessions with a Highway Trust Fund, and adding rest areas with clinics, fuel, food, and emergency help.",
+          "accessibleDescription": "Editorial 16:9 illustration of a smooth highway with vehicles and a shaded rest area beside green hills.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 42, 44 (PDF pp. 42, 45)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Repaired road surface",
+            "vehicles in motion",
+            "highway rest area",
+            "green hills and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "08-infra-scene-02",
+          "topicId": "roads-infrastructure",
+          "title": "Value-for-Money Audits and Open Competitive Contracting",
+          "readingText": "Highlighting the ~₦15 trillion Lagos-Calabar Coastal Highway awarded without open competitive tender, the manifesto commissions independent value-for-money audits of all major ongoing infrastructure projects (published openly) and makes open competitive bidding mandatory for new contracts.",
+          "narrationScript": "Major public projects deserve transparent pricing and independent checks. The NDC proposes publishing independent value-for-money audits of major ongoing projects—including the Lagos-Calabar Coastal Highway—and requiring open competitive bidding on new contracts.",
+          "accessibleDescription": "Editorial 16:9 illustration of engineers reviewing plans in the foreground with an orderly infrastructure project in the middle ground.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 42, 44, 72 (PDF pp. 42, 45, 72)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Rolled plans and site notes",
+            "engineers reviewing progress",
+            "construction site",
+            "hills and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "08-infra-scene-03",
+          "topicId": "roads-infrastructure",
+          "title": "National and Regional Railway Corridors",
+          "readingText": "The manifesto revives rail to move freight and passengers cheaply, links ports to free zones and industrial parks, supports state-built railways under constitutional powers (with federal track-laying and private train operations), and advances Kano-Katsina-Maradi, Kaduna-Kano, the Port Harcourt-Maiduguri Eastern Corridor, and the proposed Lagos-Maiduguri high-speed corridor.",
+          "narrationScript": "Connecting ports, industrial hubs, and regions by rail cuts transport costs for goods and travellers. The NDC proposes linking ports to industrial estates, supporting state rail initiatives, and advancing major corridors across Nigeria.",
+          "accessibleDescription": "Editorial 16:9 illustration of railway tracks and a train moving through open countryside under natural daylight.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 42–43 (PDF pp. 42–43)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Rail tracks and ballast",
+            "train moving along line",
+            "corridor embankment",
+            "countryside and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "08-infra-scene-04",
+          "topicId": "roads-infrastructure",
+          "title": "Port Decongestion and 72-Hour Cargo Clearance",
+          "readingText": "Noting 18–21 days to clear a container at a Nigerian port versus four days in Cotonou, the manifesto targets clearance within 72 hours of berthing by making the National Single Window work, reducing port agencies, running rail to inland dry ports, using other ports more fully, and publishing dwell times monthly.",
+          "narrationScript": "Slow port clearance drives up import and production costs across the country. The NDC targets cargo clearance within seventy-two hours of berthing through a working National Single Window, fewer overlapping port agencies, rail links to dry ports, and monthly dwell-time reporting.",
+          "accessibleDescription": "Editorial 16:9 scene of port and waterway logistics with cargo handling in the foreground and vessels and cranes behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 42–44 (PDF pp. 42–44)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Quay cargo and containers",
+            "logistics workers",
+            "vessels on water",
+            "port cranes and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "08-infra-scene-05",
+          "topicId": "roads-infrastructure",
+          "title": "River Ports, Niger Dredging and Inland Waterways",
+          "readingText": "The manifesto brings idle river ports at Baro, Onitsha, and Lokoja into regular cargo use with road/rail links and working concessions, completes the port at Idah, builds Benue River ports at Makurdi, Ibi, and Yola, and dredges and maintains the River Niger channel to Baro.",
+          "narrationScript": "Nigeria's major rivers can carry bulk cargo into the interior if channels and river ports are put to work. The NDC proposes dredging the River Niger to Baro, linking Baro, Onitsha, and Lokoja to road and rail, and developing river ports along the Benue.",
+          "accessibleDescription": "Editorial 16:9 illustration of river cargo activity at a waterway port with calm river water and trees behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 43–44 (PDF pp. 43–44)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "River boat/barge and dock",
+            "port workers",
+            "river channel",
+            "trees and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "08-infra-scene-06",
+          "topicId": "roads-infrastructure",
+          "title": "Aviation Regulation, Air Cargo Gateways and Transport Oversight",
+          "readingText": "The manifesto passes and staffs the long-delayed National Transport Commission as an independent regulator, reviews Bilateral Air Services Agreements for fair reciprocity and domestic aviation competitiveness/safety, and develops new international air gateways linked to cargo terminals for farm produce and manufactured exports.",
+          "narrationScript": "Better air links and clear transport regulation help perishable produce and local goods reach distant markets faster. The NDC proposes staffing the National Transport Commission, ensuring fair aviation reciprocity, and expanding air cargo gateways for farm and industrial exports.",
+          "accessibleDescription": "Editorial 16:9 illustration of cargo handling on an airport apron with terminal buildings and open sky behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto p. 43 (PDF p. 43)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Air-cargo containers",
+            "airport apron",
+            "aircraft and terminal",
+            "open sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "08-infra-scene-07",
+          "topicId": "roads-infrastructure",
+          "title": "Clean Water, Sanitation and Flood/Environmental Protection",
+          "readingText": "Working with states, the manifesto completes abandoned water-supply schemes and brings safe water and sanitation to underserved communities—starting where cholera and diarrhoea hit hardest—while using dams for water, irrigation, fish farming, and hydropower and building flood controls.",
+          "narrationScript": "Safe water and flood protection safeguard health and livelihoods in towns and river communities. The NDC proposes completing stalled water schemes, prioritizing high-disease areas, using dams for multiple community needs, and building flood defences.",
+          "accessibleDescription": "Editorial 16:9 illustration of residents collecting clean water at a community tap with green trees and homes behind.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 43–44 (PDF pp. 43–44)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Community water tap/standpipe",
+            "water containers",
+            "residents collecting water",
+            "neighborhood trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "08-infra-scene-08",
+          "topicId": "roads-infrastructure",
+          "title": "Affordable Housing, Mortgage Access and Model Towns",
+          "readingText": "The manifesto reforms the Federal Mortgage Bank, opens access to the National Housing Fund for contributors, partners with private developers and mortgage banks to deliver affordable mass housing and model new towns in every state and the FCT, and publishes annual mortgage figures by state.",
+          "narrationScript": "Workers who contribute to the housing fund should have a real chance at affordable homes. The NDC proposes reforming mortgage access, partnering on affordable housing and model towns across states, and publishing housing progress by state.",
+          "accessibleDescription": "Editorial 16:9 scene of a family outside a well-kept home in a calm neighborhood with trees and daylight.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto p. 44 (PDF p. 44)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Family by home entrance",
+            "residential facade and garden",
+            "neighborhood street",
+            "open sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "08-infra-scene-09",
+          "topicId": "roads-infrastructure",
+          "title": "Digital Land Titling for Household and Business Collateral",
+          "readingText": "Across Pillars 2 and 7, the manifesto works with state governments to fund and complete digital land titling and publish the number of titles issued in each state so millions of Nigerians can use land rights as collateral.",
+          "narrationScript": "Clear, verifiable land titles help turn property into security and credit opportunity. The NDC proposes partnering with states on digital land titling, publishing titles issued per state, and enabling secure tenure for families and producers.",
+          "accessibleDescription": "Editorial 16:9 scene of a resident and surveyor checking property plot boundaries in a daylight neighborhood.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 18, 44 (PDF pp. 18, 44)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Resident and surveyor",
+            "plot survey markers",
+            "neighborhood homes",
+            "trees and sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "topicId": "governance-technology",
+      "title": "Governance & Technology",
+      "editorialStatus": "draft",
+      "scenes": [
+        {
+          "id": "09-govtech-cover",
+          "topicId": "governance-technology",
+          "title": "Transparent Civic Institutions and Digital Public Access",
+          "readingText": "Combining Pillars 8 and 11, the NDC proposes accountable institutions, direct funding for all 774 local councils, credible elections, fibre broadband via Project BRIDGE, 50 online/agent federal services, and open public data so citizens can see how government works.",
+          "narrationScript": "Honest governance and modern digital tools work best together when citizens can see what government does. The NDC combines institutional accountability, local council autonomy, credible elections, broadband expansion, online public services, and open contracting.",
+          "accessibleDescription": "Painterly 4:3 editorial illustration of citizens in a sunlit civic courtyard approaching a public building surrounded by trees.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 45–48, 57–61 (PDF pp. 45–49, 57–62)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Citizens with devices",
+            "civic building entrance",
+            "courtyard trees",
+            "bright sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "09-govtech-scene-01",
+          "topicId": "governance-technology",
+          "title": "Cutting Cost of Governance and Rebuilding Merit Civil Service",
+          "readingText": "On day one, the manifesto cuts pay, allowances, convoys, and foreign travel for the President, Vice-President, and political appointees, publishes the new figures, harmonises public pay with teachers, health workers, and security personnel, and rebuilds a merit-based civil service.",
+          "narrationScript": "Cutting waste starts at the top of government. The NDC proposes reducing political pay, convoys, and foreign travel on day one, publishing the savings, aligning public pay more fairly, and rebuilding a merit-driven civil service.",
+          "accessibleDescription": "Editorial 16:9 illustration of public servants arriving calmly at a civic building with modest transport and green trees.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 46, 69 (PDF pp. 46, 70)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Modest vehicle",
+            "civil servants walking",
+            "office entrance",
+            "trees and daylight"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "09-govtech-scene-02",
+          "topicId": "governance-technology",
+          "title": "Independent Auditing, Special Counsel, Whistleblowers and Asset Recovery",
+          "readingText": "The manifesto enacts the Federal Audit Service Bill for Auditor-General independence, seeks constitutional amendments separating Attorney-General from Minister of Justice and creating an independent Office of Special Counsel, enacts a Whistleblower Protection Act, publishes asset declarations, and channels recovered assets to schools, clinics, and youth innovation.",
+          "narrationScript": "Independent checks keep power accountable regardless of who holds office. The NDC proposes enacting federal audit independence, creating a shielded Special Counsel, protecting whistleblowers by law, publishing asset declarations, and directing recovered funds to schools, clinics, and young founders.",
+          "accessibleDescription": "Editorial 16:9 illustration of audit books and files on a table inside a formal, well-lit accountability chamber.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 46–47, 58 (PDF pp. 46–48, 58)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Audit ledgers and books",
+            "chamber seating",
+            "architectural pillars",
+            "natural daylight"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "09-govtech-scene-03",
+          "topicId": "governance-technology",
+          "title": "Local Council Autonomy, Federalism and Ward Committees",
+          "readingText": "Highlighting that no local council received direct Federation Account payments in NULGE's September 2026 report despite the July 2024 Supreme Court ruling, the manifesto enforces direct funding for all 774 councils, reviews legislative lists with states, pursues consensus restructuring, and sets up ward development committees across all 8,809 wards.",
+          "narrationScript": "Local councils are closest to citizens, yet their funds have been held back. The NDC proposes enforcing direct payments to all seven hundred and seventy-four local councils, reviewing powers with states, and forming ward committees across all wards to track projects.",
+          "accessibleDescription": "Editorial 16:9 scene of local ward committee members meeting outdoors near a community project site.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 46–48 (PDF pp. 46–49)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Ward committee members",
+            "local project site",
+            "community structures",
+            "open sky"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "09-govtech-scene-04",
+          "topicId": "governance-technology",
+          "title": "Credible Elections, Mandatory Electronic Transmission and Diaspora Voting",
+          "readingText": "To close the \"communication failure\" override loophole in the Electoral Act 2026, the manifesto makes electronic result transmission genuinely mandatory with satellite backup and logged/certified exceptions, puts real-time public viewing in law, seeks independent INEC appointment reforms, creates an Electoral Offences Commission, requires petitions before swearing-in, and enables diaspora voting by 2031.",
+          "narrationScript": "Confidence in democracy depends on rules that cannot be bypassed on election day. The NDC proposes closing the manual-override loophole by making electronic result transmission mandatory, establishing an Electoral Offences Commission, resolving petitions before swearing-in, and extending voting to Nigerians abroad by two thousand thirty-one.",
+          "accessibleDescription": "Editorial 16:9 illustration of Nigerian citizens waiting calmly and orderly at a daytime polling location surrounded by trees.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 7, 47–48, 60–61 (PDF pp. 7, 47–49, 60–62)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Voters in orderly line",
+            "polling canopy and tables",
+            "officials",
+            "neighborhood trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "09-govtech-scene-05",
+          "topicId": "governance-technology",
+          "title": "Open Data, NOCOPO E-Procurement and Press/Speech Freedoms",
+          "readingText": "The manifesto publishes FEC decisions weekly and budgets, contracts, and payments as open machine-readable data, makes full NOCOPO contract publication a legal duty from late 2027 (100% above-threshold procurement by May 2029), protects press freedom and social media without bans, and obeys court orders.",
+          "narrationScript": "Citizens and journalists should be able to follow public decisions and contracts in the open. The NDC proposes weekly cabinet disclosures, legally binding full contract publication, respect for court orders, and protection for press and online expression without platform bans.",
+          "accessibleDescription": "Editorial 16:9 scene of a citizen reading public information in a bright library space with other readers in the background.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 46–48, 59–61 (PDF pp. 46–48, 59–62)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Reader with tablet and guide",
+            "reading tables",
+            "sunlit shelves",
+            "calm interior"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "09-govtech-scene-06",
+          "topicId": "governance-technology",
+          "title": "Project BRIDGE Broadband and Affordable Data Access",
+          "readingText": "Highlighting that actual internet usage is about 45% despite higher subscription numbers, the manifesto fast-tracks Project BRIDGE to bring fibre broadband to every state capital, tertiary institution, and major town (and connects schools, clinics, and council offices), cuts operator cost barriers, keeps off the 5% telecom excise, and targets a basic data basket at 5% of income for the poorest 40%.",
+          "narrationScript": "Reliable, affordable internet is essential for learning, work, and modern services. The NDC proposes advancing Project BRIDGE fibre broadband to state capitals, campuses, towns, schools, and clinics, cutting operator cost barriers without new call or data taxes, and bringing basic data costs down gradually.",
+          "accessibleDescription": "Editorial 16:9 illustration of a network technician servicing connectivity hardware along a sunlit Nigerian street.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 43, 58–61 (PDF pp. 43, 58–62)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Network technician and gear",
+            "street connectivity node",
+            "town street",
+            "daylight and trees"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "09-govtech-scene-07",
+          "topicId": "governance-technology",
+          "title": "50 Digital Public Services, Local Cloud Hosting and Data Protection",
+          "readingText": "The manifesto makes the 50 most-used federal services completable online or via accredited local agents, links agencies under the Nigeria Data Protection Act with citizen visibility and independent review, runs a 100-day review of government IT spending, moves agencies onto cloud services in Nigerian data centres, and pays verified transfers into NIN-verified accounts.",
+          "narrationScript": "Digital public services should save time while protecting personal data. The NDC proposes putting fifty top federal services online or through local agents, hosting government cloud services in Nigerian data centres, and linking systems safely under the Nigeria Data Protection Act.",
+          "accessibleDescription": "Editorial 16:9 scene of a citizen using a digital service with a local agent in a bright, orderly setting.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 59–61 (PDF pp. 59–62)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Digital device",
+            "citizen and local agent",
+            "service desk",
+            "bright window"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "09-govtech-scene-08",
+          "topicId": "governance-technology",
+          "title": "Tech Entrepreneurship, Startup Act Portal and Digital Skills",
+          "readingText": "The manifesto creates a predictable, light-touch startup environment, turns the Startup Act portal into a fast one-stop shop for registration and incentives, coordinates investor entry, funds digital skills training aiming for at least 60% in work or self-employment 12 months later, and finances digital commitments mainly from existing committed/earmarked funds without new consumer taxes.",
+          "narrationScript": "Young Nigerians are already building digital products and services. The NDC proposes a predictable startup regime, a faster Startup Act portal, publicly funded digital skills training tied to job outcomes, and funding digital plans from existing earmarked sources rather than new consumer taxes.",
+          "accessibleDescription": "Editorial 16:9 illustration of young Nigerian technologists collaborating around laptops in a bright workspace.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 58–61 (PDF pp. 58–62)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Founders/learners and laptops",
+            "notes and desk",
+            "teammates",
+            "bright studio"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        },
+        {
+          "id": "09-govtech-scene-09",
+          "topicId": "governance-technology",
+          "title": "Nigerian AI Capability, Science Council and Creative Industries",
+          "readingText": "The manifesto scales up and funds the Nigerian-language AI model launched in 2025 with shared public computing and open datasets, sets a public AI risk register and cybersecurity standards, chairs a quarterly science and technology council, moves R&D toward 0.5% of GDP, and enforces copyright and export support for Nollywood, music, and fashion.",
+          "narrationScript": "Nigeria can shape technology and creative exports rather than only renting tools or losing value to piracy. The NDC proposes scaling Nigerian-language AI and shared computing, setting AI and cybersecurity safeguards, chairing a science and technology council, and backing film, music, and fashion creators.",
+          "accessibleDescription": "Editorial 16:9 scene of researchers and creators collaborating with digital and creative tools in a bright studio.",
+          "sourceReferences": [
+            {
+              "documentId": "original-manifesto",
+              "label": "Manifesto pp. 9, 59–61 (PDF pp. 9, 59–62)",
+              "pdfPages": [],
+              "verification": "unverified"
+            }
+          ],
+          "illustrationId": null,
+          "animationId": null,
+          "audioTracks": [],
+          "hotspots": [],
+          "hotspotDraftSubjects": [
+            "Workstations and creative gear",
+            "researchers/creators",
+            "collaborative room",
+            "bright daylight"
+          ],
+          "claimType": "proposal",
+          "verification": "unverified"
+        }
+      ],
+      "videos": []
+    }
+  ]
+}

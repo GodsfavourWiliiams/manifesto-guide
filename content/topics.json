@@ -1,0 +1,65 @@
+[
+  {
+    "id": "electricity-energy",
+    "slug": "electricity-energy",
+    "title": "Electricity & Energy",
+    "plannedIllustrations": 8,
+    "order": 1
+  },
+  {
+    "id": "food-cost-of-living",
+    "slug": "food-cost-of-living",
+    "title": "Food & Cost of Living",
+    "plannedIllustrations": 7,
+    "order": 2
+  },
+  {
+    "id": "security-safety",
+    "slug": "security-safety",
+    "title": "Security & Safety",
+    "plannedIllustrations": 8,
+    "order": 3
+  },
+  {
+    "id": "jobs-business",
+    "slug": "jobs-business",
+    "title": "Jobs & Business",
+    "plannedIllustrations": 8,
+    "order": 4
+  },
+  {
+    "id": "education",
+    "slug": "education",
+    "title": "Education",
+    "plannedIllustrations": 7,
+    "order": 5
+  },
+  {
+    "id": "healthcare",
+    "slug": "healthcare",
+    "title": "Healthcare",
+    "plannedIllustrations": 7,
+    "order": 6
+  },
+  {
+    "id": "agriculture",
+    "slug": "agriculture",
+    "title": "Agriculture",
+    "plannedIllustrations": 8,
+    "order": 7
+  },
+  {
+    "id": "roads-infrastructure",
+    "slug": "roads-infrastructure",
+    "title": "Roads & Infrastructure",
+    "plannedIllustrations": 10,
+    "order": 8
+  },
+  {
+    "id": "governance-technology",
+    "slug": "governance-technology",
+    "title": "Governance & Technology",
+    "plannedIllustrations": 10,
+    "order": 9
+  }
+]
