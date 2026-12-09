@@ -2,7 +2,7 @@ import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { getExperienceMedia } from "@/lib/content/server";
 import { isEditorialReview } from "@/lib/content/review";
 import { idSchema } from "@/lib/content/schema";
-import { serveMedia } from "@/lib/media-response";
+import { serveMedia, sliceByteStream } from "@/lib/media-response";
 import { staticMediaPath } from "@/lib/content/media-delivery";
 
 async function handle(request: Request, { params }: { params: Promise<{ id: string }> }) {
@@ -24,12 +24,10 @@ async function handle(request: Request, { params }: { params: Promise<{ id: stri
       const { env } = await getCloudflareContext({ async: true });
       if (!env.ASSETS) throw new Error("Static assets binding is missing");
       const url = new URL(staticMediaPath(asset), request.url);
-      const headers = new Headers();
-      if (range) headers.set("Range", `bytes=${range.offset}-${range.offset + range.length - 1}`);
-      const file = await env.ASSETS.fetch(new Request(url, { headers }));
+      const file = await env.ASSETS.fetch(new Request(url));
       if (file.status === 404) return null;
-      if (file.status !== (range ? 206 : 200)) throw new Error("Unexpected static media response");
-      return file.body;
+      if (file.status !== 200 || !file.body) throw new Error("Unexpected static media response");
+      return range ? sliceByteStream(file.body, range) : file.body;
     });
     if (isEditorialReview()) response.headers.set("Cache-Control", "private, no-store");
     return response;

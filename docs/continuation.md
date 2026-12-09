@@ -62,6 +62,12 @@ Use **Build: `npm run build`** and **Preview: `npx wrangler preview`** for the d
 3. Videos: `npm ci`, `npm run check`, `npm run build`; `npm run dev` serves Studio on 3100. The first render may download Remotion's browser. Read the installed Remotion skill before engine changes.
 4. To refresh media, install FFmpeg/ffprobe, run `npm run render:web` and `npm run handoff:export` in videos, then `npm run media:import -- ../manifesto-videos/out/guide-handoff ../manifesto-videos/public ../manifesto-videos/out/web` in the guide. The importer creates smaller delivery copies for oversized MP4s, records their hashes/durations and retains draft status. CI only validates/bundles prepared files; it does not transcode.
 
+## Latest storage-removal validation
+
+`npm run check` passed lint, TypeScript, content validation, all 13 tests and all 144 delivery-file hash/size checks. `npm run build` produced the Worker and bundled the 10 publishable illustrations. The local Worker returned their exact bytes, partial ranges, attachment headers and conditional 304 responses. All four local-review films passed byte-range and caption endpoint checks; unpublished films were absent from public routes and direct static URLs. All four 720p films decoded without errors (about 23.2–23.3 MiB each); the delivery inventory totals about 373.4 MiB. Original masters were preserved.
+
+Browser control was unavailable during this pass, so no fresh visual screenshot or Safari sign-off was obtained. No remote upload, deployment, commit or push was performed by the agent. During the work, the local branch advanced to `41a9bf2`, which tracks all 144 `media/` files. The subsequent streamed-range fix, its tests and final documentation updates remain uncommitted at this checkpoint; include them in the next reviewed change. Remote synchronization was not checked.
+
 ## Outstanding verification and next actions
 
 - The previous Safari screenshot captured a blank video surface while controls/captions worked. The served MP4 decoded correctly and Chrome showed artwork, but Safari playback still needs investigation; do not claim cross-browser playback is fully signed off.

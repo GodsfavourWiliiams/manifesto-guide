@@ -1,6 +1,40 @@
 import type { MediaAsset } from "./content/schema";
 
 export type ByteRange = { offset: number; length: number };
+
+// ASSETS returns full bodies, even for Range requests. Slice its stream without
+// buffering an entire film, and stop reading as soon as the range is complete.
+export function sliceByteStream(body: ReadableStream<Uint8Array>, range: ByteRange): ReadableStream<Uint8Array> {
+  const reader = body.getReader();
+  let skipped = 0;
+  let remaining = range.length;
+  return new ReadableStream<Uint8Array>({
+    async pull(controller) {
+      try {
+        while (remaining > 0) {
+          const { value, done } = await reader.read();
+          if (done) throw new Error("Static media ended before the requested range");
+          const start = Math.max(0, range.offset - skipped);
+          skipped += value.byteLength;
+          if (start >= value.byteLength) continue;
+          const chunk = value.subarray(start, start + remaining);
+          remaining -= chunk.byteLength;
+          controller.enqueue(chunk);
+          if (remaining === 0) {
+            controller.close();
+            await reader.cancel();
+          }
+          return;
+        }
+      } catch (error) {
+        controller.error(error);
+        await reader.cancel(error);
+      }
+    },
+    cancel(reason) { return reader.cancel(reason); },
+  });
+}
+
 export function parseByteRange(value: string | null, size: number): ByteRange | null | "invalid" {
   if (!value) return null;
   const match = /^bytes=(\d*)-(\d*)$/.exec(value);

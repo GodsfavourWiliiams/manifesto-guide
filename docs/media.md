@@ -6,7 +6,7 @@ The user declined a storage subscription/card on 9 December 2026. Media now live
 
 - `media/`: independent delivery copies, intended to be committed with the application. Includes all 144 registered files so another laptop can run local review after checkout.
 - `content/media.json`: IDs, relative paths, MIME types, byte counts, hashes, dimensions, durations and publication status. No storage-specific keys.
-- `/media/[id]`: stable application URL, with byte-range seeking, HEAD, conditional GET and download headers. Development streams local files; the Worker streams from its ASSETS binding.
+- `/media/[id]`: stable application URL, with byte-range seeking, HEAD, conditional GET and download headers. Development streams local files; the Worker streams from its ASSETS binding. Static Assets does not natively honor Range, so the media route slices the stream and cancels unused bytes without buffering a whole film.
 - `.open-next/assets/media-content/`: generated deployment files. The build copies only publishable records, using the same predicate as the public media route. Draft assets are not included, even though their delivery copies are in the source repository.
 
 The ten design illustrations are currently publishable. The first four topics' text and production media retain their existing draft/unpublished flags. Copying or resizing files does not approve content. Approval requires updating the locale, topic and asset records after review; the next build then includes approved files automatically. Local `npm run dev:review` remains development-only.

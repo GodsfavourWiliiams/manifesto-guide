@@ -1,6 +1,6 @@
 # Historical validation notes
 
-These are earlier snapshots, not the current delivery setup. See [continuation](continuation.md) and [media delivery](media.md) for current status.
+Latest checks: see the storage-removal validation in continuation.md (13 tests, all 144 files, a complete OpenNext build and local Worker media checks). The sections below are earlier snapshots, not the current delivery setup. See [continuation](continuation.md) and [media delivery](media.md) for current status.
 
 # UI branch validation — 9 December 2026
 

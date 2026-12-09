@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { parseByteRange, serveMedia, type ByteRange } from "../src/lib/media-response";
+import { parseByteRange, serveMedia, sliceByteStream, type ByteRange } from "../src/lib/media-response";
 import { media } from "../src/lib/content/data";
 import { canDeliverMedia } from "../src/lib/content/media-delivery";
 
@@ -45,4 +45,23 @@ test("conditional requests and If-Range keep media cache and seeking consistent"
   const stale = await serveMedia(new Request("https://example.com/media/test", { headers: { Range: "bytes=10-19", "If-Range": '"old"' } }), asset, body);
   assert.equal(stale.status, 200);
   assert.equal((await stale.arrayBuffer()).byteLength, 100);
+});
+
+test("static range streaming crosses chunks and cancels the unused body", async () => {
+  let cancelled = false;
+  let position = 0;
+  const stream = new ReadableStream<Uint8Array>({
+    pull(controller) {
+      controller.enqueue(Uint8Array.from([position++, position++, position++, position++]));
+    },
+    cancel() { cancelled = true; },
+  });
+  const result = await new Response(sliceByteStream(stream, { offset: 6, length: 5 })).arrayBuffer();
+  assert.deepEqual([...new Uint8Array(result)], [6, 7, 8, 9, 10]);
+  assert.equal(cancelled, true);
+});
+
+test("static range streaming rejects truncated files", async () => {
+  const body = new Response(new Uint8Array(3)).body!;
+  await assert.rejects(new Response(sliceByteStream(body, { offset: 2, length: 4 })).arrayBuffer(), /ended before/);
 });
