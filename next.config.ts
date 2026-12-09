@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   images: {
+    qualities: [35, 85],
     // Only this app's allowlisted R2 media route; no arbitrary remote fetches.
     remotePatterns: [],
     localPatterns: [{ pathname: "/media/**", search: "" }],

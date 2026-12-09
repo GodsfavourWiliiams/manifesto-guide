@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   // Required for per-request nonce injection; do not cache HTML across users.
   await connection();
-  return <html lang="en"><body>
+  return <html lang="en" data-scroll-behavior="smooth"><body>
     <a className="skip-link" href="#main">Skip to content</a>
     <AnimationProvider>{children}</AnimationProvider>
   </body></html>;

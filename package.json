@@ -23,6 +23,9 @@
     "media:upload": "node --import tsx scripts/upload-media.ts"
   },
   "dependencies": {
+    "@fontsource-variable/crimson-pro": "5.3.1",
+    "@fontsource-variable/recursive": "5.3.1",
+    "@fontsource-variable/spline-sans-mono": "5.3.1",
     "@gsap/react": "2.1.2",
     "@opennextjs/cloudflare": "1.20.20",
     "gsap": "3.15.1",

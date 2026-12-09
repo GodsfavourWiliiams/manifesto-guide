@@ -1,3 +1,16 @@
+# UI branch validation — 9 December 2026
+
+- Lint, TypeScript, content validation and six existing tests pass: nine topics, 85 production records, 105 media records and five locale files.
+- Next.js production build and OpenNext Cloudflare bundle complete locally. OpenNext still warns that Node.js proxy support is experimental.
+- Chrome inspection covers the desktop homepage and compact language popover, the 393px mobile homepage without hero artwork, compact mobile popover and topic toolbar, and Read/Listen/Watch preview screens. Header menus use native nonmodal popovers; Escape dismisses them.
+- Corrected image-quality configuration, headline word spacing, mobile toolbar wrapping and placeholder/control overlap during inspection.
+- Ten downloaded temporary illustrations are in local R2. Original scene artwork and original full-page reference screenshots remain missing, so exact screenshot matching and finished topic media verification remain pending.
+- The public Google Drive source link is wired as supplied. Document access and editorial contents have not been independently verified.
+- AI answers, translations, production media publication and offline reading remain inactive. No remote Cloudflare resources were provisioned or deployed.
+- GitHub-hosted checks were previously blocked before execution by an account billing lock; local validation is the current evidence.
+
+## Earlier foundation checks
+
 # Foundation validation
 
 Validated locally on 9 December 2026 with Node.js 24.9.0.

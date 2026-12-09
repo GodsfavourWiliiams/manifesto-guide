@@ -1,7 +1,7 @@
 # Manifesto Guide
 
 - Standalone Next.js App Router application. Never import the sibling Remotion project or its dependencies at runtime or build time.
-- The user will supply Google Stitch screenshots and exports. Study every supplied design before implementing the visual interface. Do not invent a replacement design. Current pages are explicitly temporary setup screens.
+- The supplied homepage, Read, Listen and Watch HTML exports and design system are the visual source of truth. Ten downloaded illustrations are mapped in `content/design-assets.json`. Do not invent replacement artwork, policy claims or media availability. Separate topic scene exports and screenshot files are still missing.
 - Use exactly the nine topics in `content/topics.json`. Do not promote manifesto pillars into additional main topics.
 - Do not preserve backward compatibility. Remove obsolete paths instead of adding fallbacks or migrations.
 - Keep English editorial drafts in locale content; translations remain explicitly unavailable until supplied. Never silently show English as another language.

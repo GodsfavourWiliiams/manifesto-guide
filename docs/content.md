@@ -8,7 +8,7 @@ The supplied brief is preserved in `docs/source/production-brief.txt`, including
 - 73 scenes across the nine topics in `content/locales/en/topics.json`.
 - 12 supporting records in `content/locales/en/supporting.json`.
 - 24 illustration records have actual local images. The brief's reported 48 generated illustrations is a separate historical count; it is not local availability.
-- 95 staged media files are registered with sizes and SHA-256 hashes in `content/media.json`. They are unpublished and have not been uploaded to R2.
+- 105 media files are registered with sizes and SHA-256 hashes in `content/media.json`: 95 unpublished production assets and ten temporary design illustrations. Only those ten illustrations have been seeded into local R2. No remote upload has occurred.
 - Electricity has one completed landscape video. Food and Security have scene assets but no completed full video registered. Portrait and square versions are unavailable.
 
 ## Scene model
