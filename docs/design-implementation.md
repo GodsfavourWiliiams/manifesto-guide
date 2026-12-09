@@ -10,11 +10,11 @@ Subsequent user direction takes priority: use visible GSAP mount animations, anc
 
 Component styling now uses Tailwind utilities directly in TSX. The former component CSS rules were removed; `globals.css` contains theme tokens, self-hosted fonts, base styles and global accessibility rules. Retained class hooks support GSAP and scoped descendant utilities.
 
-Settings are hidden. Share is a labelled floating gold action with a brief GSAP entrance and an upward popover. It sits above the audio dock and video controls. The Roads and Governance cards are taller on desktop and occupy a full row on mobile.
+Settings are hidden. Share uses a brief GSAP entrance and an upward popover. On Listen and Watch it sits inside the bottom controls; elsewhere it floats at the bottom right. Mobile shows the icon without a text label. Save audio/video is available through the Share panel when media exists. The Roads and Governance cards are taller on desktop and occupy a full row on mobile.
 
-The audio dock stays fixed to the viewport. Mobile hides the duplicate narration language/voice selectors and shows a compact current caption beneath the controls. Desktop retains the selectors and full narration column. Mobile Watch fills the viewport below the header, keeps controls at the bottom of the player, and puts metadata, transcript and scenes behind an “About this video” disclosure. Actual video and poster images preserve their aspect ratio.
+The rounded audio dock stays fixed to the viewport. Playback speed cycles through supported rates using a button in the transport row. Mobile hides the duplicate narration language/voice selectors and shows a compact current caption beneath the controls. Desktop retains the selectors and full narration column. Mobile Watch fills the first viewport below the header, with centered controls in a rounded panel at the bottom of the player. Metadata, transcript and scenes follow in normal page flow. “About this video” scrolls to that section; users can also scroll there themselves. Actual video and poster images preserve their aspect ratio.
 
-Checked the rendered homepage on desktop and a 393 × 852 mobile viewport, including the taller cards and Share popover; checked desktop Read/Listen and mobile Listen/Watch, including the video details disclosure. Playback remains unavailable for unpublished media, so these checks validate layout and interactions, not completed media playback.
+Earlier browser checks covered the homepage on desktop and a 393 × 852 mobile viewport, desktop Read/Listen and mobile Listen/Watch. The latest centered, rounded video controls were visually reviewed on desktop. A fresh mobile interaction check was blocked by native browser-control errors; mobile layout and scroll-link changes passed code checks and the Cloudflare build. Playback remains unavailable for unpublished media, so these checks do not validate completed media playback.
 
 ## Assets
 

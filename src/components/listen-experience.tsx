@@ -10,6 +10,8 @@ import {
 import { locales } from "@/lib/locales";
 import { usePreferences } from "./animation-provider";
 import { Artwork, Icon } from "./ui";
+import { FloatingShare } from "./floating-share";
+import { MediaTimeline } from "./media-timeline";
 import { useCaptions, usePlayback } from "./media-hooks";
 
 export function ListenExperience({
@@ -19,6 +21,7 @@ export function ListenExperience({
   topic: Experience;
   available: Availability[];
 }) {
+  const speeds = [0.75, 1, 1.25, 1.5, 2];
   const [index, setIndex] = useState(0);
   const [voice, setVoice] = useState(topic.scenes[0].tracks[0]?.voice ?? "");
   const scene = topic.scenes[index];
@@ -180,8 +183,8 @@ export function ListenExperience({
           </section>
         </div>
       </main>
-      <footer className="audio-dock fixed inset-x-0 bottom-0 z-[30] bg-deep-ink [border-top:1px_solid_#b9d9ae26] py-3.5 max-md:h-[calc(224px_+_env(safe-area-inset-bottom))] max-md:[padding-block:12px_calc(12px_+_env(safe-area-inset-bottom))]">
-        <div className="page-shell w-full max-w-320 mx-auto px-8 max-md:px-6 dock-grid grid [grid-template-columns:3fr_6fr_3fr] items-center gap-4 max-lg:[grid-template-columns:1fr_2fr] max-md:grid-cols-1 max-md:[align-content:center] max-md:h-full max-md:gap-2">
+      <footer className="audio-dock fixed inset-x-3 bottom-[calc(12px+env(safe-area-inset-bottom))] z-30 rounded-[30px] border border-soft-sage/15 bg-deep-ink px-3 py-4 shadow-[0_16px_48px_#0005] md:inset-x-6 md:px-6 md:py-5">
+        <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-3 lg:grid-cols-[1fr_2fr_1fr]">
           <div className="dock-track flex items-center gap-3 min-w-0 [&_>_div:last-child]:min-w-0 [&_strong]:block [&_strong]:font-display [&_strong]:font-semibold [&_strong]:text-[16px] [&_strong]:leading-[24px] [&_strong]:overflow-hidden [&_strong]:whitespace-nowrap [&_strong]:text-ellipsis [&_span]:block [&_span]:text-soft-sage [&_span]:font-body [&_span]:font-medium [&_span]:text-[12px] [&_span]:leading-[16px] max-md:hidden">
             <div className="dock-thumbnail relative w-11 h-11 shrink-0 rounded-[12px] overflow-hidden [&_.artwork-empty_span]:hidden">
               <Artwork picture={scene.picture} sizes="44px" />
@@ -195,10 +198,18 @@ export function ListenExperience({
               </span>
             </div>
           </div>
-          <div className="dock-transport flex flex-col gap-1.5">
-            <div className="transport-buttons flex justify-center gap-4 items-center text-soft-sage max-md:gap-3.5">
+          <div className="dock-transport flex min-w-0 flex-col gap-3">
+            <div className="transport-buttons mx-auto flex w-full max-w-[420px] items-center justify-center gap-1 text-soft-sage md:gap-3">
               <button
-                className="icon-button inline-flex items-center justify-center shrink-0 w-9 h-9 p-0 rounded-full"
+                className="mr-auto inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-soft-sage/8 font-mono text-xs text-soft-sage transition-colors hover:bg-soft-sage/15"
+                aria-label={`Playback speed ${player.speed} times. Change speed`}
+                disabled={!track}
+                onClick={() => player.rate(speeds[(speeds.indexOf(player.speed) + 1) % speeds.length])}
+              >
+                {player.speed}×
+              </button>
+              <button
+                className="icon-button inline-flex size-8 shrink-0 items-center justify-center rounded-full transition-colors hover:bg-soft-sage/10 md:size-10"
                 disabled={index === 0}
                 aria-label="Previous scene"
                 onClick={() => changeScene(index - 1)}
@@ -206,7 +217,7 @@ export function ListenExperience({
                 <Icon name="skip_previous" />
               </button>
               <button
-                className="icon-button inline-flex items-center justify-center shrink-0 w-9 h-9 p-0 rounded-full"
+                className="icon-button inline-flex size-8 shrink-0 items-center justify-center rounded-full transition-colors hover:bg-soft-sage/10 md:size-10"
                 disabled={!track || !player.duration}
                 aria-label="Rewind 10 seconds"
                 onClick={() => player.seek(player.time - 10)}
@@ -214,7 +225,7 @@ export function ListenExperience({
                 <Icon name="replay_10" />
               </button>
               <button
-                className="play-button w-10 h-10 rounded-full inline-flex items-center justify-center bg-warm-gold text-deep-ink shrink-0 [&_.icon]:text-[28px]"
+                className="play-button inline-flex size-13 shrink-0 items-center justify-center rounded-full bg-warm-gold text-deep-ink shadow-[0_4px_20px_#d4a85325] transition-transform hover:scale-105 active:scale-95 [&_.icon]:text-[30px]"
                 disabled={!track}
                 aria-label={
                   player.playing ? "Pause narration" : "Play narration"
@@ -224,7 +235,7 @@ export function ListenExperience({
                 <Icon name={player.playing ? "pause" : "play_arrow"} />
               </button>
               <button
-                className="icon-button inline-flex items-center justify-center shrink-0 w-9 h-9 p-0 rounded-full"
+                className="icon-button inline-flex size-8 shrink-0 items-center justify-center rounded-full transition-colors hover:bg-soft-sage/10 md:size-10"
                 disabled={!track || !player.duration}
                 aria-label="Forward 10 seconds"
                 onClick={() => player.seek(player.time + 10)}
@@ -232,56 +243,20 @@ export function ListenExperience({
                 <Icon name="forward_10" />
               </button>
               <button
-                className="icon-button inline-flex items-center justify-center shrink-0 w-9 h-9 p-0 rounded-full"
+                className="icon-button inline-flex size-8 shrink-0 items-center justify-center rounded-full transition-colors hover:bg-soft-sage/10 md:size-10"
                 disabled={index === topic.scenes.length - 1}
                 aria-label="Next scene"
                 onClick={() => changeScene(index + 1)}
               >
                 <Icon name="skip_next" />
               </button>
+              <div className="ml-auto">
+                <FloatingShare inline title={scene.title} download={{ url: track?.url ?? null, label: "Save audio" }} />
+              </div>
             </div>
-            <div className="scrubber-row flex items-center gap-3 text-soft-sage font-mono font-medium text-[11px] leading-[16px] tabular-nums [&_input]:flex-1 [&_input]:min-w-0">
-              <span>{formatTime(player.time)}</span>
-              <input
-                type="range"
-                aria-label="Audio progress"
-                aria-valuetext={`${formatTime(player.time)} of ${formatTime(player.duration)}`}
-                min={0}
-                max={player.duration || 1}
-                value={player.time}
-                step={0.1}
-                disabled={!track || !player.duration}
-                onChange={(event) => player.seek(Number(event.target.value))}
-              />
-              <span>{formatTime(player.duration)}</span>
-            </div>
+            <MediaTimeline label="Audio progress" time={player.time} duration={player.duration} disabled={!track || !player.duration} onSeek={player.seek} />
           </div>
-          <div className="dock-actions flex justify-end items-center gap-2 [&_.pill]:bg-deep-forest [&_select]:bg-deep-forest max-lg:[grid-column:1/-1] max-lg:justify-center max-md:justify-center max-md:[&_.pill]:min-h-8 max-md:[&_.pill]:h-8 max-md:[&_.pill]:text-[11px]">
-            <select
-              aria-label="Playback speed"
-              disabled={!track}
-              value={player.speed}
-              onChange={(event) => player.rate(Number(event.target.value))}
-            >
-              {[0.75, 1, 1.25, 1.5, 2].map((rate) => (
-                <option value={rate} key={rate}>
-                  {rate}×
-                </option>
-              ))}
-            </select>
-            {track ? (
-              <a className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white" href={`${track.url}?download=1`} download>
-                <Icon name="download" />
-                Save audio
-              </a>
-            ) : (
-              <button className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white" disabled>
-                <Icon name="download" />
-                Save audio
-              </button>
-            )}
-          </div>
-          <div className="mobile-dock-caption hidden max-md:block max-md:text-center max-md:[border-top:1px_solid_#b9d9ae26] max-md:pt-2.5 max-md:text-soft-sage max-md:[&_p]:font-display max-md:[&_p]:font-medium max-md:[&_p]:text-[18px] max-md:[&_p]:leading-[24px] max-md:[&_p]:max-h-18 max-md:[&_p]:overflow-y-auto max-md:[&_p]:text-pretty" aria-label="Current narration caption">
+          <div className="mobile-dock-caption px-3 text-center text-soft-sage/85 md:hidden [&_p]:max-h-18 [&_p]:overflow-y-auto [&_p]:font-display [&_p]:text-[17px] [&_p]:leading-[23px] [&_p]:text-pretty" aria-label="Current narration caption">
             <p>{captionText}</p>
           </div>
           {player.error && (

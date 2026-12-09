@@ -111,10 +111,12 @@ export function SharePanel({
   title,
   films,
   poster,
+  download,
 }: {
   title: string;
   films: Film[];
   poster: Picture | null;
+  download?: { url: string | null; label: string };
 }) {
   const [format, setFormat] = useState<Film["format"]>(
     films[0]?.format ?? "landscape",
@@ -183,6 +185,15 @@ export function SharePanel({
       <button className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white pill-gold [&.pill-gold]:text-deep-ink [&.pill-gold]:bg-warm-gold [&.pill-gold]:border-transparent [&.pill-gold:hover:not(:disabled)]:text-deep-ink [&.pill-gold:hover:not(:disabled)]:bg-soft-sage" onClick={sharePage}><Icon name="ios_share" /> Share link</button>
       <button className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white" onClick={copyLink}>Copy link</button>
     </div>
+    {download && (download.url ? (
+      <a className="inline-flex items-center justify-center gap-2 rounded-full border border-soft-sage/25 px-4 py-2.5 text-sm text-soft-sage hover:border-warm-gold" href={`${download.url}?download=1`} download>
+        <Icon name="download" />{download.label}
+      </a>
+    ) : (
+      <button className="inline-flex items-center justify-center gap-2 rounded-full border border-soft-sage/25 px-4 py-2.5 text-sm text-soft-sage" disabled>
+        <Icon name="download" />{download.label} · unavailable
+      </button>
+    ))}
     {status && <p role="status" className="panel-note text-[13px] leading-[21px] text-[var(--muted)]">{status}</p>}
   </div>;
   return (

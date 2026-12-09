@@ -10,6 +10,8 @@ import {
 import { locales } from "@/lib/locales";
 import { usePreferences } from "./animation-provider";
 import { Artwork, Icon } from "./ui";
+import { FloatingShare } from "./floating-share";
+import { MediaTimeline } from "./media-timeline";
 import { usePlayback } from "./media-hooks";
 
 export function WatchExperience({
@@ -28,7 +30,6 @@ export function WatchExperience({
     { time: number; text: string }[]
   >([]);
   const [showTranscript, setShowTranscript] = useState(false);
-  const [showDetails, setShowDetails] = useState(false);
   const [screenError, setScreenError] = useState("");
   const film = topic.films.find((item) => item.format === format);
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -63,20 +64,17 @@ export function WatchExperience({
     );
   }
   return (
-    <main id="main" className="watch-layout relative mx-auto flex w-full max-w-7xl flex-col gap-10 px-8 pt-6 pb-12 max-md:min-h-0 max-md:flex-1 max-md:gap-0 max-md:p-0">
-      <button
-        type="button"
+    <main id="main" className="watch-layout relative mx-auto flex w-full max-w-7xl flex-col gap-10 px-8 pt-6 pb-12 max-md:gap-0 max-md:p-0">
+      <a
+        href="#watch-details"
         className="absolute top-4 left-4 z-20 inline-flex h-10 items-center gap-2 rounded-full border border-soft-sage/25 bg-deep-ink/90 px-4 text-xs text-soft-sage md:hidden"
-        aria-expanded={showDetails}
-        aria-controls="watch-details"
-        onClick={() => setShowDetails(!showDetails)}
       >
-        <Icon name={showDetails ? "close" : "menu_book"} />
-        {showDetails ? "Close details" : "About this video"}
-      </button>
+        <Icon name="menu_book" />
+        About this video <Icon name="expand_more" />
+      </a>
       <section
         ref={stage}
-        className={`cinema-stage relative h-[550px] overflow-hidden rounded-[28px] bg-deep-ink shadow-2xl [&>img]:object-contain [&_video]:size-full [&_video]:object-contain [&_video]:bg-[#0c120f] [&:fullscreen]:size-full [&:fullscreen]:rounded-none max-md:absolute max-md:inset-0 max-md:size-full max-md:rounded-none [&_>_.artwork-empty_.icon]:hidden [&_>_.artwork-empty_>_span:not(.icon)]:translate-y-14 format-${format}`}
+        className={`cinema-stage relative h-[550px] overflow-hidden rounded-[28px] bg-deep-ink shadow-2xl [&>img]:object-contain [&_video]:size-full [&_video]:object-contain [&_video]:bg-[#0c120f] [&:fullscreen]:size-full [&:fullscreen]:rounded-none max-md:h-[calc(100svh-116px)] max-md:w-full max-md:shrink-0 max-md:rounded-none [&_>_.artwork-empty_.icon]:hidden [&_>_.artwork-empty_>_span:not(.icon)]:translate-y-14 format-${format}`}
         aria-label="Documentary video player"
       >
         {film ? (
@@ -119,7 +117,7 @@ export function WatchExperience({
             <Icon name="play_arrow" />
           </button>
         )}
-        <div className="cinema-controls absolute inset-x-0 bottom-0 flex flex-col gap-4 px-8 pb-6 max-md:gap-3 max-md:px-5 max-md:pb-[max(20px,env(safe-area-inset-bottom))]">
+        <div className="cinema-controls absolute inset-x-3 bottom-[max(12px,env(safe-area-inset-bottom))] mx-auto flex max-w-2xl flex-col gap-3 rounded-[28px] border border-soft-sage/15 bg-deep-ink/95 p-4 shadow-[0_12px_40px_#0005] md:inset-x-6 md:bottom-6 md:px-6 md:py-5">
           <div className="cinema-caption max-w-168 mx-auto px-4 text-center min-h-7 [&_p]:text-[20px] [&_p]:leading-[28px] [&_p]:font-semibold [&_p]:[text-shadow:0_2px_12px_#0c120ff2,_0_1px_3px_#0c120fe6] max-md:[&_p]:text-[15px] max-md:[&_p]:leading-[22px]">
             {film ? (
               subtitles && <p>{caption}</p>
@@ -136,21 +134,11 @@ export function WatchExperience({
           {player.error || screenError}
         </p>
       )}
-          <input
-            type="range"
-            aria-label="Video timeline"
-            aria-valuetext={`${formatTime(player.time)} of ${formatTime(player.duration)}`}
-            min={0}
-            max={player.duration || 1}
-            value={player.time}
-            step={0.1}
-            disabled={!film || !player.duration}
-            onChange={(event) => player.seek(Number(event.target.value))}
-          />
-          <div className="cinema-control-row flex flex-wrap items-center justify-between gap-4 max-md:gap-2">
-            <div className="video-transport flex flex-wrap items-center gap-3 [&_.play-button]:w-9 [&_.play-button]:h-9 max-md:gap-1.5">
+          <MediaTimeline label="Video timeline" time={player.time} duration={player.duration || film?.duration || 0} disabled={!film || !player.duration} onSeek={player.seek} />
+          <div className="cinema-control-row flex flex-col items-center justify-center gap-3">
+            <div className="video-transport flex items-center justify-center gap-6 text-soft-sage">
               <button
-                className="play-button w-10 h-10 rounded-full inline-flex items-center justify-center bg-warm-gold text-deep-ink shrink-0 [&_.icon]:text-[28px]"
+                className="play-button order-2 inline-flex size-13 shrink-0 items-center justify-center rounded-full bg-warm-gold text-deep-ink shadow-[0_4px_20px_#d4a85325] transition-transform hover:scale-105 active:scale-95 [&_.icon]:text-[30px]"
                 disabled={!film}
                 onClick={player.toggle}
                 aria-label={player.playing ? "Pause video" : "Play video"}
@@ -158,7 +146,7 @@ export function WatchExperience({
                 <Icon name={player.playing ? "pause" : "play_arrow"} />
               </button>
               <button
-                className="icon-button inline-flex items-center justify-center shrink-0 w-9 h-9 p-0 rounded-full"
+                className="icon-button inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-soft-sage/8 text-soft-sage transition-colors hover:bg-soft-sage/15 order-1"
                 disabled={!film || !player.duration}
                 onClick={() => player.seek(player.time - 10)}
                 aria-label="Rewind video 10 seconds"
@@ -166,19 +154,16 @@ export function WatchExperience({
                 <Icon name="replay_10" />
               </button>
               <button
-                className="icon-button inline-flex items-center justify-center shrink-0 w-9 h-9 p-0 rounded-full"
+                className="icon-button inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-soft-sage/8 text-soft-sage transition-colors hover:bg-soft-sage/15 order-3"
                 disabled={!film || !player.duration}
                 onClick={() => player.seek(player.time + 10)}
                 aria-label="Forward video 10 seconds"
               >
                 <Icon name="forward_10" />
               </button>
-              <span className="time-display font-mono font-medium text-[11px] leading-[16px] tabular-nums">
-                {formatTime(player.time)} /{" "}
-                {formatTime(player.duration || film?.duration || 0)}
-              </span>
+
             </div>
-            <div className="video-options flex flex-wrap items-center gap-2 max-md:gap-1 max-md:[&_select]:max-w-[155px] max-md:[&_select]:text-[11px] max-md:[&_.pill]:px-2">
+            <div className="video-options flex flex-wrap items-center justify-center gap-3">
               <select
                 className="max-md:hidden"
                 aria-label="Video language"
@@ -199,17 +184,16 @@ export function WatchExperience({
                 ))}
               </select>
               <button
-                className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white"
+                className="inline-flex size-11 items-center justify-center rounded-full bg-soft-sage/8 text-soft-sage transition-colors hover:bg-soft-sage/15"
                 disabled={!film?.captionsUrl}
                 aria-pressed={subtitles}
                 onClick={() => setSubtitles(!subtitles)}
                 aria-label="Toggle captions"
               >
                 <Icon name="closed_caption" />
-                CC
               </button>
               <button
-                className="icon-button inline-flex items-center justify-center shrink-0 w-9 h-9 p-0 rounded-full"
+                className="icon-button inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-soft-sage/8 text-soft-sage transition-colors hover:bg-soft-sage/15"
                 disabled={!film}
                 aria-label={player.muted ? "Unmute video" : "Mute video"}
                 onClick={player.toggleMute}
@@ -217,18 +201,19 @@ export function WatchExperience({
                 <Icon name={player.muted ? "volume_off" : "volume_up"} />
               </button>
               <button
-                className="icon-button inline-flex items-center justify-center shrink-0 w-9 h-9 p-0 rounded-full"
+                className="icon-button inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-soft-sage/8 text-soft-sage transition-colors hover:bg-soft-sage/15"
                 disabled={!film}
                 aria-label="Fullscreen"
                 onClick={fullscreen}
               >
                 <Icon name="fullscreen" />
               </button>
+              <FloatingShare inline title={topic.title} films={topic.films} poster={topic.poster} download={{ url: film?.url ?? null, label: "Save video" }} />
             </div>
           </div>
         </div>
       </section>
-      <div id="watch-details" className={`flex flex-col gap-10 max-md:absolute max-md:inset-x-4 max-md:top-18 max-md:bottom-48 max-md:z-20 max-md:gap-6 max-md:overflow-y-auto max-md:overscroll-contain max-md:rounded-2xl max-md:border max-md:border-soft-sage/25 max-md:bg-deep-ink max-md:p-5 max-md:shadow-2xl ${showDetails ? "max-md:flex" : "max-md:hidden"}`}>
+      <div id="watch-details" className="flex scroll-mt-32 flex-col gap-10 max-md:gap-6 max-md:px-6 max-md:py-8">
       <section className="film-heading flex items-end justify-between gap-6 [border-bottom:1px_solid_#b9d9ae26] pb-8 [&_>_div:first-child]:max-w-168 [&_h1]:font-display [&_h1]:font-semibold [&_h1]:text-[36px] [&_h1]:leading-[42px] [&_h1]:my-2 [&_p]:text-soft-sage max-[1200px]:flex-col max-[1200px]:items-start max-md:[&_h1]:text-[28px] max-md:[&_h1]:leading-[34px]">
         <div>
           <span className="eyebrow block font-mono font-medium text-[11px] leading-[16px] tracking-[0.8px] uppercase text-warm-gold">
@@ -241,7 +226,7 @@ export function WatchExperience({
           <h1>{topic.headline}</h1>
           <p>{topic.description}</p>
         </div>
-        <div className="film-actions flex flex-wrap gap-2.5 shrink-0 [&_.pill]:bg-deep-forest">
+        <div className="film-actions max-md:[&>*:first-child]:hidden flex flex-wrap gap-2.5 shrink-0 [&_.pill]:bg-deep-forest">
           {film ? (
             <a
               className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white"
