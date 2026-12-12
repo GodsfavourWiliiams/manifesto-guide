@@ -1,38 +1,17 @@
-# Media bundled with the website
+# Ordinary public media files
 
-The user declined a storage subscription/card on 9 December 2026. Media now lives in this repository and ships through Cloudflare Static Assets. No bucket, storage credentials, upload endpoint or seeding step is required.
+Latest user instruction: use the normal Next.js public folder, with no custom media proxy, storage service or separate upload.
 
-## Files and delivery
+All 144 delivery files live in `public/media/` and are included in Git. For example, `public/media/design/home.jpg` is served at `/media/design/home.jpg`. Images, audio, video and caption JSON all use direct paths. Images are unoptimized so they do not go through Next.js's image endpoint or a hosted image service. Downloads use ordinary same-origin links with the HTML `download` attribute.
 
-- `media/`: independent delivery copies, intended to be committed with the application. Includes all 144 registered files so another laptop can run local review after checkout.
-- `content/media.json`: IDs, relative paths, MIME types, byte counts, hashes, dimensions, durations and publication status. No storage-specific keys.
-- `/media/[id]`: stable application URL, with byte-range seeking, HEAD, conditional GET and download headers. Development streams local files; the Worker streams from its ASSETS binding. Static Assets does not natively honor Range, so the media route slices the stream and cancels unused bytes without buffering a whole film.
-- `.open-next/assets/media-content/`: generated deployment files. The build copies only publishable records, using the same predicate as the public media route. Draft assets are not included, even though their delivery copies are in the source repository.
+`npm run build` runs OpenNext normally. OpenNext includes public files automatically; there is no extra media bundling step. The ASSETS entry in wrangler.jsonc is the host's standard public-file configuration, not a separate storage account. No R2, IMAGES binding, card or media-upload command is needed.
 
-The ten design illustrations are currently publishable. The first four topics' text and production media retain their existing draft/unpublished flags. Copying or resizing files does not approve content. Approval requires updating the locale, topic and asset records after review; the next build then includes approved files automatically. Local `npm run dev:review` remains development-only.
+`npm run media:validate` checks sizes and hashes against `content/media.json`. Every file is below the host's 25 MiB limit. Four 720p H.264/AAC delivery films are about 23.2–23.3 MiB each; originals remain in the independent Remotion project. On another laptop, obtain the repository including `public/media/`, run `npm ci`, then `npm run dev` or `npm run dev:review`. No seeding is required.
 
-## Commands
+To refresh delivery files, run `npm run media:import -- ../manifesto-videos/out/guide-handoff ../manifesto-videos/public ../manifesto-videos/out/web`. Import needs FFmpeg/ffprobe; it verifies source hashes, creates smaller copies of oversized MP4s, and updates delivery hashes/durations. CI uses the prepared files and does not transcode.
 
-```sh
-npm run media:validate  # Check every delivery file's bytes, SHA-256 and size
-npm run check
-npm run build           # OpenNext build, then package publishable media
-npm run dev:review      # Local editorial review on port 3200
-npm run preview         # Local production Worker on port 3201
-```
+Files in public are publicly addressable. Editorial flags still control which stories/media the interface lists; they are not access protection for public files. Do not put confidential or restricted files there. The ten homepage illustrations are listed publicly. The first four topic stories still retain draft editorial status; changing storage does not approve their wording.
 
-There is no remote media upload command. An authorized website deployment uploads its static assets as part of the normal deploy. Include `media/` in the reviewed Git changes; a push containing code alone cannot deliver these files. No push or deployment was authorized by the storage-removal request.
+The custom range/streaming route was removed at the user's request. Playback/seek behavior now belongs to the browser and static host. Cloudflare Static Assets currently returns whole files rather than partial Range responses; Safari and mid-file seeking need real-device review. Do not claim universal seeking support from the previous custom-route tests.
 
-## Importing from Remotion
-
-Keep original full-resolution exports in the independent video project. Import with:
-
-```sh
-npm run media:import -- ../manifesto-videos/out/guide-handoff ../manifesto-videos/public ../manifesto-videos/out/web
-```
-
-The importer needs FFmpeg/ffprobe locally. It verifies source hashes before copying and records delivery hashes afterward. MP4s over 24 MiB are encoded to 720p H.264/AAC with fast-start metadata and a duration-based bitrate targeting about 23 MiB. Smaller files are copied unchanged. Timing is measured from the delivery file; scene/caption timing must remain within that duration. CI does not encode videos; ready delivery copies are checked into the repository.
-
-Cloudflare's individual static asset limit is 25 MiB; validation fails clearly if a file exceeds it. Do not rename or split an oversized MP4 into arbitrary chunks. Longer future films may need shorter intentional episodes or a separately agreed delivery approach. Original masters remain untouched. Existing `.media-source/` and `.wrangler/` directories on the old laptop are obsolete local archives, not runtime dependencies; do not transfer them for this setup.
-
-Static asset storage has no separate storage charge; application Worker requests remain subject to the account's Worker plan and limits. References: [Static asset billing](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/), [file limits](https://developers.cloudflare.com/workers/platform/limits/), [ASSETS binding](https://developers.cloudflare.com/workers/static-assets/binding/).
+References: [Next.js public folder](https://nextjs.org/docs/app/api-reference/file-conventions/public-folder), [Cloudflare static-file limits and range behavior](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/).

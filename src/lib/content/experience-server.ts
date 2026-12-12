@@ -16,7 +16,7 @@ export function picture(id: string | null, alt?: string): Picture | null {
   const asset = id && getExperienceMedia(id);
   if (!asset) return null;
   return {
-    url: `/media/${asset.id}`,
+    url: `/media/${asset.localPath}`,
     alt:
       alt ?? designAssets.find((item) => item.id === id)?.alt ?? "Illustration",
   };
@@ -88,10 +88,10 @@ export function experience(slug: string, locale: Locale): Experience | null {
       if (!asset) return [];
       return [
         {
-          url: `/media/${asset.id}`,
+          url: `/media/${asset.localPath}`,
           captionsUrl:
             captions?.mimeType === "application/json"
-              ? `/media/${captions.id}`
+              ? `/media/${captions.localPath}`
               : null,
           voice: track.voiceId,
           locale: track.locale,
@@ -108,12 +108,12 @@ export function experience(slug: string, locale: Locale): Experience | null {
     return [
       {
         chapters: video.chapters,
-        url: `/media/${asset.id}`,
+        url: `/media/${asset.localPath}`,
         filename: asset.filename,
         format: video.format,
         locale: video.locale,
         captionsUrl:
-          captions?.mimeType === "application/json" ? `/media/${captions.id}` : null,
+          captions?.mimeType === "application/json" ? `/media/${captions.localPath}` : null,
         duration: asset.durationSeconds,
         bytes: asset.bytes,
         width: asset.width,

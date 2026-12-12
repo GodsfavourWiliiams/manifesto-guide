@@ -5,12 +5,8 @@
   "compatibility_date": "2026-12-09",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
-  "images": { "binding": "IMAGES" },
   "observability": { "enabled": true },
   "workers_dev": false,
   "preview_urls": false,
-  // Media ships with ASSETS. No separate storage service is required.
-  "previews": {
-    "images": { "binding": "IMAGES" },
-  },
+  "previews": {},
 }

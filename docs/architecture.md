@@ -6,7 +6,7 @@
 
 The application renders server components and uses local JSON, with no database, authentication or admin dashboard. `src/lib/grounding.ts` reserves a contract for future questions grounded in verified sources. It does not call an AI service.
 
-Media is served through `/media/[id]`, restricted to publishable manifest IDs. Development reads repository files under `media/`; production streams the corresponding bundled file through `env.ASSETS.fetch()`. Build-time packaging and the route share the same publication predicate, so unpublished files are omitted from static assets. Byte ranges, downloads and conditional requests are supported without loading entire videos into memory. See [media delivery](media.md).
+Media files live in `public/media/` and use direct URLs such as `/media/design/home.jpg`. Next.js/OpenNext serves public files normally. There is no custom media route, binding fetch, range handler or image service. Content manifests supply file paths and editorial availability; all files under public are addressable regardless of UI publication flags. See [media delivery](media.md).
 
 ## Route status
 
@@ -16,7 +16,7 @@ Media is served through `/media/[id]`, restricted to publishable manifest IDs. D
 | `/topics/[slug]?lang=en` | Reusable Read / Listen / Watch UI; `mode` query selects the view |
 | `/sources` | Editorial source landing page linking to the supplied Google Drive document |
 | `/api/search?q=energy&lang=en` | Validated, publication-gated scene search; empty while content is unverified |
-| `/media/[id]` | Published assets only; GET, HEAD, seeking and download attachment support |
+| `/media/<relative file path>` | Ordinary public files; browser download links |
 | `/robots.txt` | Disallows indexing during setup |
 
 No alternate legacy route or language fallback exists. Unsupported language codes produce a 404. An unavailable supported locale does not silently display English.

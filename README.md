@@ -17,7 +17,7 @@ npm run dev
 
 Open http://localhost:3200. Remotion uses port 3100 independently. No sibling checkout is required to install, validate, build, or run this application.
 
-Delivery files live in the repository's `media/` folder. Run `npm run dev:review` to inspect unpublished first-four-topic content locally at `127.0.0.1:3200`. No storage account, card, upload or seeding step is needed. `npm run media:validate` checks every file's size and hash. `npm run build` bundles only publishable media with the website. See [media delivery](docs/media.md).
+Delivery files live in the repository's `public/media/` folder. Run `npm run dev:review` to inspect unpublished first-four-topic content locally at `127.0.0.1:3200`. No storage account, card, upload or seeding step is needed. `npm run media:validate` checks every file's size and hash. `npm run build` includes public files normally; there is no separate media packaging step. See [media delivery](docs/media.md).
 
 ```sh
 npm run check
@@ -34,8 +34,8 @@ The Worker preview uses port 3201. Wrangler needs permission to write its normal
 - Homepage and reusable `/topics/[slug]` route for exactly nine topics.
 - Five explicit locale files: English, Nigerian Pidgin, Hausa, Yoruba and Igbo. Only English has supplied drafts; translations remain unavailable.
 - The supplied 85-record production brief: 73 topic scenes and 12 supporting illustrations. Content is independent of components.
-- Repository-owned illustrations, animations, narration, captions and four 720p landscape delivery films, with an allowlisted manifest and checksums. Approved files ship through Cloudflare Static Assets.
-- Publication gates, source reference validation, search API, external source links and streaming/download routes with byte-range support.
+- Repository-owned illustrations, animations, narration, captions and four 720p landscape delivery films, with an allowlisted manifest and checksums. Files use ordinary public URLs.
+- Publication gates, source reference validation, search API, external source links and ordinary public media files and browser download links.
 - Nonce-based script CSP, security headers, safe media identifiers, validation tests and CI.
 
 ## Preview and remaining work

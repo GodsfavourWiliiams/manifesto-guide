@@ -18,7 +18,7 @@ Earlier browser checks covered the homepage on desktop and a 393 × 852 mobile v
 
 ## Assets
 
-Ten supplied downloads were inspected: `unnamed.jpg` is the homepage artwork; `(1)` through `(9)` match the nine topics. Their independent delivery copies now live in `media/design/`, with hashes and paths in `content/media.json`. They are published design assets and are automatically included in the website build. No separate storage setup is needed.
+Ten supplied downloads were inspected: `unnamed.jpg` is the homepage artwork; `(1)` through `(9)` match the nine topics. Their independent delivery copies now live in `public/media/design/`, with hashes and paths in `content/media.json`. They are published design assets and are automatically included in the website build. No separate storage setup is needed.
 
 The original Google image URLs redirected to sign-in. Four separate design slots were unavailable; actual first-four-topic production illustrations have since been imported. Component sticker sheets and original full-page screenshots were not found; the supplied HTML and subsequent user screenshots guide visual checks. See [the continuation handoff](continuation.md) for the latest state.
 

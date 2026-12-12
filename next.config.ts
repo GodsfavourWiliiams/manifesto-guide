@@ -1,18 +1,10 @@
 import type { NextConfig } from "next";
-import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
-
-if (process.env.NODE_ENV === "development") {
-  initOpenNextCloudflareForDev();
-}
-
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
-  // Media is packaged as static assets, never inside the Worker JavaScript.
-  outputFileTracingExcludes: { "/*": ["./media/**/*", "./.media-source/**/*"] },
   images: {
-    qualities: [35, 85],
-    // Only this app's allowlisted media route; no arbitrary remote fetches.
+    // Serve ordinary public files directly, without an image service or proxy.
+    unoptimized: true,
     remotePatterns: [],
     localPatterns: [{ pathname: "/media/**", search: "" }],
     dangerouslyAllowSVG: false,

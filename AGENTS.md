@@ -11,7 +11,7 @@
 - Never mark a policy claim verified without checking the original manifesto PDF and recording its evidence. Missing media must remain unavailable. Do not invent URLs or completed videos.
 - Public readers, search, and future Q&A must use publication-gated content only. The 85-record brief is editorial input, not verified source evidence.
 - Cloudflare Workers via OpenNext; media ships with Static Assets. The user rejected storage services requiring a card; do not reintroduce R2. No Vercel infrastructure, database, admin dashboard, authentication, or AI service is configured.
-- Keep credentials, original masters, local state, and generated build outputs out of Git. Delivery files under `media/` belong in the repository; validate the 25 MiB per-file limit. Do not publish the scaffold or provision paid resources without an applicable user instruction.
+- Keep credentials, original masters, local state, and generated build outputs out of Git. Delivery files under `public/media/` belong in the repository; validate the 25 MiB per-file limit. Do not publish the scaffold or provision paid resources without an applicable user instruction.
 - Validate content, run `npm run check` and `npm run build` (Next.js plus the OpenNext Worker) after structural changes. Compare major interfaces with Stitch screenshots once supplied.
 
 <!-- BEGIN:nextjs-agent-rules -->

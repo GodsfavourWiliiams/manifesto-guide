@@ -34,6 +34,6 @@ Publication gates require nonempty, in-range PDF page references to a reviewed d
 
 ## Media handoff
 
-The repository's `media/` directory contains independent delivery copies, not links to the video project. Include this folder when transferring or publishing the code. Builds validate hashes and the 25 MiB static asset limit, then copy only publishable files to the generated static asset bundle. There is no separate media upload command.
+The repository's `public/media/` directory contains independent delivery copies, not links to the video project. Include this folder when transferring or publishing the code. Checks validate hashes and the 25 MiB static asset limit. OpenNext includes public files automatically; no custom copying script is used. There is no separate media upload command.
 
 Run `npm run media:validate` to check the complete inventory. See [media delivery](media.md) for import, encoding, publication and deployment details.

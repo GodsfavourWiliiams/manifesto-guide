@@ -170,7 +170,7 @@ export function WatchExperience({
           {film ? (
             <a
               className="pill inline-flex items-center justify-center gap-1 px-4 py-[7px] min-h-9 border border-soft-sage/30 rounded-full font-body font-medium text-[12px] leading-[18px] tracking-[0.3px] text-soft-sage bg-deep-ink whitespace-nowrap [transition:border-color_120ms_ease-out,_background-color_120ms_ease-out,_color_120ms_ease-out] [&:hover:not(:disabled)]:border-warm-gold [&:hover:not(:disabled)]:text-white"
-              href={`${film.url}?download=1`}
+              href={film.url}
               download={film.filename}
             >
               <Icon name="download" />

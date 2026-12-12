@@ -1,6 +1,10 @@
+# Historical validation snapshots
+
+Superseded by the normal public-folder setup in [media.md](media.md). Old custom streaming/bundling checks below are historical only; they do not describe current direct static-file behavior.
+
 # Historical validation notes
 
-Latest checks: see the storage-removal validation in continuation.md (13 tests, all 144 files, a complete OpenNext build and local Worker media checks). The sections below are earlier snapshots, not the current delivery setup. See [continuation](continuation.md) and [media delivery](media.md) for current status.
+Current public-folder checks: seven tests, all 144 files, a complete OpenNext build and direct public URL checks; see continuation.md. The sections below are earlier snapshots, not the current delivery setup. See [continuation](continuation.md) and [media delivery](media.md) for current status.
 
 # UI branch validation — 9 December 2026
 

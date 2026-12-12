@@ -44,7 +44,7 @@ for (const topic of content.topics.slice(0, 4)) {
     const extension = extname(path);
     const mime = ({ '.jpeg': 'image/jpeg', '.jpg': 'image/jpeg', '.mp4': 'video/mp4', '.wav': 'audio/wav', '.json': 'application/json', '.vtt': 'text/vtt' } as const)[extension as '.jpeg'];
     if (!mime) throw new Error(`Unsupported asset: ${path}`);
-    const destination = resolve('media', localPath);
+    const destination = resolve('public/media', localPath);
     await copyDeliveryFile(source, destination);
     const delivery = await readFile(destination);
     const probe = extension === '.json' || extension === '.vtt' ? null : JSON.parse(execFileSync('ffprobe', ['-v','error','-show_entries','format=duration:stream=width,height','-of','json',destination], { encoding: 'utf8' }));

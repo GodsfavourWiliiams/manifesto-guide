@@ -21,7 +21,7 @@ For each topic/locale, hand over:
 - Clean per-scene narration audio and existing scene-relative caption JSON. Compress delivery audio to MP3 if needed; retain WAV masters and verify encoded durations/timing.
 - A full landscape MP4. For the web player, render without burned-in captions (`subtitles: false`) and supply full-film timed caption JSON. Burned-in captions can be a separate share/download version later.
 - A chapter map built from Remotion's existing `buildTimeline()` and measured recordings: `sceneId`, visual start/end, voice start/end and narration duration, all in seconds. Preserve intro, transition overlap and tail offsets. Do not estimate these from word count or divide the film into equal lengths.
-- Actual file size, dimensions, duration, MIME type and SHA-256 for each asset. Register independent delivery copies under `media/`, respecting the 25 MiB per-file limit; approved manifest entries are packaged with the site.
+- Actual file size, dimensions, duration, MIME type and SHA-256 for each asset. Register independent delivery copies under `public/media/`, respecting the 25 MiB per-file limit; files are served directly from the public folder.
 
 The video repository provides `npm run handoff:export` for scene maps, asset hashes, full-film JSON captions and an editor-facing WebVTT copy. The app imports the JSON and uses it for both the visible caption overlay and clickable transcript. It does not add a native browser subtitle track. Use `npm run render:web` and import from `out/web` to avoid burned-in captions; see [media controls](media-controls.md).
 
