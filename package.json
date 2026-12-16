@@ -50,7 +50,7 @@
     "tailwindcss": "4.3.5",
     "tsx": "4.23.15",
     "typescript": "5.9.3",
-    "wrangler": "4.172.1"
+    "wrangler": "4.173.1"
   },
   "overrides": {
     "@node-minify/terser": {
